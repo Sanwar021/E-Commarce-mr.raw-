@@ -1,0 +1,110 @@
+openapi: 3.0.3
+info:
+  title: MR RAW420 E-Commerce API
+  version: 1.0.0
+  description: REST API for MR RAW420 men's fashion storefront and admin dashboard.
+servers:
+  - url: http://localhost:8081/api/v1
+paths:
+  /auth/register:
+    post:
+      summary: Register customer account
+  /auth/login:
+    post:
+      summary: Sign in and set HttpOnly session cookie (merges guest cart)
+  /auth/logout:
+    post:
+      summary: Revoke session and clear cookies
+  /auth/me:
+    get:
+      summary: Get current authenticated user and CSRF token
+  /categories:
+    get:
+      summary: List active categories
+  /products:
+    get:
+      summary: List products with search, category, group, size, price, flag filters, sort & pagination
+  /products/{slug}:
+    get:
+      summary: Get product details, variants, images, related products, and approved reviews
+  /search/suggestions:
+    get:
+      summary: Live search suggestions
+  /banners:
+    get:
+      summary: List active banners by placement
+  /settings:
+    get:
+      summary: Get public store settings (brand, announcement, delivery, payment instructions)
+  /cart:
+    get:
+      summary: Get server-calculated guest or user cart
+  /cart/items:
+    post:
+      summary: Add variant to cart
+  /cart/items/{itemId}:
+    patch:
+      summary: Update cart item quantity
+    delete:
+      summary: Remove item from cart
+  /cart/coupon:
+    post:
+      summary: Apply or remove coupon code on cart
+  /checkout:
+    post:
+      summary: Create order inside PostgreSQL transaction with row-level stock locking
+  /orders/track:
+    get:
+      summary: Track order by orderNumber and customer phone
+  /orders:
+    get:
+      summary: List authenticated customer orders
+  /wishlist:
+    get:
+      summary: List authenticated customer wishlist
+  /wishlist/toggle:
+    post:
+      summary: Add or remove product in wishlist
+  /admin/dashboard:
+    get:
+      summary: Admin KPIs, 14-day sales chart, recent orders, low stock alerts
+  /admin/products:
+    get:
+      summary: List all products (including drafts)
+    post:
+      summary: Create product with images and variants
+  /admin/categories:
+    get:
+      summary: List all categories
+    post:
+      summary: Create category
+  /admin/orders:
+    get:
+      summary: List orders with status/search filters
+  /admin/orders/{id}:
+    get:
+      summary: Get full order details
+    patch:
+      summary: Update order status, payment status, tracking number, and internal notes
+  /admin/inventory:
+    get:
+      summary: List variant stock levels and recent movements
+  /admin/inventory/{variantId}/adjust:
+    post:
+      summary: Atomically adjust variant stock and log inventory movement
+  /admin/coupons:
+    get:
+      summary: List coupons
+    post:
+      summary: Create coupon
+  /admin/banners:
+    get:
+      summary: List banners
+    post:
+      summary: Create banner
+  /admin/reviews:
+    get:
+      summary: List reviews for moderation
+  /admin/settings/{key}:
+    put:
+      summary: Update store settings JSON by key

@@ -1,0 +1,4272 @@
+[
+  {
+    "category": "Panjabi",
+    "designs": [
+      {
+        "id": "panjabi-01",
+        "cut": "Straight knee length",
+        "construction": "Concealed placket poplin",
+        "colour": "Chalk"
+      },
+      {
+        "id": "panjabi-02",
+        "cut": "Straight knee length",
+        "construction": "Tonal woven dobby",
+        "colour": "Ink"
+      },
+      {
+        "id": "panjabi-03",
+        "cut": "Straight knee length",
+        "construction": "Collar couching linen",
+        "colour": "Stone"
+      },
+      {
+        "id": "panjabi-04",
+        "cut": "Straight knee length",
+        "construction": "Contrast piped twill",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "panjabi-05",
+        "cut": "Straight knee length",
+        "construction": "Hand-block cotton",
+        "colour": "Umber"
+      },
+      {
+        "id": "panjabi-06",
+        "cut": "Straight knee length",
+        "construction": "Pintuck voile",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "panjabi-07",
+        "cut": "Straight knee length",
+        "construction": "Diagonal closure slub",
+        "colour": "Graphite"
+      },
+      {
+        "id": "panjabi-08",
+        "cut": "Straight knee length",
+        "construction": "Jacquard yoke cotton",
+        "colour": "Sand"
+      },
+      {
+        "id": "panjabi-09",
+        "cut": "Straight knee length",
+        "construction": "Cuff embroidery khadi",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "panjabi-10",
+        "cut": "Straight knee length",
+        "construction": "Bound split neck ramie",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "panjabi-11",
+        "cut": "Tapered knee length",
+        "construction": "Concealed placket poplin",
+        "colour": "Ink"
+      },
+      {
+        "id": "panjabi-12",
+        "cut": "Tapered knee length",
+        "construction": "Tonal woven dobby",
+        "colour": "Stone"
+      },
+      {
+        "id": "panjabi-13",
+        "cut": "Tapered knee length",
+        "construction": "Collar couching linen",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "panjabi-14",
+        "cut": "Tapered knee length",
+        "construction": "Contrast piped twill",
+        "colour": "Umber"
+      },
+      {
+        "id": "panjabi-15",
+        "cut": "Tapered knee length",
+        "construction": "Hand-block cotton",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "panjabi-16",
+        "cut": "Tapered knee length",
+        "construction": "Pintuck voile",
+        "colour": "Graphite"
+      },
+      {
+        "id": "panjabi-17",
+        "cut": "Tapered knee length",
+        "construction": "Diagonal closure slub",
+        "colour": "Sand"
+      },
+      {
+        "id": "panjabi-18",
+        "cut": "Tapered knee length",
+        "construction": "Jacquard yoke cotton",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "panjabi-19",
+        "cut": "Tapered knee length",
+        "construction": "Cuff embroidery khadi",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "panjabi-20",
+        "cut": "Tapered knee length",
+        "construction": "Bound split neck ramie",
+        "colour": "Chalk"
+      },
+      {
+        "id": "panjabi-21",
+        "cut": "A-line mid-calf",
+        "construction": "Concealed placket poplin",
+        "colour": "Stone"
+      },
+      {
+        "id": "panjabi-22",
+        "cut": "A-line mid-calf",
+        "construction": "Tonal woven dobby",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "panjabi-23",
+        "cut": "A-line mid-calf",
+        "construction": "Collar couching linen",
+        "colour": "Umber"
+      },
+      {
+        "id": "panjabi-24",
+        "cut": "A-line mid-calf",
+        "construction": "Contrast piped twill",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "panjabi-25",
+        "cut": "A-line mid-calf",
+        "construction": "Hand-block cotton",
+        "colour": "Graphite"
+      },
+      {
+        "id": "panjabi-26",
+        "cut": "A-line mid-calf",
+        "construction": "Pintuck voile",
+        "colour": "Sand"
+      },
+      {
+        "id": "panjabi-27",
+        "cut": "A-line mid-calf",
+        "construction": "Diagonal closure slub",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "panjabi-28",
+        "cut": "A-line mid-calf",
+        "construction": "Jacquard yoke cotton",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "panjabi-29",
+        "cut": "A-line mid-calf",
+        "construction": "Cuff embroidery khadi",
+        "colour": "Chalk"
+      },
+      {
+        "id": "panjabi-30",
+        "cut": "A-line mid-calf",
+        "construction": "Bound split neck ramie",
+        "colour": "Ink"
+      },
+      {
+        "id": "panjabi-31",
+        "cut": "Relaxed side-slit",
+        "construction": "Concealed placket poplin",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "panjabi-32",
+        "cut": "Relaxed side-slit",
+        "construction": "Tonal woven dobby",
+        "colour": "Umber"
+      },
+      {
+        "id": "panjabi-33",
+        "cut": "Relaxed side-slit",
+        "construction": "Collar couching linen",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "panjabi-34",
+        "cut": "Relaxed side-slit",
+        "construction": "Contrast piped twill",
+        "colour": "Graphite"
+      },
+      {
+        "id": "panjabi-35",
+        "cut": "Relaxed side-slit",
+        "construction": "Hand-block cotton",
+        "colour": "Sand"
+      },
+      {
+        "id": "panjabi-36",
+        "cut": "Relaxed side-slit",
+        "construction": "Pintuck voile",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "panjabi-37",
+        "cut": "Relaxed side-slit",
+        "construction": "Diagonal closure slub",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "panjabi-38",
+        "cut": "Relaxed side-slit",
+        "construction": "Jacquard yoke cotton",
+        "colour": "Chalk"
+      },
+      {
+        "id": "panjabi-39",
+        "cut": "Relaxed side-slit",
+        "construction": "Cuff embroidery khadi",
+        "colour": "Ink"
+      },
+      {
+        "id": "panjabi-40",
+        "cut": "Relaxed side-slit",
+        "construction": "Bound split neck ramie",
+        "colour": "Stone"
+      },
+      {
+        "id": "panjabi-41",
+        "cut": "Short hip length",
+        "construction": "Concealed placket poplin",
+        "colour": "Umber"
+      },
+      {
+        "id": "panjabi-42",
+        "cut": "Short hip length",
+        "construction": "Tonal woven dobby",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "panjabi-43",
+        "cut": "Short hip length",
+        "construction": "Collar couching linen",
+        "colour": "Graphite"
+      },
+      {
+        "id": "panjabi-44",
+        "cut": "Short hip length",
+        "construction": "Contrast piped twill",
+        "colour": "Sand"
+      },
+      {
+        "id": "panjabi-45",
+        "cut": "Short hip length",
+        "construction": "Hand-block cotton",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "panjabi-46",
+        "cut": "Short hip length",
+        "construction": "Pintuck voile",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "panjabi-47",
+        "cut": "Short hip length",
+        "construction": "Diagonal closure slub",
+        "colour": "Chalk"
+      },
+      {
+        "id": "panjabi-48",
+        "cut": "Short hip length",
+        "construction": "Jacquard yoke cotton",
+        "colour": "Ink"
+      },
+      {
+        "id": "panjabi-49",
+        "cut": "Short hip length",
+        "construction": "Cuff embroidery khadi",
+        "colour": "Stone"
+      },
+      {
+        "id": "panjabi-50",
+        "cut": "Short hip length",
+        "construction": "Bound split neck ramie",
+        "colour": "Olive Grey"
+      }
+    ]
+  },
+  {
+    "category": "T-shirts",
+    "designs": [
+      {
+        "id": "t-shirts-01",
+        "cut": "Regular crew",
+        "construction": "Heavy jersey with bound neck",
+        "colour": "Chalk"
+      },
+      {
+        "id": "t-shirts-02",
+        "cut": "Regular crew",
+        "construction": "Slub jersey with patch pocket",
+        "colour": "Ink"
+      },
+      {
+        "id": "t-shirts-03",
+        "cut": "Regular crew",
+        "construction": "Rib cotton with coverstitch seams",
+        "colour": "Stone"
+      },
+      {
+        "id": "t-shirts-04",
+        "cut": "Regular crew",
+        "construction": "Interlock with saddle shoulder",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "t-shirts-05",
+        "cut": "Regular crew",
+        "construction": "Waffle jersey with stepped hem",
+        "colour": "Umber"
+      },
+      {
+        "id": "t-shirts-06",
+        "cut": "Regular crew",
+        "construction": "Linen jersey with side vents",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "t-shirts-07",
+        "cut": "Regular crew",
+        "construction": "Modal jersey with rolled cuffs",
+        "colour": "Graphite"
+      },
+      {
+        "id": "t-shirts-08",
+        "cut": "Regular crew",
+        "construction": "Pique with contrast neck tape",
+        "colour": "Sand"
+      },
+      {
+        "id": "t-shirts-09",
+        "cut": "Regular crew",
+        "construction": "Loopback jersey with raw-edge hem",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "t-shirts-10",
+        "cut": "Regular crew",
+        "construction": "Mercerised cotton with tonal chest seam",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "t-shirts-11",
+        "cut": "Boxy crew",
+        "construction": "Heavy jersey with bound neck",
+        "colour": "Ink"
+      },
+      {
+        "id": "t-shirts-12",
+        "cut": "Boxy crew",
+        "construction": "Slub jersey with patch pocket",
+        "colour": "Stone"
+      },
+      {
+        "id": "t-shirts-13",
+        "cut": "Boxy crew",
+        "construction": "Rib cotton with coverstitch seams",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "t-shirts-14",
+        "cut": "Boxy crew",
+        "construction": "Interlock with saddle shoulder",
+        "colour": "Umber"
+      },
+      {
+        "id": "t-shirts-15",
+        "cut": "Boxy crew",
+        "construction": "Waffle jersey with stepped hem",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "t-shirts-16",
+        "cut": "Boxy crew",
+        "construction": "Linen jersey with side vents",
+        "colour": "Graphite"
+      },
+      {
+        "id": "t-shirts-17",
+        "cut": "Boxy crew",
+        "construction": "Modal jersey with rolled cuffs",
+        "colour": "Sand"
+      },
+      {
+        "id": "t-shirts-18",
+        "cut": "Boxy crew",
+        "construction": "Pique with contrast neck tape",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "t-shirts-19",
+        "cut": "Boxy crew",
+        "construction": "Loopback jersey with raw-edge hem",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "t-shirts-20",
+        "cut": "Boxy crew",
+        "construction": "Mercerised cotton with tonal chest seam",
+        "colour": "Chalk"
+      },
+      {
+        "id": "t-shirts-21",
+        "cut": "Fitted scoop",
+        "construction": "Heavy jersey with bound neck",
+        "colour": "Stone"
+      },
+      {
+        "id": "t-shirts-22",
+        "cut": "Fitted scoop",
+        "construction": "Slub jersey with patch pocket",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "t-shirts-23",
+        "cut": "Fitted scoop",
+        "construction": "Rib cotton with coverstitch seams",
+        "colour": "Umber"
+      },
+      {
+        "id": "t-shirts-24",
+        "cut": "Fitted scoop",
+        "construction": "Interlock with saddle shoulder",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "t-shirts-25",
+        "cut": "Fitted scoop",
+        "construction": "Waffle jersey with stepped hem",
+        "colour": "Graphite"
+      },
+      {
+        "id": "t-shirts-26",
+        "cut": "Fitted scoop",
+        "construction": "Linen jersey with side vents",
+        "colour": "Sand"
+      },
+      {
+        "id": "t-shirts-27",
+        "cut": "Fitted scoop",
+        "construction": "Modal jersey with rolled cuffs",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "t-shirts-28",
+        "cut": "Fitted scoop",
+        "construction": "Pique with contrast neck tape",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "t-shirts-29",
+        "cut": "Fitted scoop",
+        "construction": "Loopback jersey with raw-edge hem",
+        "colour": "Chalk"
+      },
+      {
+        "id": "t-shirts-30",
+        "cut": "Fitted scoop",
+        "construction": "Mercerised cotton with tonal chest seam",
+        "colour": "Ink"
+      },
+      {
+        "id": "t-shirts-31",
+        "cut": "Relaxed mock neck",
+        "construction": "Heavy jersey with bound neck",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "t-shirts-32",
+        "cut": "Relaxed mock neck",
+        "construction": "Slub jersey with patch pocket",
+        "colour": "Umber"
+      },
+      {
+        "id": "t-shirts-33",
+        "cut": "Relaxed mock neck",
+        "construction": "Rib cotton with coverstitch seams",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "t-shirts-34",
+        "cut": "Relaxed mock neck",
+        "construction": "Interlock with saddle shoulder",
+        "colour": "Graphite"
+      },
+      {
+        "id": "t-shirts-35",
+        "cut": "Relaxed mock neck",
+        "construction": "Waffle jersey with stepped hem",
+        "colour": "Sand"
+      },
+      {
+        "id": "t-shirts-36",
+        "cut": "Relaxed mock neck",
+        "construction": "Linen jersey with side vents",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "t-shirts-37",
+        "cut": "Relaxed mock neck",
+        "construction": "Modal jersey with rolled cuffs",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "t-shirts-38",
+        "cut": "Relaxed mock neck",
+        "construction": "Pique with contrast neck tape",
+        "colour": "Chalk"
+      },
+      {
+        "id": "t-shirts-39",
+        "cut": "Relaxed mock neck",
+        "construction": "Loopback jersey with raw-edge hem",
+        "colour": "Ink"
+      },
+      {
+        "id": "t-shirts-40",
+        "cut": "Relaxed mock neck",
+        "construction": "Mercerised cotton with tonal chest seam",
+        "colour": "Stone"
+      },
+      {
+        "id": "t-shirts-41",
+        "cut": "Longline V-neck",
+        "construction": "Heavy jersey with bound neck",
+        "colour": "Umber"
+      },
+      {
+        "id": "t-shirts-42",
+        "cut": "Longline V-neck",
+        "construction": "Slub jersey with patch pocket",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "t-shirts-43",
+        "cut": "Longline V-neck",
+        "construction": "Rib cotton with coverstitch seams",
+        "colour": "Graphite"
+      },
+      {
+        "id": "t-shirts-44",
+        "cut": "Longline V-neck",
+        "construction": "Interlock with saddle shoulder",
+        "colour": "Sand"
+      },
+      {
+        "id": "t-shirts-45",
+        "cut": "Longline V-neck",
+        "construction": "Waffle jersey with stepped hem",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "t-shirts-46",
+        "cut": "Longline V-neck",
+        "construction": "Linen jersey with side vents",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "t-shirts-47",
+        "cut": "Longline V-neck",
+        "construction": "Modal jersey with rolled cuffs",
+        "colour": "Chalk"
+      },
+      {
+        "id": "t-shirts-48",
+        "cut": "Longline V-neck",
+        "construction": "Pique with contrast neck tape",
+        "colour": "Ink"
+      },
+      {
+        "id": "t-shirts-49",
+        "cut": "Longline V-neck",
+        "construction": "Loopback jersey with raw-edge hem",
+        "colour": "Stone"
+      },
+      {
+        "id": "t-shirts-50",
+        "cut": "Longline V-neck",
+        "construction": "Mercerised cotton with tonal chest seam",
+        "colour": "Olive Grey"
+      }
+    ]
+  },
+  {
+    "category": "Shirts",
+    "designs": [
+      {
+        "id": "shirts-01",
+        "cut": "Tailored work",
+        "construction": "Guild",
+        "colour": "Chalk"
+      },
+      {
+        "id": "shirts-02",
+        "cut": "Tailored work",
+        "construction": "Ledger",
+        "colour": "Chalk"
+      },
+      {
+        "id": "shirts-03",
+        "cut": "Tailored work",
+        "construction": "Quay",
+        "colour": "Chalk"
+      },
+      {
+        "id": "shirts-04",
+        "cut": "Tailored work",
+        "construction": "Spindle",
+        "colour": "Chalk"
+      },
+      {
+        "id": "shirts-05",
+        "cut": "Tailored work",
+        "construction": "Kiln",
+        "colour": "Chalk"
+      },
+      {
+        "id": "shirts-06",
+        "cut": "Tailored work",
+        "construction": "Flint",
+        "colour": "Chalk"
+      },
+      {
+        "id": "shirts-07",
+        "cut": "Tailored work",
+        "construction": "Canal",
+        "colour": "Chalk"
+      },
+      {
+        "id": "shirts-08",
+        "cut": "Tailored work",
+        "construction": "Arc",
+        "colour": "Chalk"
+      },
+      {
+        "id": "shirts-09",
+        "cut": "Tailored work",
+        "construction": "Rook",
+        "colour": "Chalk"
+      },
+      {
+        "id": "shirts-10",
+        "cut": "Tailored work",
+        "construction": "Current",
+        "colour": "Chalk"
+      },
+      {
+        "id": "shirts-11",
+        "cut": "Straight everyday",
+        "construction": "Guild",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "shirts-12",
+        "cut": "Straight everyday",
+        "construction": "Ledger",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "shirts-13",
+        "cut": "Straight everyday",
+        "construction": "Quay",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "shirts-14",
+        "cut": "Straight everyday",
+        "construction": "Spindle",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "shirts-15",
+        "cut": "Straight everyday",
+        "construction": "Kiln",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "shirts-16",
+        "cut": "Straight everyday",
+        "construction": "Flint",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "shirts-17",
+        "cut": "Straight everyday",
+        "construction": "Canal",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "shirts-18",
+        "cut": "Straight everyday",
+        "construction": "Arc",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "shirts-19",
+        "cut": "Straight everyday",
+        "construction": "Rook",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "shirts-20",
+        "cut": "Straight everyday",
+        "construction": "Current",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "shirts-21",
+        "cut": "Relaxed drop shoulder",
+        "construction": "Guild",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "shirts-22",
+        "cut": "Relaxed drop shoulder",
+        "construction": "Ledger",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "shirts-23",
+        "cut": "Relaxed drop shoulder",
+        "construction": "Quay",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "shirts-24",
+        "cut": "Relaxed drop shoulder",
+        "construction": "Spindle",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "shirts-25",
+        "cut": "Relaxed drop shoulder",
+        "construction": "Kiln",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "shirts-26",
+        "cut": "Relaxed drop shoulder",
+        "construction": "Flint",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "shirts-27",
+        "cut": "Relaxed drop shoulder",
+        "construction": "Canal",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "shirts-28",
+        "cut": "Relaxed drop shoulder",
+        "construction": "Arc",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "shirts-29",
+        "cut": "Relaxed drop shoulder",
+        "construction": "Rook",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "shirts-30",
+        "cut": "Relaxed drop shoulder",
+        "construction": "Current",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "shirts-31",
+        "cut": "Boxy cropped",
+        "construction": "Guild",
+        "colour": "Umber"
+      },
+      {
+        "id": "shirts-32",
+        "cut": "Boxy cropped",
+        "construction": "Ledger",
+        "colour": "Umber"
+      },
+      {
+        "id": "shirts-33",
+        "cut": "Boxy cropped",
+        "construction": "Quay",
+        "colour": "Umber"
+      },
+      {
+        "id": "shirts-34",
+        "cut": "Boxy cropped",
+        "construction": "Spindle",
+        "colour": "Umber"
+      },
+      {
+        "id": "shirts-35",
+        "cut": "Boxy cropped",
+        "construction": "Kiln",
+        "colour": "Umber"
+      },
+      {
+        "id": "shirts-36",
+        "cut": "Boxy cropped",
+        "construction": "Flint",
+        "colour": "Umber"
+      },
+      {
+        "id": "shirts-37",
+        "cut": "Boxy cropped",
+        "construction": "Canal",
+        "colour": "Umber"
+      },
+      {
+        "id": "shirts-38",
+        "cut": "Boxy cropped",
+        "construction": "Arc",
+        "colour": "Umber"
+      },
+      {
+        "id": "shirts-39",
+        "cut": "Boxy cropped",
+        "construction": "Rook",
+        "colour": "Umber"
+      },
+      {
+        "id": "shirts-40",
+        "cut": "Boxy cropped",
+        "construction": "Current",
+        "colour": "Umber"
+      },
+      {
+        "id": "shirts-41",
+        "cut": "Longline curved hem",
+        "construction": "Guild",
+        "colour": "Ink"
+      },
+      {
+        "id": "shirts-42",
+        "cut": "Longline curved hem",
+        "construction": "Ledger",
+        "colour": "Ink"
+      },
+      {
+        "id": "shirts-43",
+        "cut": "Longline curved hem",
+        "construction": "Quay",
+        "colour": "Ink"
+      },
+      {
+        "id": "shirts-44",
+        "cut": "Longline curved hem",
+        "construction": "Spindle",
+        "colour": "Ink"
+      },
+      {
+        "id": "shirts-45",
+        "cut": "Longline curved hem",
+        "construction": "Kiln",
+        "colour": "Ink"
+      },
+      {
+        "id": "shirts-46",
+        "cut": "Longline curved hem",
+        "construction": "Flint",
+        "colour": "Ink"
+      },
+      {
+        "id": "shirts-47",
+        "cut": "Longline curved hem",
+        "construction": "Canal",
+        "colour": "Ink"
+      },
+      {
+        "id": "shirts-48",
+        "cut": "Longline curved hem",
+        "construction": "Arc",
+        "colour": "Ink"
+      },
+      {
+        "id": "shirts-49",
+        "cut": "Longline curved hem",
+        "construction": "Rook",
+        "colour": "Ink"
+      },
+      {
+        "id": "shirts-50",
+        "cut": "Longline curved hem",
+        "construction": "Current",
+        "colour": "Ink"
+      }
+    ]
+  },
+  {
+    "category": "Jackets",
+    "designs": [
+      {
+        "id": "jackets-01",
+        "cut": "Cropped blouson",
+        "construction": "Waxed cotton storm flap",
+        "colour": "Chalk"
+      },
+      {
+        "id": "jackets-02",
+        "cut": "Cropped blouson",
+        "construction": "Suede zip welt",
+        "colour": "Ink"
+      },
+      {
+        "id": "jackets-03",
+        "cut": "Cropped blouson",
+        "construction": "Denim contrast yoke",
+        "colour": "Stone"
+      },
+      {
+        "id": "jackets-04",
+        "cut": "Cropped blouson",
+        "construction": "Nylon snap throat tab",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "jackets-05",
+        "cut": "Cropped blouson",
+        "construction": "Wool twill angled pockets",
+        "colour": "Umber"
+      },
+      {
+        "id": "jackets-06",
+        "cut": "Cropped blouson",
+        "construction": "Corduroy elbow patches",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "jackets-07",
+        "cut": "Cropped blouson",
+        "construction": "Canvas double entry pockets",
+        "colour": "Graphite"
+      },
+      {
+        "id": "jackets-08",
+        "cut": "Cropped blouson",
+        "construction": "Ripstop vented back",
+        "colour": "Sand"
+      },
+      {
+        "id": "jackets-09",
+        "cut": "Cropped blouson",
+        "construction": "Moleskin button cuffs",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "jackets-10",
+        "cut": "Cropped blouson",
+        "construction": "Quilted poplin bound edges",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "jackets-11",
+        "cut": "Hip-length field",
+        "construction": "Waxed cotton storm flap",
+        "colour": "Ink"
+      },
+      {
+        "id": "jackets-12",
+        "cut": "Hip-length field",
+        "construction": "Suede zip welt",
+        "colour": "Stone"
+      },
+      {
+        "id": "jackets-13",
+        "cut": "Hip-length field",
+        "construction": "Denim contrast yoke",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "jackets-14",
+        "cut": "Hip-length field",
+        "construction": "Nylon snap throat tab",
+        "colour": "Umber"
+      },
+      {
+        "id": "jackets-15",
+        "cut": "Hip-length field",
+        "construction": "Wool twill angled pockets",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "jackets-16",
+        "cut": "Hip-length field",
+        "construction": "Corduroy elbow patches",
+        "colour": "Graphite"
+      },
+      {
+        "id": "jackets-17",
+        "cut": "Hip-length field",
+        "construction": "Canvas double entry pockets",
+        "colour": "Sand"
+      },
+      {
+        "id": "jackets-18",
+        "cut": "Hip-length field",
+        "construction": "Ripstop vented back",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "jackets-19",
+        "cut": "Hip-length field",
+        "construction": "Moleskin button cuffs",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "jackets-20",
+        "cut": "Hip-length field",
+        "construction": "Quilted poplin bound edges",
+        "colour": "Chalk"
+      },
+      {
+        "id": "jackets-21",
+        "cut": "Shaped riding",
+        "construction": "Waxed cotton storm flap",
+        "colour": "Stone"
+      },
+      {
+        "id": "jackets-22",
+        "cut": "Shaped riding",
+        "construction": "Suede zip welt",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "jackets-23",
+        "cut": "Shaped riding",
+        "construction": "Denim contrast yoke",
+        "colour": "Umber"
+      },
+      {
+        "id": "jackets-24",
+        "cut": "Shaped riding",
+        "construction": "Nylon snap throat tab",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "jackets-25",
+        "cut": "Shaped riding",
+        "construction": "Wool twill angled pockets",
+        "colour": "Graphite"
+      },
+      {
+        "id": "jackets-26",
+        "cut": "Shaped riding",
+        "construction": "Corduroy elbow patches",
+        "colour": "Sand"
+      },
+      {
+        "id": "jackets-27",
+        "cut": "Shaped riding",
+        "construction": "Canvas double entry pockets",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "jackets-28",
+        "cut": "Shaped riding",
+        "construction": "Ripstop vented back",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "jackets-29",
+        "cut": "Shaped riding",
+        "construction": "Moleskin button cuffs",
+        "colour": "Chalk"
+      },
+      {
+        "id": "jackets-30",
+        "cut": "Shaped riding",
+        "construction": "Quilted poplin bound edges",
+        "colour": "Ink"
+      },
+      {
+        "id": "jackets-31",
+        "cut": "Relaxed trucker",
+        "construction": "Waxed cotton storm flap",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "jackets-32",
+        "cut": "Relaxed trucker",
+        "construction": "Suede zip welt",
+        "colour": "Umber"
+      },
+      {
+        "id": "jackets-33",
+        "cut": "Relaxed trucker",
+        "construction": "Denim contrast yoke",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "jackets-34",
+        "cut": "Relaxed trucker",
+        "construction": "Nylon snap throat tab",
+        "colour": "Graphite"
+      },
+      {
+        "id": "jackets-35",
+        "cut": "Relaxed trucker",
+        "construction": "Wool twill angled pockets",
+        "colour": "Sand"
+      },
+      {
+        "id": "jackets-36",
+        "cut": "Relaxed trucker",
+        "construction": "Corduroy elbow patches",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "jackets-37",
+        "cut": "Relaxed trucker",
+        "construction": "Canvas double entry pockets",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "jackets-38",
+        "cut": "Relaxed trucker",
+        "construction": "Ripstop vented back",
+        "colour": "Chalk"
+      },
+      {
+        "id": "jackets-39",
+        "cut": "Relaxed trucker",
+        "construction": "Moleskin button cuffs",
+        "colour": "Ink"
+      },
+      {
+        "id": "jackets-40",
+        "cut": "Relaxed trucker",
+        "construction": "Quilted poplin bound edges",
+        "colour": "Stone"
+      },
+      {
+        "id": "jackets-41",
+        "cut": "Straight coach",
+        "construction": "Waxed cotton storm flap",
+        "colour": "Umber"
+      },
+      {
+        "id": "jackets-42",
+        "cut": "Straight coach",
+        "construction": "Suede zip welt",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "jackets-43",
+        "cut": "Straight coach",
+        "construction": "Denim contrast yoke",
+        "colour": "Graphite"
+      },
+      {
+        "id": "jackets-44",
+        "cut": "Straight coach",
+        "construction": "Nylon snap throat tab",
+        "colour": "Sand"
+      },
+      {
+        "id": "jackets-45",
+        "cut": "Straight coach",
+        "construction": "Wool twill angled pockets",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "jackets-46",
+        "cut": "Straight coach",
+        "construction": "Corduroy elbow patches",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "jackets-47",
+        "cut": "Straight coach",
+        "construction": "Canvas double entry pockets",
+        "colour": "Chalk"
+      },
+      {
+        "id": "jackets-48",
+        "cut": "Straight coach",
+        "construction": "Ripstop vented back",
+        "colour": "Ink"
+      },
+      {
+        "id": "jackets-49",
+        "cut": "Straight coach",
+        "construction": "Moleskin button cuffs",
+        "colour": "Stone"
+      },
+      {
+        "id": "jackets-50",
+        "cut": "Straight coach",
+        "construction": "Quilted poplin bound edges",
+        "colour": "Olive Grey"
+      }
+    ]
+  },
+  {
+    "category": "Hoodies",
+    "designs": [
+      {
+        "id": "hoodies-01",
+        "cut": "Regular pullover",
+        "construction": "Brushed fleece with crossover hood",
+        "colour": "Chalk"
+      },
+      {
+        "id": "hoodies-02",
+        "cut": "Regular pullover",
+        "construction": "Loopback with inset pocket",
+        "colour": "Ink"
+      },
+      {
+        "id": "hoodies-03",
+        "cut": "Regular pullover",
+        "construction": "Waffle cotton with extended cuffs",
+        "colour": "Stone"
+      },
+      {
+        "id": "hoodies-04",
+        "cut": "Regular pullover",
+        "construction": "Double knit with gusset",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "hoodies-05",
+        "cut": "Regular pullover",
+        "construction": "Slub fleece with elbow panels",
+        "colour": "Umber"
+      },
+      {
+        "id": "hoodies-06",
+        "cut": "Regular pullover",
+        "construction": "Recycled fleece with offset seams",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "hoodies-07",
+        "cut": "Regular pullover",
+        "construction": "Velour with lined hood",
+        "colour": "Graphite"
+      },
+      {
+        "id": "hoodies-08",
+        "cut": "Regular pullover",
+        "construction": "Interlock with side zip",
+        "colour": "Sand"
+      },
+      {
+        "id": "hoodies-09",
+        "cut": "Regular pullover",
+        "construction": "Terry with split hem",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "hoodies-10",
+        "cut": "Regular pullover",
+        "construction": "Ponte with flatlock binding",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "hoodies-11",
+        "cut": "Boxy pullover",
+        "construction": "Brushed fleece with crossover hood",
+        "colour": "Ink"
+      },
+      {
+        "id": "hoodies-12",
+        "cut": "Boxy pullover",
+        "construction": "Loopback with inset pocket",
+        "colour": "Stone"
+      },
+      {
+        "id": "hoodies-13",
+        "cut": "Boxy pullover",
+        "construction": "Waffle cotton with extended cuffs",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "hoodies-14",
+        "cut": "Boxy pullover",
+        "construction": "Double knit with gusset",
+        "colour": "Umber"
+      },
+      {
+        "id": "hoodies-15",
+        "cut": "Boxy pullover",
+        "construction": "Slub fleece with elbow panels",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "hoodies-16",
+        "cut": "Boxy pullover",
+        "construction": "Recycled fleece with offset seams",
+        "colour": "Graphite"
+      },
+      {
+        "id": "hoodies-17",
+        "cut": "Boxy pullover",
+        "construction": "Velour with lined hood",
+        "colour": "Sand"
+      },
+      {
+        "id": "hoodies-18",
+        "cut": "Boxy pullover",
+        "construction": "Interlock with side zip",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "hoodies-19",
+        "cut": "Boxy pullover",
+        "construction": "Terry with split hem",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "hoodies-20",
+        "cut": "Boxy pullover",
+        "construction": "Ponte with flatlock binding",
+        "colour": "Chalk"
+      },
+      {
+        "id": "hoodies-21",
+        "cut": "Cropped zip",
+        "construction": "Brushed fleece with crossover hood",
+        "colour": "Stone"
+      },
+      {
+        "id": "hoodies-22",
+        "cut": "Cropped zip",
+        "construction": "Loopback with inset pocket",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "hoodies-23",
+        "cut": "Cropped zip",
+        "construction": "Waffle cotton with extended cuffs",
+        "colour": "Umber"
+      },
+      {
+        "id": "hoodies-24",
+        "cut": "Cropped zip",
+        "construction": "Double knit with gusset",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "hoodies-25",
+        "cut": "Cropped zip",
+        "construction": "Slub fleece with elbow panels",
+        "colour": "Graphite"
+      },
+      {
+        "id": "hoodies-26",
+        "cut": "Cropped zip",
+        "construction": "Recycled fleece with offset seams",
+        "colour": "Sand"
+      },
+      {
+        "id": "hoodies-27",
+        "cut": "Cropped zip",
+        "construction": "Velour with lined hood",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "hoodies-28",
+        "cut": "Cropped zip",
+        "construction": "Interlock with side zip",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "hoodies-29",
+        "cut": "Cropped zip",
+        "construction": "Terry with split hem",
+        "colour": "Chalk"
+      },
+      {
+        "id": "hoodies-30",
+        "cut": "Cropped zip",
+        "construction": "Ponte with flatlock binding",
+        "colour": "Ink"
+      },
+      {
+        "id": "hoodies-31",
+        "cut": "Longline zip",
+        "construction": "Brushed fleece with crossover hood",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "hoodies-32",
+        "cut": "Longline zip",
+        "construction": "Loopback with inset pocket",
+        "colour": "Umber"
+      },
+      {
+        "id": "hoodies-33",
+        "cut": "Longline zip",
+        "construction": "Waffle cotton with extended cuffs",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "hoodies-34",
+        "cut": "Longline zip",
+        "construction": "Double knit with gusset",
+        "colour": "Graphite"
+      },
+      {
+        "id": "hoodies-35",
+        "cut": "Longline zip",
+        "construction": "Slub fleece with elbow panels",
+        "colour": "Sand"
+      },
+      {
+        "id": "hoodies-36",
+        "cut": "Longline zip",
+        "construction": "Recycled fleece with offset seams",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "hoodies-37",
+        "cut": "Longline zip",
+        "construction": "Velour with lined hood",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "hoodies-38",
+        "cut": "Longline zip",
+        "construction": "Interlock with side zip",
+        "colour": "Chalk"
+      },
+      {
+        "id": "hoodies-39",
+        "cut": "Longline zip",
+        "construction": "Terry with split hem",
+        "colour": "Ink"
+      },
+      {
+        "id": "hoodies-40",
+        "cut": "Longline zip",
+        "construction": "Ponte with flatlock binding",
+        "colour": "Stone"
+      },
+      {
+        "id": "hoodies-41",
+        "cut": "Raglan pullover",
+        "construction": "Brushed fleece with crossover hood",
+        "colour": "Umber"
+      },
+      {
+        "id": "hoodies-42",
+        "cut": "Raglan pullover",
+        "construction": "Loopback with inset pocket",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "hoodies-43",
+        "cut": "Raglan pullover",
+        "construction": "Waffle cotton with extended cuffs",
+        "colour": "Graphite"
+      },
+      {
+        "id": "hoodies-44",
+        "cut": "Raglan pullover",
+        "construction": "Double knit with gusset",
+        "colour": "Sand"
+      },
+      {
+        "id": "hoodies-45",
+        "cut": "Raglan pullover",
+        "construction": "Slub fleece with elbow panels",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "hoodies-46",
+        "cut": "Raglan pullover",
+        "construction": "Recycled fleece with offset seams",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "hoodies-47",
+        "cut": "Raglan pullover",
+        "construction": "Velour with lined hood",
+        "colour": "Chalk"
+      },
+      {
+        "id": "hoodies-48",
+        "cut": "Raglan pullover",
+        "construction": "Interlock with side zip",
+        "colour": "Ink"
+      },
+      {
+        "id": "hoodies-49",
+        "cut": "Raglan pullover",
+        "construction": "Terry with split hem",
+        "colour": "Stone"
+      },
+      {
+        "id": "hoodies-50",
+        "cut": "Raglan pullover",
+        "construction": "Ponte with flatlock binding",
+        "colour": "Olive Grey"
+      }
+    ]
+  },
+  {
+    "category": "Sweatshirts",
+    "designs": [
+      {
+        "id": "sweatshirts-01",
+        "cut": "Regular crew",
+        "construction": "Loopback with V insert",
+        "colour": "Chalk"
+      },
+      {
+        "id": "sweatshirts-02",
+        "cut": "Regular crew",
+        "construction": "Brushed fleece with saddle seams",
+        "colour": "Ink"
+      },
+      {
+        "id": "sweatshirts-03",
+        "cut": "Regular crew",
+        "construction": "Waffle with rib cuffs",
+        "colour": "Stone"
+      },
+      {
+        "id": "sweatshirts-04",
+        "cut": "Regular crew",
+        "construction": "Felted wool blend with bound hem",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "sweatshirts-05",
+        "cut": "Regular crew",
+        "construction": "Ponte with concealed welt",
+        "colour": "Umber"
+      },
+      {
+        "id": "sweatshirts-06",
+        "cut": "Regular crew",
+        "construction": "Slub cotton with chest panel",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "sweatshirts-07",
+        "cut": "Regular crew",
+        "construction": "Velour with elbow darts",
+        "colour": "Graphite"
+      },
+      {
+        "id": "sweatshirts-08",
+        "cut": "Regular crew",
+        "construction": "Quilted jersey with split hem",
+        "colour": "Sand"
+      },
+      {
+        "id": "sweatshirts-09",
+        "cut": "Regular crew",
+        "construction": "Pique with twin needle collar",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "sweatshirts-10",
+        "cut": "Regular crew",
+        "construction": "French terry with side panels",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "sweatshirts-11",
+        "cut": "Cropped boxy crew",
+        "construction": "Loopback with V insert",
+        "colour": "Ink"
+      },
+      {
+        "id": "sweatshirts-12",
+        "cut": "Cropped boxy crew",
+        "construction": "Brushed fleece with saddle seams",
+        "colour": "Stone"
+      },
+      {
+        "id": "sweatshirts-13",
+        "cut": "Cropped boxy crew",
+        "construction": "Waffle with rib cuffs",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "sweatshirts-14",
+        "cut": "Cropped boxy crew",
+        "construction": "Felted wool blend with bound hem",
+        "colour": "Umber"
+      },
+      {
+        "id": "sweatshirts-15",
+        "cut": "Cropped boxy crew",
+        "construction": "Ponte with concealed welt",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "sweatshirts-16",
+        "cut": "Cropped boxy crew",
+        "construction": "Slub cotton with chest panel",
+        "colour": "Graphite"
+      },
+      {
+        "id": "sweatshirts-17",
+        "cut": "Cropped boxy crew",
+        "construction": "Velour with elbow darts",
+        "colour": "Sand"
+      },
+      {
+        "id": "sweatshirts-18",
+        "cut": "Cropped boxy crew",
+        "construction": "Quilted jersey with split hem",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "sweatshirts-19",
+        "cut": "Cropped boxy crew",
+        "construction": "Pique with twin needle collar",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "sweatshirts-20",
+        "cut": "Cropped boxy crew",
+        "construction": "French terry with side panels",
+        "colour": "Chalk"
+      },
+      {
+        "id": "sweatshirts-21",
+        "cut": "Relaxed funnel",
+        "construction": "Loopback with V insert",
+        "colour": "Stone"
+      },
+      {
+        "id": "sweatshirts-22",
+        "cut": "Relaxed funnel",
+        "construction": "Brushed fleece with saddle seams",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "sweatshirts-23",
+        "cut": "Relaxed funnel",
+        "construction": "Waffle with rib cuffs",
+        "colour": "Umber"
+      },
+      {
+        "id": "sweatshirts-24",
+        "cut": "Relaxed funnel",
+        "construction": "Felted wool blend with bound hem",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "sweatshirts-25",
+        "cut": "Relaxed funnel",
+        "construction": "Ponte with concealed welt",
+        "colour": "Graphite"
+      },
+      {
+        "id": "sweatshirts-26",
+        "cut": "Relaxed funnel",
+        "construction": "Slub cotton with chest panel",
+        "colour": "Sand"
+      },
+      {
+        "id": "sweatshirts-27",
+        "cut": "Relaxed funnel",
+        "construction": "Velour with elbow darts",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "sweatshirts-28",
+        "cut": "Relaxed funnel",
+        "construction": "Quilted jersey with split hem",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "sweatshirts-29",
+        "cut": "Relaxed funnel",
+        "construction": "Pique with twin needle collar",
+        "colour": "Chalk"
+      },
+      {
+        "id": "sweatshirts-30",
+        "cut": "Relaxed funnel",
+        "construction": "French terry with side panels",
+        "colour": "Ink"
+      },
+      {
+        "id": "sweatshirts-31",
+        "cut": "Longline boatneck",
+        "construction": "Loopback with V insert",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "sweatshirts-32",
+        "cut": "Longline boatneck",
+        "construction": "Brushed fleece with saddle seams",
+        "colour": "Umber"
+      },
+      {
+        "id": "sweatshirts-33",
+        "cut": "Longline boatneck",
+        "construction": "Waffle with rib cuffs",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "sweatshirts-34",
+        "cut": "Longline boatneck",
+        "construction": "Felted wool blend with bound hem",
+        "colour": "Graphite"
+      },
+      {
+        "id": "sweatshirts-35",
+        "cut": "Longline boatneck",
+        "construction": "Ponte with concealed welt",
+        "colour": "Sand"
+      },
+      {
+        "id": "sweatshirts-36",
+        "cut": "Longline boatneck",
+        "construction": "Slub cotton with chest panel",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "sweatshirts-37",
+        "cut": "Longline boatneck",
+        "construction": "Velour with elbow darts",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "sweatshirts-38",
+        "cut": "Longline boatneck",
+        "construction": "Quilted jersey with split hem",
+        "colour": "Chalk"
+      },
+      {
+        "id": "sweatshirts-39",
+        "cut": "Longline boatneck",
+        "construction": "Pique with twin needle collar",
+        "colour": "Ink"
+      },
+      {
+        "id": "sweatshirts-40",
+        "cut": "Longline boatneck",
+        "construction": "French terry with side panels",
+        "colour": "Stone"
+      },
+      {
+        "id": "sweatshirts-41",
+        "cut": "Raglan half zip",
+        "construction": "Loopback with V insert",
+        "colour": "Umber"
+      },
+      {
+        "id": "sweatshirts-42",
+        "cut": "Raglan half zip",
+        "construction": "Brushed fleece with saddle seams",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "sweatshirts-43",
+        "cut": "Raglan half zip",
+        "construction": "Waffle with rib cuffs",
+        "colour": "Graphite"
+      },
+      {
+        "id": "sweatshirts-44",
+        "cut": "Raglan half zip",
+        "construction": "Felted wool blend with bound hem",
+        "colour": "Sand"
+      },
+      {
+        "id": "sweatshirts-45",
+        "cut": "Raglan half zip",
+        "construction": "Ponte with concealed welt",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "sweatshirts-46",
+        "cut": "Raglan half zip",
+        "construction": "Slub cotton with chest panel",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "sweatshirts-47",
+        "cut": "Raglan half zip",
+        "construction": "Velour with elbow darts",
+        "colour": "Chalk"
+      },
+      {
+        "id": "sweatshirts-48",
+        "cut": "Raglan half zip",
+        "construction": "Quilted jersey with split hem",
+        "colour": "Ink"
+      },
+      {
+        "id": "sweatshirts-49",
+        "cut": "Raglan half zip",
+        "construction": "Pique with twin needle collar",
+        "colour": "Stone"
+      },
+      {
+        "id": "sweatshirts-50",
+        "cut": "Raglan half zip",
+        "construction": "French terry with side panels",
+        "colour": "Olive Grey"
+      }
+    ]
+  },
+  {
+    "category": "Coats",
+    "designs": [
+      {
+        "id": "coats-01",
+        "cut": "Straight knee coat",
+        "construction": "Wool melton with storm collar",
+        "colour": "Chalk"
+      },
+      {
+        "id": "coats-02",
+        "cut": "Straight knee coat",
+        "construction": "Cotton gabardine back vent",
+        "colour": "Ink"
+      },
+      {
+        "id": "coats-03",
+        "cut": "Straight knee coat",
+        "construction": "Brushed herringbone with tab cuffs",
+        "colour": "Stone"
+      },
+      {
+        "id": "coats-04",
+        "cut": "Straight knee coat",
+        "construction": "Wool twill with raglan sleeve",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "coats-05",
+        "cut": "Straight knee coat",
+        "construction": "Waxed canvas lined hood",
+        "colour": "Umber"
+      },
+      {
+        "id": "coats-06",
+        "cut": "Straight knee coat",
+        "construction": "Double cloth with hidden snaps",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "coats-07",
+        "cut": "Straight knee coat",
+        "construction": "Quilted nylon with stand collar",
+        "colour": "Graphite"
+      },
+      {
+        "id": "coats-08",
+        "cut": "Straight knee coat",
+        "construction": "Corduroy with throat latch",
+        "colour": "Sand"
+      },
+      {
+        "id": "coats-09",
+        "cut": "Straight knee coat",
+        "construction": "Donegal wool with flap wells",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "coats-10",
+        "cut": "Straight knee coat",
+        "construction": "Twill with detachable liner",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "coats-11",
+        "cut": "Belted calf coat",
+        "construction": "Wool melton with storm collar",
+        "colour": "Ink"
+      },
+      {
+        "id": "coats-12",
+        "cut": "Belted calf coat",
+        "construction": "Cotton gabardine back vent",
+        "colour": "Stone"
+      },
+      {
+        "id": "coats-13",
+        "cut": "Belted calf coat",
+        "construction": "Brushed herringbone with tab cuffs",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "coats-14",
+        "cut": "Belted calf coat",
+        "construction": "Wool twill with raglan sleeve",
+        "colour": "Umber"
+      },
+      {
+        "id": "coats-15",
+        "cut": "Belted calf coat",
+        "construction": "Waxed canvas lined hood",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "coats-16",
+        "cut": "Belted calf coat",
+        "construction": "Double cloth with hidden snaps",
+        "colour": "Graphite"
+      },
+      {
+        "id": "coats-17",
+        "cut": "Belted calf coat",
+        "construction": "Quilted nylon with stand collar",
+        "colour": "Sand"
+      },
+      {
+        "id": "coats-18",
+        "cut": "Belted calf coat",
+        "construction": "Corduroy with throat latch",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "coats-19",
+        "cut": "Belted calf coat",
+        "construction": "Donegal wool with flap wells",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "coats-20",
+        "cut": "Belted calf coat",
+        "construction": "Twill with detachable liner",
+        "colour": "Chalk"
+      },
+      {
+        "id": "coats-21",
+        "cut": "Boxy car coat",
+        "construction": "Wool melton with storm collar",
+        "colour": "Stone"
+      },
+      {
+        "id": "coats-22",
+        "cut": "Boxy car coat",
+        "construction": "Cotton gabardine back vent",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "coats-23",
+        "cut": "Boxy car coat",
+        "construction": "Brushed herringbone with tab cuffs",
+        "colour": "Umber"
+      },
+      {
+        "id": "coats-24",
+        "cut": "Boxy car coat",
+        "construction": "Wool twill with raglan sleeve",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "coats-25",
+        "cut": "Boxy car coat",
+        "construction": "Waxed canvas lined hood",
+        "colour": "Graphite"
+      },
+      {
+        "id": "coats-26",
+        "cut": "Boxy car coat",
+        "construction": "Double cloth with hidden snaps",
+        "colour": "Sand"
+      },
+      {
+        "id": "coats-27",
+        "cut": "Boxy car coat",
+        "construction": "Quilted nylon with stand collar",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "coats-28",
+        "cut": "Boxy car coat",
+        "construction": "Corduroy with throat latch",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "coats-29",
+        "cut": "Boxy car coat",
+        "construction": "Donegal wool with flap wells",
+        "colour": "Chalk"
+      },
+      {
+        "id": "coats-30",
+        "cut": "Boxy car coat",
+        "construction": "Twill with detachable liner",
+        "colour": "Ink"
+      },
+      {
+        "id": "coats-31",
+        "cut": "Fitted overcoat",
+        "construction": "Wool melton with storm collar",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "coats-32",
+        "cut": "Fitted overcoat",
+        "construction": "Cotton gabardine back vent",
+        "colour": "Umber"
+      },
+      {
+        "id": "coats-33",
+        "cut": "Fitted overcoat",
+        "construction": "Brushed herringbone with tab cuffs",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "coats-34",
+        "cut": "Fitted overcoat",
+        "construction": "Wool twill with raglan sleeve",
+        "colour": "Graphite"
+      },
+      {
+        "id": "coats-35",
+        "cut": "Fitted overcoat",
+        "construction": "Waxed canvas lined hood",
+        "colour": "Sand"
+      },
+      {
+        "id": "coats-36",
+        "cut": "Fitted overcoat",
+        "construction": "Double cloth with hidden snaps",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "coats-37",
+        "cut": "Fitted overcoat",
+        "construction": "Quilted nylon with stand collar",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "coats-38",
+        "cut": "Fitted overcoat",
+        "construction": "Corduroy with throat latch",
+        "colour": "Chalk"
+      },
+      {
+        "id": "coats-39",
+        "cut": "Fitted overcoat",
+        "construction": "Donegal wool with flap wells",
+        "colour": "Ink"
+      },
+      {
+        "id": "coats-40",
+        "cut": "Fitted overcoat",
+        "construction": "Twill with detachable liner",
+        "colour": "Stone"
+      },
+      {
+        "id": "coats-41",
+        "cut": "Relaxed ankle coat",
+        "construction": "Wool melton with storm collar",
+        "colour": "Umber"
+      },
+      {
+        "id": "coats-42",
+        "cut": "Relaxed ankle coat",
+        "construction": "Cotton gabardine back vent",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "coats-43",
+        "cut": "Relaxed ankle coat",
+        "construction": "Brushed herringbone with tab cuffs",
+        "colour": "Graphite"
+      },
+      {
+        "id": "coats-44",
+        "cut": "Relaxed ankle coat",
+        "construction": "Wool twill with raglan sleeve",
+        "colour": "Sand"
+      },
+      {
+        "id": "coats-45",
+        "cut": "Relaxed ankle coat",
+        "construction": "Waxed canvas lined hood",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "coats-46",
+        "cut": "Relaxed ankle coat",
+        "construction": "Double cloth with hidden snaps",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "coats-47",
+        "cut": "Relaxed ankle coat",
+        "construction": "Quilted nylon with stand collar",
+        "colour": "Chalk"
+      },
+      {
+        "id": "coats-48",
+        "cut": "Relaxed ankle coat",
+        "construction": "Corduroy with throat latch",
+        "colour": "Ink"
+      },
+      {
+        "id": "coats-49",
+        "cut": "Relaxed ankle coat",
+        "construction": "Donegal wool with flap wells",
+        "colour": "Stone"
+      },
+      {
+        "id": "coats-50",
+        "cut": "Relaxed ankle coat",
+        "construction": "Twill with detachable liner",
+        "colour": "Olive Grey"
+      }
+    ]
+  },
+  {
+    "category": "Pants",
+    "designs": [
+      {
+        "id": "pants-01",
+        "cut": "Slim tapered",
+        "construction": "Cotton chino with coin pocket",
+        "colour": "Chalk"
+      },
+      {
+        "id": "pants-02",
+        "cut": "Slim tapered",
+        "construction": "Wool flannel with side tabs",
+        "colour": "Ink"
+      },
+      {
+        "id": "pants-03",
+        "cut": "Slim tapered",
+        "construction": "Linen twill with single pleat",
+        "colour": "Stone"
+      },
+      {
+        "id": "pants-04",
+        "cut": "Slim tapered",
+        "construction": "Stretch cotton with elastic back",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "pants-05",
+        "cut": "Slim tapered",
+        "construction": "Denim with button fly",
+        "colour": "Umber"
+      },
+      {
+        "id": "pants-06",
+        "cut": "Slim tapered",
+        "construction": "Herringbone with pressed crease",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "pants-07",
+        "cut": "Slim tapered",
+        "construction": "Moleskin with patch seat pockets",
+        "colour": "Graphite"
+      },
+      {
+        "id": "pants-08",
+        "cut": "Slim tapered",
+        "construction": "Ripstop with articulated knees",
+        "colour": "Sand"
+      },
+      {
+        "id": "pants-09",
+        "cut": "Slim tapered",
+        "construction": "Corduroy with welt pockets",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "pants-10",
+        "cut": "Slim tapered",
+        "construction": "Gabardine with turnups",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "pants-11",
+        "cut": "Straight mid rise",
+        "construction": "Cotton chino with coin pocket",
+        "colour": "Ink"
+      },
+      {
+        "id": "pants-12",
+        "cut": "Straight mid rise",
+        "construction": "Wool flannel with side tabs",
+        "colour": "Stone"
+      },
+      {
+        "id": "pants-13",
+        "cut": "Straight mid rise",
+        "construction": "Linen twill with single pleat",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "pants-14",
+        "cut": "Straight mid rise",
+        "construction": "Stretch cotton with elastic back",
+        "colour": "Umber"
+      },
+      {
+        "id": "pants-15",
+        "cut": "Straight mid rise",
+        "construction": "Denim with button fly",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "pants-16",
+        "cut": "Straight mid rise",
+        "construction": "Herringbone with pressed crease",
+        "colour": "Graphite"
+      },
+      {
+        "id": "pants-17",
+        "cut": "Straight mid rise",
+        "construction": "Moleskin with patch seat pockets",
+        "colour": "Sand"
+      },
+      {
+        "id": "pants-18",
+        "cut": "Straight mid rise",
+        "construction": "Ripstop with articulated knees",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "pants-19",
+        "cut": "Straight mid rise",
+        "construction": "Corduroy with welt pockets",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "pants-20",
+        "cut": "Straight mid rise",
+        "construction": "Gabardine with turnups",
+        "colour": "Chalk"
+      },
+      {
+        "id": "pants-21",
+        "cut": "Athletic taper",
+        "construction": "Cotton chino with coin pocket",
+        "colour": "Stone"
+      },
+      {
+        "id": "pants-22",
+        "cut": "Athletic taper",
+        "construction": "Wool flannel with side tabs",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "pants-23",
+        "cut": "Athletic taper",
+        "construction": "Linen twill with single pleat",
+        "colour": "Umber"
+      },
+      {
+        "id": "pants-24",
+        "cut": "Athletic taper",
+        "construction": "Stretch cotton with elastic back",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "pants-25",
+        "cut": "Athletic taper",
+        "construction": "Denim with button fly",
+        "colour": "Graphite"
+      },
+      {
+        "id": "pants-26",
+        "cut": "Athletic taper",
+        "construction": "Herringbone with pressed crease",
+        "colour": "Sand"
+      },
+      {
+        "id": "pants-27",
+        "cut": "Athletic taper",
+        "construction": "Moleskin with patch seat pockets",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "pants-28",
+        "cut": "Athletic taper",
+        "construction": "Ripstop with articulated knees",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "pants-29",
+        "cut": "Athletic taper",
+        "construction": "Corduroy with welt pockets",
+        "colour": "Chalk"
+      },
+      {
+        "id": "pants-30",
+        "cut": "Athletic taper",
+        "construction": "Gabardine with turnups",
+        "colour": "Ink"
+      },
+      {
+        "id": "pants-31",
+        "cut": "Relaxed straight",
+        "construction": "Cotton chino with coin pocket",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "pants-32",
+        "cut": "Relaxed straight",
+        "construction": "Wool flannel with side tabs",
+        "colour": "Umber"
+      },
+      {
+        "id": "pants-33",
+        "cut": "Relaxed straight",
+        "construction": "Linen twill with single pleat",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "pants-34",
+        "cut": "Relaxed straight",
+        "construction": "Stretch cotton with elastic back",
+        "colour": "Graphite"
+      },
+      {
+        "id": "pants-35",
+        "cut": "Relaxed straight",
+        "construction": "Denim with button fly",
+        "colour": "Sand"
+      },
+      {
+        "id": "pants-36",
+        "cut": "Relaxed straight",
+        "construction": "Herringbone with pressed crease",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "pants-37",
+        "cut": "Relaxed straight",
+        "construction": "Moleskin with patch seat pockets",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "pants-38",
+        "cut": "Relaxed straight",
+        "construction": "Ripstop with articulated knees",
+        "colour": "Chalk"
+      },
+      {
+        "id": "pants-39",
+        "cut": "Relaxed straight",
+        "construction": "Corduroy with welt pockets",
+        "colour": "Ink"
+      },
+      {
+        "id": "pants-40",
+        "cut": "Relaxed straight",
+        "construction": "Gabardine with turnups",
+        "colour": "Stone"
+      },
+      {
+        "id": "pants-41",
+        "cut": "High rise bootcut",
+        "construction": "Cotton chino with coin pocket",
+        "colour": "Umber"
+      },
+      {
+        "id": "pants-42",
+        "cut": "High rise bootcut",
+        "construction": "Wool flannel with side tabs",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "pants-43",
+        "cut": "High rise bootcut",
+        "construction": "Linen twill with single pleat",
+        "colour": "Graphite"
+      },
+      {
+        "id": "pants-44",
+        "cut": "High rise bootcut",
+        "construction": "Stretch cotton with elastic back",
+        "colour": "Sand"
+      },
+      {
+        "id": "pants-45",
+        "cut": "High rise bootcut",
+        "construction": "Denim with button fly",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "pants-46",
+        "cut": "High rise bootcut",
+        "construction": "Herringbone with pressed crease",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "pants-47",
+        "cut": "High rise bootcut",
+        "construction": "Moleskin with patch seat pockets",
+        "colour": "Chalk"
+      },
+      {
+        "id": "pants-48",
+        "cut": "High rise bootcut",
+        "construction": "Ripstop with articulated knees",
+        "colour": "Ink"
+      },
+      {
+        "id": "pants-49",
+        "cut": "High rise bootcut",
+        "construction": "Corduroy with welt pockets",
+        "colour": "Stone"
+      },
+      {
+        "id": "pants-50",
+        "cut": "High rise bootcut",
+        "construction": "Gabardine with turnups",
+        "colour": "Olive Grey"
+      }
+    ]
+  },
+  {
+    "category": "Baggy Pants",
+    "designs": [
+      {
+        "id": "baggy-pants-01",
+        "cut": "Wide straight",
+        "construction": "Denim with knee darts",
+        "colour": "Chalk"
+      },
+      {
+        "id": "baggy-pants-02",
+        "cut": "Wide straight",
+        "construction": "Twill with inverted pleats",
+        "colour": "Ink"
+      },
+      {
+        "id": "baggy-pants-03",
+        "cut": "Wide straight",
+        "construction": "Canvas with carpenter loop",
+        "colour": "Stone"
+      },
+      {
+        "id": "baggy-pants-04",
+        "cut": "Wide straight",
+        "construction": "Ripstop with cargo gussets",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "baggy-pants-05",
+        "cut": "Wide straight",
+        "construction": "Corduroy with curved side panels",
+        "colour": "Umber"
+      },
+      {
+        "id": "baggy-pants-06",
+        "cut": "Wide straight",
+        "construction": "Wool blend with double pleats",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "baggy-pants-07",
+        "cut": "Wide straight",
+        "construction": "Linen with wrap waist",
+        "colour": "Graphite"
+      },
+      {
+        "id": "baggy-pants-08",
+        "cut": "Wide straight",
+        "construction": "Nylon with toggle hems",
+        "colour": "Sand"
+      },
+      {
+        "id": "baggy-pants-09",
+        "cut": "Wide straight",
+        "construction": "Terry with flat drawcord",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "baggy-pants-10",
+        "cut": "Wide straight",
+        "construction": "Herringbone with utility welt",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "baggy-pants-11",
+        "cut": "Barrel leg",
+        "construction": "Denim with knee darts",
+        "colour": "Ink"
+      },
+      {
+        "id": "baggy-pants-12",
+        "cut": "Barrel leg",
+        "construction": "Twill with inverted pleats",
+        "colour": "Stone"
+      },
+      {
+        "id": "baggy-pants-13",
+        "cut": "Barrel leg",
+        "construction": "Canvas with carpenter loop",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "baggy-pants-14",
+        "cut": "Barrel leg",
+        "construction": "Ripstop with cargo gussets",
+        "colour": "Umber"
+      },
+      {
+        "id": "baggy-pants-15",
+        "cut": "Barrel leg",
+        "construction": "Corduroy with curved side panels",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "baggy-pants-16",
+        "cut": "Barrel leg",
+        "construction": "Wool blend with double pleats",
+        "colour": "Graphite"
+      },
+      {
+        "id": "baggy-pants-17",
+        "cut": "Barrel leg",
+        "construction": "Linen with wrap waist",
+        "colour": "Sand"
+      },
+      {
+        "id": "baggy-pants-18",
+        "cut": "Barrel leg",
+        "construction": "Nylon with toggle hems",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "baggy-pants-19",
+        "cut": "Barrel leg",
+        "construction": "Terry with flat drawcord",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "baggy-pants-20",
+        "cut": "Barrel leg",
+        "construction": "Herringbone with utility welt",
+        "colour": "Chalk"
+      },
+      {
+        "id": "baggy-pants-21",
+        "cut": "Balloon cuff",
+        "construction": "Denim with knee darts",
+        "colour": "Stone"
+      },
+      {
+        "id": "baggy-pants-22",
+        "cut": "Balloon cuff",
+        "construction": "Twill with inverted pleats",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "baggy-pants-23",
+        "cut": "Balloon cuff",
+        "construction": "Canvas with carpenter loop",
+        "colour": "Umber"
+      },
+      {
+        "id": "baggy-pants-24",
+        "cut": "Balloon cuff",
+        "construction": "Ripstop with cargo gussets",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "baggy-pants-25",
+        "cut": "Balloon cuff",
+        "construction": "Corduroy with curved side panels",
+        "colour": "Graphite"
+      },
+      {
+        "id": "baggy-pants-26",
+        "cut": "Balloon cuff",
+        "construction": "Wool blend with double pleats",
+        "colour": "Sand"
+      },
+      {
+        "id": "baggy-pants-27",
+        "cut": "Balloon cuff",
+        "construction": "Linen with wrap waist",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "baggy-pants-28",
+        "cut": "Balloon cuff",
+        "construction": "Nylon with toggle hems",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "baggy-pants-29",
+        "cut": "Balloon cuff",
+        "construction": "Terry with flat drawcord",
+        "colour": "Chalk"
+      },
+      {
+        "id": "baggy-pants-30",
+        "cut": "Balloon cuff",
+        "construction": "Herringbone with utility welt",
+        "colour": "Ink"
+      },
+      {
+        "id": "baggy-pants-31",
+        "cut": "Puddle hem",
+        "construction": "Denim with knee darts",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "baggy-pants-32",
+        "cut": "Puddle hem",
+        "construction": "Twill with inverted pleats",
+        "colour": "Umber"
+      },
+      {
+        "id": "baggy-pants-33",
+        "cut": "Puddle hem",
+        "construction": "Canvas with carpenter loop",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "baggy-pants-34",
+        "cut": "Puddle hem",
+        "construction": "Ripstop with cargo gussets",
+        "colour": "Graphite"
+      },
+      {
+        "id": "baggy-pants-35",
+        "cut": "Puddle hem",
+        "construction": "Corduroy with curved side panels",
+        "colour": "Sand"
+      },
+      {
+        "id": "baggy-pants-36",
+        "cut": "Puddle hem",
+        "construction": "Wool blend with double pleats",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "baggy-pants-37",
+        "cut": "Puddle hem",
+        "construction": "Linen with wrap waist",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "baggy-pants-38",
+        "cut": "Puddle hem",
+        "construction": "Nylon with toggle hems",
+        "colour": "Chalk"
+      },
+      {
+        "id": "baggy-pants-39",
+        "cut": "Puddle hem",
+        "construction": "Terry with flat drawcord",
+        "colour": "Ink"
+      },
+      {
+        "id": "baggy-pants-40",
+        "cut": "Puddle hem",
+        "construction": "Herringbone with utility welt",
+        "colour": "Stone"
+      },
+      {
+        "id": "baggy-pants-41",
+        "cut": "Cropped wide",
+        "construction": "Denim with knee darts",
+        "colour": "Umber"
+      },
+      {
+        "id": "baggy-pants-42",
+        "cut": "Cropped wide",
+        "construction": "Twill with inverted pleats",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "baggy-pants-43",
+        "cut": "Cropped wide",
+        "construction": "Canvas with carpenter loop",
+        "colour": "Graphite"
+      },
+      {
+        "id": "baggy-pants-44",
+        "cut": "Cropped wide",
+        "construction": "Ripstop with cargo gussets",
+        "colour": "Sand"
+      },
+      {
+        "id": "baggy-pants-45",
+        "cut": "Cropped wide",
+        "construction": "Corduroy with curved side panels",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "baggy-pants-46",
+        "cut": "Cropped wide",
+        "construction": "Wool blend with double pleats",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "baggy-pants-47",
+        "cut": "Cropped wide",
+        "construction": "Linen with wrap waist",
+        "colour": "Chalk"
+      },
+      {
+        "id": "baggy-pants-48",
+        "cut": "Cropped wide",
+        "construction": "Nylon with toggle hems",
+        "colour": "Ink"
+      },
+      {
+        "id": "baggy-pants-49",
+        "cut": "Cropped wide",
+        "construction": "Terry with flat drawcord",
+        "colour": "Stone"
+      },
+      {
+        "id": "baggy-pants-50",
+        "cut": "Cropped wide",
+        "construction": "Herringbone with utility welt",
+        "colour": "Olive Grey"
+      }
+    ]
+  },
+  {
+    "category": "Shoes",
+    "designs": [
+      {
+        "id": "shoes-01",
+        "cut": "Low lace-up",
+        "construction": "Pebbled leather lug sole",
+        "colour": "Chalk"
+      },
+      {
+        "id": "shoes-02",
+        "cut": "Low lace-up",
+        "construction": "Suede crepe sole",
+        "colour": "Ink"
+      },
+      {
+        "id": "shoes-03",
+        "cut": "Low lace-up",
+        "construction": "Canvas foxed rubber",
+        "colour": "Stone"
+      },
+      {
+        "id": "shoes-04",
+        "cut": "Low lace-up",
+        "construction": "Woven textile cupsole",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "shoes-05",
+        "cut": "Low lace-up",
+        "construction": "Smooth leather stitched welt",
+        "colour": "Umber"
+      },
+      {
+        "id": "shoes-06",
+        "cut": "Low lace-up",
+        "construction": "Nubuck wedge sole",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "shoes-07",
+        "cut": "Low lace-up",
+        "construction": "Grain leather ridged rubber",
+        "colour": "Graphite"
+      },
+      {
+        "id": "shoes-08",
+        "cut": "Low lace-up",
+        "construction": "Mesh and suede segmented sole",
+        "colour": "Sand"
+      },
+      {
+        "id": "shoes-09",
+        "cut": "Low lace-up",
+        "construction": "Waxed canvas rubber toe",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "shoes-10",
+        "cut": "Low lace-up",
+        "construction": "Brushed leather contrast midsole",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "shoes-11",
+        "cut": "Slip-on",
+        "construction": "Pebbled leather lug sole",
+        "colour": "Ink"
+      },
+      {
+        "id": "shoes-12",
+        "cut": "Slip-on",
+        "construction": "Suede crepe sole",
+        "colour": "Stone"
+      },
+      {
+        "id": "shoes-13",
+        "cut": "Slip-on",
+        "construction": "Canvas foxed rubber",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "shoes-14",
+        "cut": "Slip-on",
+        "construction": "Woven textile cupsole",
+        "colour": "Umber"
+      },
+      {
+        "id": "shoes-15",
+        "cut": "Slip-on",
+        "construction": "Smooth leather stitched welt",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "shoes-16",
+        "cut": "Slip-on",
+        "construction": "Nubuck wedge sole",
+        "colour": "Graphite"
+      },
+      {
+        "id": "shoes-17",
+        "cut": "Slip-on",
+        "construction": "Grain leather ridged rubber",
+        "colour": "Sand"
+      },
+      {
+        "id": "shoes-18",
+        "cut": "Slip-on",
+        "construction": "Mesh and suede segmented sole",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "shoes-19",
+        "cut": "Slip-on",
+        "construction": "Waxed canvas rubber toe",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "shoes-20",
+        "cut": "Slip-on",
+        "construction": "Brushed leather contrast midsole",
+        "colour": "Chalk"
+      },
+      {
+        "id": "shoes-21",
+        "cut": "Ankle boot",
+        "construction": "Pebbled leather lug sole",
+        "colour": "Stone"
+      },
+      {
+        "id": "shoes-22",
+        "cut": "Ankle boot",
+        "construction": "Suede crepe sole",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "shoes-23",
+        "cut": "Ankle boot",
+        "construction": "Canvas foxed rubber",
+        "colour": "Umber"
+      },
+      {
+        "id": "shoes-24",
+        "cut": "Ankle boot",
+        "construction": "Woven textile cupsole",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "shoes-25",
+        "cut": "Ankle boot",
+        "construction": "Smooth leather stitched welt",
+        "colour": "Graphite"
+      },
+      {
+        "id": "shoes-26",
+        "cut": "Ankle boot",
+        "construction": "Nubuck wedge sole",
+        "colour": "Sand"
+      },
+      {
+        "id": "shoes-27",
+        "cut": "Ankle boot",
+        "construction": "Grain leather ridged rubber",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "shoes-28",
+        "cut": "Ankle boot",
+        "construction": "Mesh and suede segmented sole",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "shoes-29",
+        "cut": "Ankle boot",
+        "construction": "Waxed canvas rubber toe",
+        "colour": "Chalk"
+      },
+      {
+        "id": "shoes-30",
+        "cut": "Ankle boot",
+        "construction": "Brushed leather contrast midsole",
+        "colour": "Ink"
+      },
+      {
+        "id": "shoes-31",
+        "cut": "High lace-up",
+        "construction": "Pebbled leather lug sole",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "shoes-32",
+        "cut": "High lace-up",
+        "construction": "Suede crepe sole",
+        "colour": "Umber"
+      },
+      {
+        "id": "shoes-33",
+        "cut": "High lace-up",
+        "construction": "Canvas foxed rubber",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "shoes-34",
+        "cut": "High lace-up",
+        "construction": "Woven textile cupsole",
+        "colour": "Graphite"
+      },
+      {
+        "id": "shoes-35",
+        "cut": "High lace-up",
+        "construction": "Smooth leather stitched welt",
+        "colour": "Sand"
+      },
+      {
+        "id": "shoes-36",
+        "cut": "High lace-up",
+        "construction": "Nubuck wedge sole",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "shoes-37",
+        "cut": "High lace-up",
+        "construction": "Grain leather ridged rubber",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "shoes-38",
+        "cut": "High lace-up",
+        "construction": "Mesh and suede segmented sole",
+        "colour": "Chalk"
+      },
+      {
+        "id": "shoes-39",
+        "cut": "High lace-up",
+        "construction": "Waxed canvas rubber toe",
+        "colour": "Ink"
+      },
+      {
+        "id": "shoes-40",
+        "cut": "High lace-up",
+        "construction": "Brushed leather contrast midsole",
+        "colour": "Stone"
+      },
+      {
+        "id": "shoes-41",
+        "cut": "Low buckle",
+        "construction": "Pebbled leather lug sole",
+        "colour": "Umber"
+      },
+      {
+        "id": "shoes-42",
+        "cut": "Low buckle",
+        "construction": "Suede crepe sole",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "shoes-43",
+        "cut": "Low buckle",
+        "construction": "Canvas foxed rubber",
+        "colour": "Graphite"
+      },
+      {
+        "id": "shoes-44",
+        "cut": "Low buckle",
+        "construction": "Woven textile cupsole",
+        "colour": "Sand"
+      },
+      {
+        "id": "shoes-45",
+        "cut": "Low buckle",
+        "construction": "Smooth leather stitched welt",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "shoes-46",
+        "cut": "Low buckle",
+        "construction": "Nubuck wedge sole",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "shoes-47",
+        "cut": "Low buckle",
+        "construction": "Grain leather ridged rubber",
+        "colour": "Chalk"
+      },
+      {
+        "id": "shoes-48",
+        "cut": "Low buckle",
+        "construction": "Mesh and suede segmented sole",
+        "colour": "Ink"
+      },
+      {
+        "id": "shoes-49",
+        "cut": "Low buckle",
+        "construction": "Waxed canvas rubber toe",
+        "colour": "Stone"
+      },
+      {
+        "id": "shoes-50",
+        "cut": "Low buckle",
+        "construction": "Brushed leather contrast midsole",
+        "colour": "Olive Grey"
+      }
+    ]
+  },
+  {
+    "category": "Sunglasses",
+    "designs": [
+      {
+        "id": "sunglasses-01",
+        "cut": "Soft square",
+        "construction": "Matte acetate keyhole bridge",
+        "colour": "Chalk"
+      },
+      {
+        "id": "sunglasses-02",
+        "cut": "Soft square",
+        "construction": "Polished acetate saddle bridge",
+        "colour": "Ink"
+      },
+      {
+        "id": "sunglasses-03",
+        "cut": "Soft square",
+        "construction": "Brushed titanium adjustable pads",
+        "colour": "Stone"
+      },
+      {
+        "id": "sunglasses-04",
+        "cut": "Soft square",
+        "construction": "Steel double bridge",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "sunglasses-05",
+        "cut": "Soft square",
+        "construction": "Bio acetate translucent rims",
+        "colour": "Umber"
+      },
+      {
+        "id": "sunglasses-06",
+        "cut": "Soft square",
+        "construction": "Acetate with exposed core temples",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "sunglasses-07",
+        "cut": "Soft square",
+        "construction": "Aluminium sprung hinges",
+        "colour": "Graphite"
+      },
+      {
+        "id": "sunglasses-08",
+        "cut": "Soft square",
+        "construction": "Steel rim with acetate brow",
+        "colour": "Sand"
+      },
+      {
+        "id": "sunglasses-09",
+        "cut": "Soft square",
+        "construction": "Titanium with slim skull temples",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "sunglasses-10",
+        "cut": "Soft square",
+        "construction": "Layered acetate with bevelled rims",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "sunglasses-11",
+        "cut": "Panto",
+        "construction": "Matte acetate keyhole bridge",
+        "colour": "Ink"
+      },
+      {
+        "id": "sunglasses-12",
+        "cut": "Panto",
+        "construction": "Polished acetate saddle bridge",
+        "colour": "Stone"
+      },
+      {
+        "id": "sunglasses-13",
+        "cut": "Panto",
+        "construction": "Brushed titanium adjustable pads",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "sunglasses-14",
+        "cut": "Panto",
+        "construction": "Steel double bridge",
+        "colour": "Umber"
+      },
+      {
+        "id": "sunglasses-15",
+        "cut": "Panto",
+        "construction": "Bio acetate translucent rims",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "sunglasses-16",
+        "cut": "Panto",
+        "construction": "Acetate with exposed core temples",
+        "colour": "Graphite"
+      },
+      {
+        "id": "sunglasses-17",
+        "cut": "Panto",
+        "construction": "Aluminium sprung hinges",
+        "colour": "Sand"
+      },
+      {
+        "id": "sunglasses-18",
+        "cut": "Panto",
+        "construction": "Steel rim with acetate brow",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "sunglasses-19",
+        "cut": "Panto",
+        "construction": "Titanium with slim skull temples",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "sunglasses-20",
+        "cut": "Panto",
+        "construction": "Layered acetate with bevelled rims",
+        "colour": "Chalk"
+      },
+      {
+        "id": "sunglasses-21",
+        "cut": "Navigator",
+        "construction": "Matte acetate keyhole bridge",
+        "colour": "Stone"
+      },
+      {
+        "id": "sunglasses-22",
+        "cut": "Navigator",
+        "construction": "Polished acetate saddle bridge",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "sunglasses-23",
+        "cut": "Navigator",
+        "construction": "Brushed titanium adjustable pads",
+        "colour": "Umber"
+      },
+      {
+        "id": "sunglasses-24",
+        "cut": "Navigator",
+        "construction": "Steel double bridge",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "sunglasses-25",
+        "cut": "Navigator",
+        "construction": "Bio acetate translucent rims",
+        "colour": "Graphite"
+      },
+      {
+        "id": "sunglasses-26",
+        "cut": "Navigator",
+        "construction": "Acetate with exposed core temples",
+        "colour": "Sand"
+      },
+      {
+        "id": "sunglasses-27",
+        "cut": "Navigator",
+        "construction": "Aluminium sprung hinges",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "sunglasses-28",
+        "cut": "Navigator",
+        "construction": "Steel rim with acetate brow",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "sunglasses-29",
+        "cut": "Navigator",
+        "construction": "Titanium with slim skull temples",
+        "colour": "Chalk"
+      },
+      {
+        "id": "sunglasses-30",
+        "cut": "Navigator",
+        "construction": "Layered acetate with bevelled rims",
+        "colour": "Ink"
+      },
+      {
+        "id": "sunglasses-31",
+        "cut": "Geometric",
+        "construction": "Matte acetate keyhole bridge",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "sunglasses-32",
+        "cut": "Geometric",
+        "construction": "Polished acetate saddle bridge",
+        "colour": "Umber"
+      },
+      {
+        "id": "sunglasses-33",
+        "cut": "Geometric",
+        "construction": "Brushed titanium adjustable pads",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "sunglasses-34",
+        "cut": "Geometric",
+        "construction": "Steel double bridge",
+        "colour": "Graphite"
+      },
+      {
+        "id": "sunglasses-35",
+        "cut": "Geometric",
+        "construction": "Bio acetate translucent rims",
+        "colour": "Sand"
+      },
+      {
+        "id": "sunglasses-36",
+        "cut": "Geometric",
+        "construction": "Acetate with exposed core temples",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "sunglasses-37",
+        "cut": "Geometric",
+        "construction": "Aluminium sprung hinges",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "sunglasses-38",
+        "cut": "Geometric",
+        "construction": "Steel rim with acetate brow",
+        "colour": "Chalk"
+      },
+      {
+        "id": "sunglasses-39",
+        "cut": "Geometric",
+        "construction": "Titanium with slim skull temples",
+        "colour": "Ink"
+      },
+      {
+        "id": "sunglasses-40",
+        "cut": "Geometric",
+        "construction": "Layered acetate with bevelled rims",
+        "colour": "Stone"
+      },
+      {
+        "id": "sunglasses-41",
+        "cut": "Oval",
+        "construction": "Matte acetate keyhole bridge",
+        "colour": "Umber"
+      },
+      {
+        "id": "sunglasses-42",
+        "cut": "Oval",
+        "construction": "Polished acetate saddle bridge",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "sunglasses-43",
+        "cut": "Oval",
+        "construction": "Brushed titanium adjustable pads",
+        "colour": "Graphite"
+      },
+      {
+        "id": "sunglasses-44",
+        "cut": "Oval",
+        "construction": "Steel double bridge",
+        "colour": "Sand"
+      },
+      {
+        "id": "sunglasses-45",
+        "cut": "Oval",
+        "construction": "Bio acetate translucent rims",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "sunglasses-46",
+        "cut": "Oval",
+        "construction": "Acetate with exposed core temples",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "sunglasses-47",
+        "cut": "Oval",
+        "construction": "Aluminium sprung hinges",
+        "colour": "Chalk"
+      },
+      {
+        "id": "sunglasses-48",
+        "cut": "Oval",
+        "construction": "Steel rim with acetate brow",
+        "colour": "Ink"
+      },
+      {
+        "id": "sunglasses-49",
+        "cut": "Oval",
+        "construction": "Titanium with slim skull temples",
+        "colour": "Stone"
+      },
+      {
+        "id": "sunglasses-50",
+        "cut": "Oval",
+        "construction": "Layered acetate with bevelled rims",
+        "colour": "Olive Grey"
+      }
+    ]
+  },
+  {
+    "category": "Jubba",
+    "designs": [
+      {
+        "id": "jubba-01",
+        "cut": "Straight ankle",
+        "construction": "Cotton twill concealed placket",
+        "colour": "Chalk"
+      },
+      {
+        "id": "jubba-02",
+        "cut": "Straight ankle",
+        "construction": "Linen blend offset seam",
+        "colour": "Ink"
+      },
+      {
+        "id": "jubba-03",
+        "cut": "Straight ankle",
+        "construction": "Poplin band collar",
+        "colour": "Stone"
+      },
+      {
+        "id": "jubba-04",
+        "cut": "Straight ankle",
+        "construction": "Slub cotton embroidered cuff",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "jubba-05",
+        "cut": "Straight ankle",
+        "construction": "Twill side entry pockets",
+        "colour": "Umber"
+      },
+      {
+        "id": "jubba-06",
+        "cut": "Straight ankle",
+        "construction": "Dobby half placket",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "jubba-07",
+        "cut": "Straight ankle",
+        "construction": "Cotton sateen bound yoke",
+        "colour": "Graphite"
+      },
+      {
+        "id": "jubba-08",
+        "cut": "Straight ankle",
+        "construction": "Ramie contrast gussets",
+        "colour": "Sand"
+      },
+      {
+        "id": "jubba-09",
+        "cut": "Straight ankle",
+        "construction": "Gabardine piped neckline",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "jubba-10",
+        "cut": "Straight ankle",
+        "construction": "Khadi pintucked chest",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "jubba-11",
+        "cut": "Relaxed ankle",
+        "construction": "Cotton twill concealed placket",
+        "colour": "Ink"
+      },
+      {
+        "id": "jubba-12",
+        "cut": "Relaxed ankle",
+        "construction": "Linen blend offset seam",
+        "colour": "Stone"
+      },
+      {
+        "id": "jubba-13",
+        "cut": "Relaxed ankle",
+        "construction": "Poplin band collar",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "jubba-14",
+        "cut": "Relaxed ankle",
+        "construction": "Slub cotton embroidered cuff",
+        "colour": "Umber"
+      },
+      {
+        "id": "jubba-15",
+        "cut": "Relaxed ankle",
+        "construction": "Twill side entry pockets",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "jubba-16",
+        "cut": "Relaxed ankle",
+        "construction": "Dobby half placket",
+        "colour": "Graphite"
+      },
+      {
+        "id": "jubba-17",
+        "cut": "Relaxed ankle",
+        "construction": "Cotton sateen bound yoke",
+        "colour": "Sand"
+      },
+      {
+        "id": "jubba-18",
+        "cut": "Relaxed ankle",
+        "construction": "Ramie contrast gussets",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "jubba-19",
+        "cut": "Relaxed ankle",
+        "construction": "Gabardine piped neckline",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "jubba-20",
+        "cut": "Relaxed ankle",
+        "construction": "Khadi pintucked chest",
+        "colour": "Chalk"
+      },
+      {
+        "id": "jubba-21",
+        "cut": "Tapered ankle",
+        "construction": "Cotton twill concealed placket",
+        "colour": "Stone"
+      },
+      {
+        "id": "jubba-22",
+        "cut": "Tapered ankle",
+        "construction": "Linen blend offset seam",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "jubba-23",
+        "cut": "Tapered ankle",
+        "construction": "Poplin band collar",
+        "colour": "Umber"
+      },
+      {
+        "id": "jubba-24",
+        "cut": "Tapered ankle",
+        "construction": "Slub cotton embroidered cuff",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "jubba-25",
+        "cut": "Tapered ankle",
+        "construction": "Twill side entry pockets",
+        "colour": "Graphite"
+      },
+      {
+        "id": "jubba-26",
+        "cut": "Tapered ankle",
+        "construction": "Dobby half placket",
+        "colour": "Sand"
+      },
+      {
+        "id": "jubba-27",
+        "cut": "Tapered ankle",
+        "construction": "Cotton sateen bound yoke",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "jubba-28",
+        "cut": "Tapered ankle",
+        "construction": "Ramie contrast gussets",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "jubba-29",
+        "cut": "Tapered ankle",
+        "construction": "Gabardine piped neckline",
+        "colour": "Chalk"
+      },
+      {
+        "id": "jubba-30",
+        "cut": "Tapered ankle",
+        "construction": "Khadi pintucked chest",
+        "colour": "Ink"
+      },
+      {
+        "id": "jubba-31",
+        "cut": "A-line ankle",
+        "construction": "Cotton twill concealed placket",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "jubba-32",
+        "cut": "A-line ankle",
+        "construction": "Linen blend offset seam",
+        "colour": "Umber"
+      },
+      {
+        "id": "jubba-33",
+        "cut": "A-line ankle",
+        "construction": "Poplin band collar",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "jubba-34",
+        "cut": "A-line ankle",
+        "construction": "Slub cotton embroidered cuff",
+        "colour": "Graphite"
+      },
+      {
+        "id": "jubba-35",
+        "cut": "A-line ankle",
+        "construction": "Twill side entry pockets",
+        "colour": "Sand"
+      },
+      {
+        "id": "jubba-36",
+        "cut": "A-line ankle",
+        "construction": "Dobby half placket",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "jubba-37",
+        "cut": "A-line ankle",
+        "construction": "Cotton sateen bound yoke",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "jubba-38",
+        "cut": "A-line ankle",
+        "construction": "Ramie contrast gussets",
+        "colour": "Chalk"
+      },
+      {
+        "id": "jubba-39",
+        "cut": "A-line ankle",
+        "construction": "Gabardine piped neckline",
+        "colour": "Ink"
+      },
+      {
+        "id": "jubba-40",
+        "cut": "A-line ankle",
+        "construction": "Khadi pintucked chest",
+        "colour": "Stone"
+      },
+      {
+        "id": "jubba-41",
+        "cut": "Full sweep ankle",
+        "construction": "Cotton twill concealed placket",
+        "colour": "Umber"
+      },
+      {
+        "id": "jubba-42",
+        "cut": "Full sweep ankle",
+        "construction": "Linen blend offset seam",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "jubba-43",
+        "cut": "Full sweep ankle",
+        "construction": "Poplin band collar",
+        "colour": "Graphite"
+      },
+      {
+        "id": "jubba-44",
+        "cut": "Full sweep ankle",
+        "construction": "Slub cotton embroidered cuff",
+        "colour": "Sand"
+      },
+      {
+        "id": "jubba-45",
+        "cut": "Full sweep ankle",
+        "construction": "Twill side entry pockets",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "jubba-46",
+        "cut": "Full sweep ankle",
+        "construction": "Dobby half placket",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "jubba-47",
+        "cut": "Full sweep ankle",
+        "construction": "Cotton sateen bound yoke",
+        "colour": "Chalk"
+      },
+      {
+        "id": "jubba-48",
+        "cut": "Full sweep ankle",
+        "construction": "Ramie contrast gussets",
+        "colour": "Ink"
+      },
+      {
+        "id": "jubba-49",
+        "cut": "Full sweep ankle",
+        "construction": "Gabardine piped neckline",
+        "colour": "Stone"
+      },
+      {
+        "id": "jubba-50",
+        "cut": "Full sweep ankle",
+        "construction": "Khadi pintucked chest",
+        "colour": "Olive Grey"
+      }
+    ]
+  },
+  {
+    "category": "Kurta",
+    "designs": [
+      {
+        "id": "kurta-01",
+        "cut": "Hip length straight",
+        "construction": "Handloom cotton slash neck",
+        "colour": "Chalk"
+      },
+      {
+        "id": "kurta-02",
+        "cut": "Hip length straight",
+        "construction": "Linen band collar",
+        "colour": "Ink"
+      },
+      {
+        "id": "kurta-03",
+        "cut": "Hip length straight",
+        "construction": "Dobby shoulder tucks",
+        "colour": "Stone"
+      },
+      {
+        "id": "kurta-04",
+        "cut": "Hip length straight",
+        "construction": "Poplin loop closure",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "kurta-05",
+        "cut": "Hip length straight",
+        "construction": "Slub cotton patch pocket",
+        "colour": "Umber"
+      },
+      {
+        "id": "kurta-06",
+        "cut": "Hip length straight",
+        "construction": "Voile double yoke",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "kurta-07",
+        "cut": "Hip length straight",
+        "construction": "Cotton jacquard cuff panel",
+        "colour": "Graphite"
+      },
+      {
+        "id": "kurta-08",
+        "cut": "Hip length straight",
+        "construction": "Ramie split cuff",
+        "colour": "Sand"
+      },
+      {
+        "id": "kurta-09",
+        "cut": "Hip length straight",
+        "construction": "Herringbone offset placket",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "kurta-10",
+        "cut": "Hip length straight",
+        "construction": "Cotton crepe stitched front panel",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "kurta-11",
+        "cut": "Thigh length relaxed",
+        "construction": "Handloom cotton slash neck",
+        "colour": "Ink"
+      },
+      {
+        "id": "kurta-12",
+        "cut": "Thigh length relaxed",
+        "construction": "Linen band collar",
+        "colour": "Stone"
+      },
+      {
+        "id": "kurta-13",
+        "cut": "Thigh length relaxed",
+        "construction": "Dobby shoulder tucks",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "kurta-14",
+        "cut": "Thigh length relaxed",
+        "construction": "Poplin loop closure",
+        "colour": "Umber"
+      },
+      {
+        "id": "kurta-15",
+        "cut": "Thigh length relaxed",
+        "construction": "Slub cotton patch pocket",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "kurta-16",
+        "cut": "Thigh length relaxed",
+        "construction": "Voile double yoke",
+        "colour": "Graphite"
+      },
+      {
+        "id": "kurta-17",
+        "cut": "Thigh length relaxed",
+        "construction": "Cotton jacquard cuff panel",
+        "colour": "Sand"
+      },
+      {
+        "id": "kurta-18",
+        "cut": "Thigh length relaxed",
+        "construction": "Ramie split cuff",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "kurta-19",
+        "cut": "Thigh length relaxed",
+        "construction": "Herringbone offset placket",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "kurta-20",
+        "cut": "Thigh length relaxed",
+        "construction": "Cotton crepe stitched front panel",
+        "colour": "Chalk"
+      },
+      {
+        "id": "kurta-21",
+        "cut": "Knee length tapered",
+        "construction": "Handloom cotton slash neck",
+        "colour": "Stone"
+      },
+      {
+        "id": "kurta-22",
+        "cut": "Knee length tapered",
+        "construction": "Linen band collar",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "kurta-23",
+        "cut": "Knee length tapered",
+        "construction": "Dobby shoulder tucks",
+        "colour": "Umber"
+      },
+      {
+        "id": "kurta-24",
+        "cut": "Knee length tapered",
+        "construction": "Poplin loop closure",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "kurta-25",
+        "cut": "Knee length tapered",
+        "construction": "Slub cotton patch pocket",
+        "colour": "Graphite"
+      },
+      {
+        "id": "kurta-26",
+        "cut": "Knee length tapered",
+        "construction": "Voile double yoke",
+        "colour": "Sand"
+      },
+      {
+        "id": "kurta-27",
+        "cut": "Knee length tapered",
+        "construction": "Cotton jacquard cuff panel",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "kurta-28",
+        "cut": "Knee length tapered",
+        "construction": "Ramie split cuff",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "kurta-29",
+        "cut": "Knee length tapered",
+        "construction": "Herringbone offset placket",
+        "colour": "Chalk"
+      },
+      {
+        "id": "kurta-30",
+        "cut": "Knee length tapered",
+        "construction": "Cotton crepe stitched front panel",
+        "colour": "Ink"
+      },
+      {
+        "id": "kurta-31",
+        "cut": "A-line knee length",
+        "construction": "Handloom cotton slash neck",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "kurta-32",
+        "cut": "A-line knee length",
+        "construction": "Linen band collar",
+        "colour": "Umber"
+      },
+      {
+        "id": "kurta-33",
+        "cut": "A-line knee length",
+        "construction": "Dobby shoulder tucks",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "kurta-34",
+        "cut": "A-line knee length",
+        "construction": "Poplin loop closure",
+        "colour": "Graphite"
+      },
+      {
+        "id": "kurta-35",
+        "cut": "A-line knee length",
+        "construction": "Slub cotton patch pocket",
+        "colour": "Sand"
+      },
+      {
+        "id": "kurta-36",
+        "cut": "A-line knee length",
+        "construction": "Voile double yoke",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "kurta-37",
+        "cut": "A-line knee length",
+        "construction": "Cotton jacquard cuff panel",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "kurta-38",
+        "cut": "A-line knee length",
+        "construction": "Ramie split cuff",
+        "colour": "Chalk"
+      },
+      {
+        "id": "kurta-39",
+        "cut": "A-line knee length",
+        "construction": "Herringbone offset placket",
+        "colour": "Ink"
+      },
+      {
+        "id": "kurta-40",
+        "cut": "A-line knee length",
+        "construction": "Cotton crepe stitched front panel",
+        "colour": "Stone"
+      },
+      {
+        "id": "kurta-41",
+        "cut": "Curved hem mid thigh",
+        "construction": "Handloom cotton slash neck",
+        "colour": "Umber"
+      },
+      {
+        "id": "kurta-42",
+        "cut": "Curved hem mid thigh",
+        "construction": "Linen band collar",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "kurta-43",
+        "cut": "Curved hem mid thigh",
+        "construction": "Dobby shoulder tucks",
+        "colour": "Graphite"
+      },
+      {
+        "id": "kurta-44",
+        "cut": "Curved hem mid thigh",
+        "construction": "Poplin loop closure",
+        "colour": "Sand"
+      },
+      {
+        "id": "kurta-45",
+        "cut": "Curved hem mid thigh",
+        "construction": "Slub cotton patch pocket",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "kurta-46",
+        "cut": "Curved hem mid thigh",
+        "construction": "Voile double yoke",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "kurta-47",
+        "cut": "Curved hem mid thigh",
+        "construction": "Cotton jacquard cuff panel",
+        "colour": "Chalk"
+      },
+      {
+        "id": "kurta-48",
+        "cut": "Curved hem mid thigh",
+        "construction": "Ramie split cuff",
+        "colour": "Ink"
+      },
+      {
+        "id": "kurta-49",
+        "cut": "Curved hem mid thigh",
+        "construction": "Herringbone offset placket",
+        "colour": "Stone"
+      },
+      {
+        "id": "kurta-50",
+        "cut": "Curved hem mid thigh",
+        "construction": "Cotton crepe stitched front panel",
+        "colour": "Olive Grey"
+      }
+    ]
+  },
+  {
+    "category": "Shackets",
+    "designs": [
+      {
+        "id": "shackets-01",
+        "cut": "Boxy cropped",
+        "construction": "Wool blend with envelope pockets",
+        "colour": "Chalk"
+      },
+      {
+        "id": "shackets-02",
+        "cut": "Boxy cropped",
+        "construction": "Canvas with snap placket",
+        "colour": "Ink"
+      },
+      {
+        "id": "shackets-03",
+        "cut": "Boxy cropped",
+        "construction": "Denim with chamfered pockets",
+        "colour": "Stone"
+      },
+      {
+        "id": "shackets-04",
+        "cut": "Boxy cropped",
+        "construction": "Corduroy with elbow panels",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "shackets-05",
+        "cut": "Boxy cropped",
+        "construction": "Brushed twill with locker loop",
+        "colour": "Umber"
+      },
+      {
+        "id": "shackets-06",
+        "cut": "Boxy cropped",
+        "construction": "Moleskin with throat tab",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "shackets-07",
+        "cut": "Boxy cropped",
+        "construction": "Quilted cotton with binding",
+        "colour": "Graphite"
+      },
+      {
+        "id": "shackets-08",
+        "cut": "Boxy cropped",
+        "construction": "Herringbone with patch flaps",
+        "colour": "Sand"
+      },
+      {
+        "id": "shackets-09",
+        "cut": "Boxy cropped",
+        "construction": "Linen drill with back pleat",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "shackets-10",
+        "cut": "Boxy cropped",
+        "construction": "Ripstop with concealed zip",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "shackets-11",
+        "cut": "Straight hip",
+        "construction": "Wool blend with envelope pockets",
+        "colour": "Ink"
+      },
+      {
+        "id": "shackets-12",
+        "cut": "Straight hip",
+        "construction": "Canvas with snap placket",
+        "colour": "Stone"
+      },
+      {
+        "id": "shackets-13",
+        "cut": "Straight hip",
+        "construction": "Denim with chamfered pockets",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "shackets-14",
+        "cut": "Straight hip",
+        "construction": "Corduroy with elbow panels",
+        "colour": "Umber"
+      },
+      {
+        "id": "shackets-15",
+        "cut": "Straight hip",
+        "construction": "Brushed twill with locker loop",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "shackets-16",
+        "cut": "Straight hip",
+        "construction": "Moleskin with throat tab",
+        "colour": "Graphite"
+      },
+      {
+        "id": "shackets-17",
+        "cut": "Straight hip",
+        "construction": "Quilted cotton with binding",
+        "colour": "Sand"
+      },
+      {
+        "id": "shackets-18",
+        "cut": "Straight hip",
+        "construction": "Herringbone with patch flaps",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "shackets-19",
+        "cut": "Straight hip",
+        "construction": "Linen drill with back pleat",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "shackets-20",
+        "cut": "Straight hip",
+        "construction": "Ripstop with concealed zip",
+        "colour": "Chalk"
+      },
+      {
+        "id": "shackets-21",
+        "cut": "Relaxed longline",
+        "construction": "Wool blend with envelope pockets",
+        "colour": "Stone"
+      },
+      {
+        "id": "shackets-22",
+        "cut": "Relaxed longline",
+        "construction": "Canvas with snap placket",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "shackets-23",
+        "cut": "Relaxed longline",
+        "construction": "Denim with chamfered pockets",
+        "colour": "Umber"
+      },
+      {
+        "id": "shackets-24",
+        "cut": "Relaxed longline",
+        "construction": "Corduroy with elbow panels",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "shackets-25",
+        "cut": "Relaxed longline",
+        "construction": "Brushed twill with locker loop",
+        "colour": "Graphite"
+      },
+      {
+        "id": "shackets-26",
+        "cut": "Relaxed longline",
+        "construction": "Moleskin with throat tab",
+        "colour": "Sand"
+      },
+      {
+        "id": "shackets-27",
+        "cut": "Relaxed longline",
+        "construction": "Quilted cotton with binding",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "shackets-28",
+        "cut": "Relaxed longline",
+        "construction": "Herringbone with patch flaps",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "shackets-29",
+        "cut": "Relaxed longline",
+        "construction": "Linen drill with back pleat",
+        "colour": "Chalk"
+      },
+      {
+        "id": "shackets-30",
+        "cut": "Relaxed longline",
+        "construction": "Ripstop with concealed zip",
+        "colour": "Ink"
+      },
+      {
+        "id": "shackets-31",
+        "cut": "Curved hem workwear",
+        "construction": "Wool blend with envelope pockets",
+        "colour": "Olive Grey"
+      },
+      {
+        "id": "shackets-32",
+        "cut": "Curved hem workwear",
+        "construction": "Canvas with snap placket",
+        "colour": "Umber"
+      },
+      {
+        "id": "shackets-33",
+        "cut": "Curved hem workwear",
+        "construction": "Denim with chamfered pockets",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "shackets-34",
+        "cut": "Curved hem workwear",
+        "construction": "Corduroy with elbow panels",
+        "colour": "Graphite"
+      },
+      {
+        "id": "shackets-35",
+        "cut": "Curved hem workwear",
+        "construction": "Brushed twill with locker loop",
+        "colour": "Sand"
+      },
+      {
+        "id": "shackets-36",
+        "cut": "Curved hem workwear",
+        "construction": "Moleskin with throat tab",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "shackets-37",
+        "cut": "Curved hem workwear",
+        "construction": "Quilted cotton with binding",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "shackets-38",
+        "cut": "Curved hem workwear",
+        "construction": "Herringbone with patch flaps",
+        "colour": "Chalk"
+      },
+      {
+        "id": "shackets-39",
+        "cut": "Curved hem workwear",
+        "construction": "Linen drill with back pleat",
+        "colour": "Ink"
+      },
+      {
+        "id": "shackets-40",
+        "cut": "Curved hem workwear",
+        "construction": "Ripstop with concealed zip",
+        "colour": "Stone"
+      },
+      {
+        "id": "shackets-41",
+        "cut": "Tailored belted",
+        "construction": "Wool blend with envelope pockets",
+        "colour": "Umber"
+      },
+      {
+        "id": "shackets-42",
+        "cut": "Tailored belted",
+        "construction": "Canvas with snap placket",
+        "colour": "Mist Blue"
+      },
+      {
+        "id": "shackets-43",
+        "cut": "Tailored belted",
+        "construction": "Denim with chamfered pockets",
+        "colour": "Graphite"
+      },
+      {
+        "id": "shackets-44",
+        "cut": "Tailored belted",
+        "construction": "Corduroy with elbow panels",
+        "colour": "Sand"
+      },
+      {
+        "id": "shackets-45",
+        "cut": "Tailored belted",
+        "construction": "Brushed twill with locker loop",
+        "colour": "Deep Teal"
+      },
+      {
+        "id": "shackets-46",
+        "cut": "Tailored belted",
+        "construction": "Moleskin with throat tab",
+        "colour": "Oxblood"
+      },
+      {
+        "id": "shackets-47",
+        "cut": "Tailored belted",
+        "construction": "Quilted cotton with binding",
+        "colour": "Chalk"
+      },
+      {
+        "id": "shackets-48",
+        "cut": "Tailored belted",
+        "construction": "Herringbone with patch flaps",
+        "colour": "Ink"
+      },
+      {
+        "id": "shackets-49",
+        "cut": "Tailored belted",
+        "construction": "Linen drill with back pleat",
+        "colour": "Stone"
+      },
+      {
+        "id": "shackets-50",
+        "cut": "Tailored belted",
+        "construction": "Ripstop with concealed zip",
+        "colour": "Olive Grey"
+      }
+    ]
+  }
+]

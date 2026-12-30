@@ -1,0 +1,367 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Customer storefront palette and shared shopping surfaces. */
+.storefront {
+  --surface: #f2f3f4;
+  --surface-rgb: 242 243 244;
+  --border: #dce0e4;
+  --border-rgb: 220 224 228;
+  --border-strong-rgb: 179 184 178;
+  --border-neutral-rgb: 207 211 206;
+  --text-muted-rgb: 83 89 86;
+  --brand-rgb: 20 105 139;
+  --brand-ink-rgb: 15 85 112;
+  --brand-ink-hover-rgb: 12 61 81;
+  --brand-light-rgb: 149 206 227;
+  --accent-ink-rgb: 156 51 26;
+  --container-max: 1520px;
+  --fs-h2: clamp(1.65rem, 3.4vw, 3rem);
+}
+
+.storefront .wordmark {
+  font-weight: 900;
+  letter-spacing: 0.055em;
+}
+
+.store-title {
+  font-size: clamp(1.85rem, 4vw, 3.5rem);
+  line-height: 1.06;
+  font-weight: 850;
+  letter-spacing: -0.04em;
+  overflow-wrap: anywhere;
+}
+
+.storefront :is(main, footer) a[class*="bg-ink"][class*="text-white"],
+.storefront main button[class*="bg-ink"][class*="text-white"]:not([aria-pressed]) {
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+@media (hover: hover) {
+  .storefront :is(main, footer) a[class*="bg-ink"][class*="text-white"]:hover,
+  .storefront main button[class*="bg-ink"][class*="text-white"]:not([aria-pressed]):not(:disabled):hover {
+    background-color: rgb(var(--brand-ink-rgb));
+  }
+}
+
+.campaign-hero {
+  background-image: linear-gradient(125deg, #10151466, transparent 78%);
+}
+
+.product-tile {
+  box-shadow: inset 0 0 0 1px var(--border);
+  transition: box-shadow 180ms ease;
+}
+
+.product-tile:focus-within {
+  box-shadow: inset 0 0 0 1px var(--text-primary);
+}
+
+@media (hover: hover) {
+  .product-tile:hover {
+    box-shadow: inset 0 0 0 1px var(--text-primary);
+  }
+}
+
+.order-panel {
+  min-width: 0;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 2px solid var(--text-primary);
+}
+
+.order-timeline > li {
+  position: relative;
+}
+
+.order-timeline > li::before {
+  content: "";
+  position: absolute;
+  inset: 0.38em auto auto calc(-1.25rem - 4px);
+  width: 7px;
+  height: 7px;
+  background: rgb(var(--brand-ink-rgb));
+  border-radius: 50%;
+}
+
+.storefront input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+.storefront select,
+.storefront textarea {
+  min-width: 0;
+  max-width: 100%;
+  background-color: white;
+}
+
+.storefront :is(button, a):focus-visible {
+  outline-color: rgb(var(--brand-ink-rgb));
+}
+
+.storefront footer :is(button, a):focus-visible {
+  outline-color: rgb(var(--brand-light-rgb));
+}
+
+/* ============================================================
+   MR RAW420 — DESIGN TOKENS (Normalized from DESIGN.md)
+   Reference: https://integrow.techportify.com/
+   Responsive Range: 320px -> 1920px+ (Fluid, zero overflow)
+   ============================================================ */
+:root {
+  /* Core Palette */
+  --bg: #FFFFFF;
+  --bg-rgb: 255 255 255;
+  --surface: #FFF7F0;
+  --surface-rgb: 255 247 240;
+  --text-primary: #0A0A0A;
+  --text-primary-rgb: 10 10 10;
+  --text-secondary: #525252;
+  --text-muted: #6B6B6B;
+  --text-muted-rgb: 107 107 107;
+
+  /* Brand (Cerulean Blue) */
+  --brand: #028DC7;
+  --brand-rgb: 2 141 199;
+  --brand-ink: #0276A7;
+  --brand-ink-rgb: 2 118 167;
+  --brand-ink-hover: #01668F;
+  --brand-ink-hover-rgb: 1 102 143;
+  --brand-light: #5FB5DC;
+  --brand-light-rgb: 95 181 220;
+
+  /* Accent (Flame Orange / Vermilion) */
+  --accent: #FC4D1E;
+  --accent-rgb: 252 77 30;
+  --accent-ink: #CF3F19;
+  --accent-ink-rgb: 207 63 25;
+  --accent-ink-hover: #B53716;
+  --accent-ink-hover-rgb: 181 55 22;
+
+  /* Sale / Error (Crimson) */
+  --sale: #B3261E;
+  --sale-rgb: 179 38 30;
+  --sale-hover: #8F1E18;
+  --sale-hover-rgb: 143 30 24;
+
+  /* Borders */
+  --border: #F0E4D9;
+  --border-rgb: 240 228 217;
+  --border-strong: #E6D3C3;
+  --border-strong-rgb: 230 211 195;
+  --border-neutral: #D6D2CC;
+  --border-neutral-rgb: 214 210 204;
+
+  /* Utility Accents */
+  --utility-blue: #0D6EFD;
+  --whatsapp: #25D366;
+
+  /* Elevation */
+  --shadow-whatsapp: rgba(37, 211, 102, 0.7) 0px 10px 24px -8px;
+  --shadow-utility: rgba(13, 110, 253, 0.7) 0px 10px 24px -8px;
+
+  /* Fluid Typography */
+  --fs-hero: clamp(2rem, 5.5vw, 4.25rem);
+  --fs-h2: clamp(1.5rem, 3.2vw, 2.5rem);
+  --fs-editorial: clamp(1.875rem, 4vw, 3.5rem);
+  --container-max: 1440px;
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-snappy: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --duration-fast: 0.2s;
+  --duration-base: 0.3s;
+  --duration-slow: 0.6s;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--bg);
+    color: var(--text-primary);
+    overflow-x: clip;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    font-family: var(--font-inter), "Inter", system-ui, sans-serif;
+    background-color: var(--bg);
+    color: var(--text-primary);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: clip;
+    min-width: 0;
+  }
+
+  h1, h2, h3, h4, .font-heading {
+    font-family: var(--font-montserrat), "Montserrat", var(--font-inter), sans-serif;
+  }
+
+  * {
+    border-color: var(--border);
+    box-sizing: border-box;
+  }
+
+  /* Prevent iOS Safari zoom on focused inputs */
+  @media (max-width: 767px) {
+    input,
+    select,
+    textarea {
+      font-size: 16px !important;
+    }
+  }
+
+  /* High-visibility keyboard focus ring */
+  :focus-visible {
+    outline: 2px solid var(--brand-ink);
+    outline-offset: 2px;
+  }
+
+  img,
+  svg,
+  video {
+    max-width: 100%;
+  }
+}
+
+.font-editorial {
+  font-family: "Times New Roman", Times, Georgia, serif;
+}
+
+.wordmark {
+  font-family: var(--font-montserrat), "Montserrat", sans-serif;
+  letter-spacing: clamp(0.12em, 0.3vw, 0.22em);
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.container-fluid {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: clamp(1rem, 3vw, 2.5rem);
+}
+
+.text-hero {
+  font-size: var(--fs-hero);
+  line-height: 1.05;
+}
+
+.text-section {
+  font-size: var(--fs-h2);
+  line-height: 1.15;
+}
+
+.text-editorial-title {
+  font-size: var(--fs-editorial);
+  line-height: 1.1;
+}
+
+/* Safe horizontal table wrapper */
+.table-scroll {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Safe touch target helper for mobile */
+.touch-target {
+  min-width: 44px;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Skip link for keyboard accessibility */
+.skip-link {
+  position: fixed;
+  top: -100px;
+  left: 1rem;
+  z-index: 100;
+  background: var(--text-primary);
+  color: #FFFFFF;
+  padding: 0.75rem 1.25rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  transition: top 0.2s ease;
+}
+
+.skip-link:focus {
+  top: 0.75rem;
+}
+
+/* Safe area padding for notched mobile devices */
+.pb-safe {
+  padding-bottom: max(0.25rem, env(safe-area-inset-bottom));
+}
+
+/* Reference Animations */
+@keyframes igPage {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes igScroll {
+  0% {
+    transform: translateY(0);
+    opacity: 0;
+  }
+  30% {
+    opacity: 1;
+  }
+  80% {
+    transform: translateY(14px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(14px);
+    opacity: 0;
+  }
+}
+
+@keyframes igHeroZoom {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.06);
+  }
+}
+
+.animate-ig-page {
+  animation: igPage 0.6s var(--ease-editorial) both;
+}
+
+.animate-ig-scroll {
+  animation: igScroll 2.2s var(--ease-editorial) infinite;
+}
+
+.animate-ig-hero-zoom {
+  animation: igHeroZoom 7s linear forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-ig-page,
+  .animate-ig-scroll,
+  .animate-ig-hero-zoom {
+    animation: none !important;
+    transition: none !important;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

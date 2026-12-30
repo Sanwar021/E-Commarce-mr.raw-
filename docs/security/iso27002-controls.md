@@ -1,0 +1,20 @@
+# ISO/IEC 27002:2022 Security Controls Mapping — MR RAW420
+
+This document maps applicable technical and application-layer controls from **ISO/IEC 27002:2022** to concrete implementations in this repository.
+
+| Control | Title | Implementation |
+|---------|-------|----------------|
+| **5.3 / 5.15 / 8.2 / 8.3** | Segregation of duties, Access control, Privileged access rights, Information access restriction | Granular RBAC in `services/api/internal/routes/routes.go` (`RequireAdmin` per role group: `super_admin`/`admin` for settings & audit logs, `inventory_manager` for products/categories/stock, `order_manager` for orders/customers, `content_manager` for coupons/banners/reviews). Least-privilege default-deny. |
+| **5.17 / 8.5** | Authentication information & Secure authentication | `validators.ValidatePassword` (min 8 / max 128 chars, letter + digit, weak-password blocklist); bcrypt password hashing; HttpOnly server-managed session cookies (`mr420_session`) with rotation on login; progressive account lockout (`middleware.LoginLockout`: 5 failures → 15 min lock); neutral forgot-password responses; no default hardcoded admin credentials (`cmd/create-admin`). |
+| **8.6** | Capacity management | Per-endpoint rate limiters (`loginLimiter`, `checkoutLimiter`, `trackLimiter`, `newsletterLimiter`) with stale-entry pruning; `middleware.MaxBodySize` request payload limits (`1 MiB` JSON, upload cap on `/uploads`). |
+| **8.9 / 8.20 / 8.26** | Configuration management, Network security, Application security requirements | Strict HTTP security headers on both Go API (`middleware.SecurityHeaders`) and Next.js (`apps/web/next.config.ts`): `Content-Security-Policy`, `X-Content-Type-Options: nosniff`, `X-Frame-Options: DENY`, `Referrer-Policy`, `Permissions-Policy`, `Cross-Origin-Opener-Policy`, `Strict-Transport-Security` (production/TLS), and `Cache-Control: no-store` on `/api/*`. `poweredByHeader: false` in Next.js. |
+| **8.11 / 8.12** | Data masking & Data leakage prevention | `validators.MaskPhone` and `validators.MaskEmail` mask PII in unauthenticated `/api/v1/orders/track` responses; `internal_notes` stripped from customer responses; security event logs never record raw passwords, tokens, or unmasked emails. |
+| **8.15** | Logging | Structured JSON logging with `X-Request-ID`; `middleware.LogSecurityEvent` logs auth failures, lockouts, successes, CSRF rejections, RBAC denials, and rate limits; append-only `admin_audit_logs` table with read-only `GET /api/v1/admin/audit-logs` endpoint (no update/delete API). |
+| **8.24** | Use of cryptography | Constant-time CSRF verification (`crypto/subtle.ConstantTimeCompare`); SHA-256 hashed session/reset tokens in PostgreSQL; bcrypt password hashing; fail-fast startup rejection of default `CSRF_SECRET` when `APP_ENV=production`. |
+| **8.28** | Secure coding | Parameterized SQL via `pgx/v5` (zero string-interpolated user values); `validators.IsSafeURL` blocks `javascript:`/`data:` URL schemes; magic-byte MIME check + UUID filename generation on uploads; `SELECT ... FOR UPDATE` row locking and `stock_quantity >= 0` DB constraint prevent race/oversell conditions. |
+| **8.29** | Security testing | Automated unit tests in `services/api/internal/security_test.go` covering password policy, URL safety, PII masking, BD phone/email validation, RBAC, rate limiting, and brute-force lockout (which caught and fixed an initial zero-time lockout reset bug). |
+| **8.31** | Separation of dev/test/prod environments | Separate `.env` configuration (`APP_ENV`, `COOKIE_SECURE`, `ALLOWED_ORIGINS`, `CSRF_SECRET`, `DATABASE_URL`) documented in `.env.example`. |
+
+## Responsive & Accessibility Baseline
+- Fluid layout verified across CSS tokens for `320px`, `360px`, `390px`, `430px`, `768px`, `1024px`, `1280px`, `1440px`, and `1920px` with `overflow-x: clip`.
+- `clamp()` fluid typography (`--fs-hero`, `--fs-h2`, `--fs-editorial`), `16px` mobile inputs to prevent iOS auto-zoom, minimum 44×44px mobile touch targets, `pb-safe` bottom nav, skip-to-content link, visible `:focus-visible` outline, and hero slideshow Pause/Play + `prefers-reduced-motion: reduce`.

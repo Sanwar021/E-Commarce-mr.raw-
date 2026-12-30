@@ -1,0 +1,770 @@
+[
+  {
+    "id": "panjabi-01",
+    "colour": "Chalk",
+    "colourHex": "#F4F3EE",
+    "sizes": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "views": [
+      "hero",
+      "collar-detail"
+    ]
+  },
+  {
+    "id": "panjabi-02",
+    "colour": "Ink",
+    "colourHex": "#182231",
+    "sizes": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "views": [
+      "hero"
+    ]
+  },
+  {
+    "id": "jackets-01",
+    "colour": "Chalk",
+    "colourHex": "#F4F3EE",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "views": [
+      "hero"
+    ]
+  },
+  {
+    "id": "shirts-02",
+    "colour": "Chalk",
+    "colourHex": "#F4F3EE",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "views": [
+      "hero"
+    ]
+  },
+  {
+    "id": "t-shirts-01",
+    "colour": "Chalk",
+    "colourHex": "#F4F3EE",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "views": [
+      "hero"
+    ]
+  },
+  {
+    "id": "hoodies-01",
+    "colour": "Chalk",
+    "colourHex": "#F4F3EE",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "views": [
+      "hero"
+    ]
+  },
+  {
+    "id": "coats-01",
+    "colour": "Chalk",
+    "colourHex": "#F4F3EE",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "views": [
+      "hero"
+    ]
+  },
+  {
+    "id": "coats-03",
+    "colour": "Stone",
+    "colourHex": "#A69C8B",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "views": [
+      "hero"
+    ]
+  },
+  {
+    "id": "coats-06",
+    "colour": "Mist Blue",
+    "colourHex": "#8D9FAF",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "views": [
+      "hero"
+    ]
+  },
+  {
+    "id": "sweatshirts-01",
+    "colour": "Chalk",
+    "colourHex": "#F4F3EE",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "views": [
+      "hero"
+    ]
+  },
+  {
+    "id": "pants-01",
+    "colour": "Chalk",
+    "colourHex": "#F4F3EE",
+    "sizes": [
+      "W28 / L30",
+      "W28 / L32",
+      "W30 / L30",
+      "W30 / L32",
+      "W32 / L30",
+      "W32 / L32",
+      "W34 / L30",
+      "W34 / L32",
+      "W36 / L30",
+      "W36 / L32",
+      "W38 / L30",
+      "W38 / L32"
+    ],
+    "views": [
+      "hero"
+    ]
+  },
+  {
+    "id": "coats-02",
+    "colour": "Ink",
+    "colourHex": "#181C26",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "views": [
+      "hero",
+      "back"
+    ]
+  },
+  {
+    "id": "coats-04",
+    "colour": "Olive Grey",
+    "colourHex": "#656657",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "views": [
+      "hero"
+    ]
+  },
+  {
+    "id": "coats-05",
+    "colour": "Umber",
+    "colourHex": "#593E28",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "views": [
+      "hero"
+    ]
+  },
+  {
+    "id": "shoes-01",
+    "colour": "Chalk",
+    "colourHex": "#F4F3EE",
+    "sizes": [
+      "EU 39",
+      "EU 40",
+      "EU 41",
+      "EU 42",
+      "EU 43",
+      "EU 44",
+      "EU 45"
+    ],
+    "views": [
+      "hero"
+    ]
+  },
+  {
+    "id": "sunglasses-01",
+    "colour": "Chalk",
+    "colourHex": "#F4F3EE",
+    "sizes": [
+      "Standard"
+    ],
+    "views": [
+      "hero"
+    ]
+  },
+  {
+    "id": "jubba-01",
+    "colour": "Chalk",
+    "colourHex": "#F4F3EE",
+    "sizes": [
+      "S Regular",
+      "S Tall",
+      "M Regular",
+      "M Tall",
+      "L Regular",
+      "L Tall",
+      "XL Regular",
+      "XL Tall",
+      "XXL Regular",
+      "XXL Tall"
+    ],
+    "views": [
+      "hero"
+    ]
+  },
+  {
+    "id": "baggy-pants-01",
+    "colour": "Chalk",
+    "colourHex": "#F4F3EE",
+    "sizes": [
+      "W28 / L30",
+      "W28 / L32",
+      "W30 / L30",
+      "W30 / L32",
+      "W32 / L30",
+      "W32 / L32",
+      "W34 / L30",
+      "W34 / L32",
+      "W36 / L30",
+      "W36 / L32",
+      "W38 / L30",
+      "W38 / L32"
+    ],
+    "views": [
+      "hero"
+    ]
+  },
+  {
+    "id": "kurta-01",
+    "colour": "Chalk",
+    "colourHex": "#F4F3EE",
+    "sizes": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "views": [
+      "hero"
+    ]
+  },
+  {
+    "id": "shackets-01",
+    "colour": "Chalk",
+    "colourHex": "#F4F3EE",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "views": [
+      "hero"
+    ]
+  },
+  {
+    "id": "sweatshirts-03",
+    "colour": "Stone",
+    "colourHex": "#92887D",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "views": [
+      "hero"
+    ]
+  },
+  {
+    "id": "sweatshirts-04",
+    "colour": "Olive Grey",
+    "colourHex": "#656657",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "views": [
+      "hero"
+    ]
+  },
+  {
+    "id": "sweatshirts-05",
+    "colour": "Umber",
+    "colourHex": "#593E28",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "views": [
+      "hero"
+    ]
+  },
+  {
+    "id": "sweatshirts-07",
+    "colour": "Graphite",
+    "colourHex": "#414144",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "views": [
+      "hero"
+    ]
+  },
+  {
+    "id": "sweatshirts-08",
+    "colour": "Sand",
+    "colourHex": "#C3AD90",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "views": [
+      "hero"
+    ]
+  },
+  {
+    "id": "sweatshirts-09",
+    "colour": "Deep Teal",
+    "colourHex": "#00515A",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "views": [
+      "hero"
+    ]
+  },
+  {
+    "id": "sweatshirts-11",
+    "colour": "Ink",
+    "colourHex": "#181C26",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "views": [
+      "hero"
+    ]
+  },
+  {
+    "id": "sweatshirts-02",
+    "colour": "Ink",
+    "colourHex": "#181C26",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "views": [
+      "hero"
+    ]
+  },
+  {
+    "id": "sweatshirts-06",
+    "colour": "Mist Blue",
+    "colourHex": "#8D9FAF",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "views": [
+      "hero"
+    ]
+  },
+  {
+    "id": "sweatshirts-10",
+    "colour": "Oxblood",
+    "colourHex": "#62232E",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "views": [
+      "hero"
+    ]
+  },
+  {
+    "id": "sweatshirts-12",
+    "colour": "Stone",
+    "colourHex": "#92887D",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "views": [
+      "hero"
+    ]
+  },
+  {
+    "id": "coats-07",
+    "colour": "Graphite",
+    "colourHex": "#414144",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "views": [
+      "hero"
+    ]
+  },
+  {
+    "id": "coats-08",
+    "colour": "Sand",
+    "colourHex": "#C3AD90",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "views": [
+      "hero"
+    ]
+  },
+  {
+    "id": "coats-10",
+    "colour": "Oxblood",
+    "colourHex": "#62232E",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "views": [
+      "hero"
+    ]
+  },
+  {
+    "id": "coats-13",
+    "colour": "Olive Grey",
+    "colourHex": "#656657",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "views": [
+      "hero"
+    ]
+  },
+  {
+    "id": "coats-14",
+    "colour": "Umber",
+    "colourHex": "#593E28",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "views": [
+      "hero"
+    ]
+  },
+  {
+    "id": "t-shirts-02",
+    "colour": "Ink",
+    "colourHex": "#181C26",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "views": [
+      "hero"
+    ]
+  },
+  {
+    "id": "t-shirts-03",
+    "colour": "Stone",
+    "colourHex": "#92887D",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "views": [
+      "hero"
+    ]
+  },
+  {
+    "id": "t-shirts-04",
+    "colour": "Olive Grey",
+    "colourHex": "#656657",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "views": [
+      "hero"
+    ]
+  },
+  {
+    "id": "t-shirts-05",
+    "colour": "Umber",
+    "colourHex": "#593E28",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "views": [
+      "hero"
+    ]
+  },
+  {
+    "id": "t-shirts-09",
+    "colour": "Deep Teal",
+    "colourHex": "#00515A",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "views": [
+      "hero"
+    ]
+  },
+  {
+    "id": "coats-09",
+    "colour": "Deep Teal",
+    "colourHex": "#00515A",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "views": [
+      "hero"
+    ]
+  },
+  {
+    "id": "coats-11",
+    "colour": "Ink",
+    "colourHex": "#181C26",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "views": [
+      "hero"
+    ]
+  },
+  {
+    "id": "coats-12",
+    "colour": "Stone",
+    "colourHex": "#92887D",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "views": [
+      "hero",
+      "back"
+    ]
+  },
+  {
+    "id": "t-shirts-06",
+    "colour": "Mist Blue",
+    "colourHex": "#8D9FAF",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "views": [
+      "hero"
+    ]
+  },
+  {
+    "id": "t-shirts-07",
+    "colour": "Graphite",
+    "colourHex": "#414144",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "views": [
+      "hero"
+    ]
+  },
+  {
+    "id": "t-shirts-08",
+    "colour": "Sand",
+    "colourHex": "#C3AD90",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "views": [
+      "hero"
+    ]
+  },
+  {
+    "id": "t-shirts-17",
+    "colour": "Sand",
+    "colourHex": "#C3AD90",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "views": [
+      "hero"
+    ]
+  }
+]

@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+.next/
+.next-before-*/
+out/
+dist/
+
+# Environment
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Uploads & Runtime
+services/api/uploads/*
+!services/api/uploads/.gitkeep
+services/api/.pgdata/
+*.exe
+*.log
+*.test
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
