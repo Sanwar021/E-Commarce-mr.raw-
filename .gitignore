@@ -18,6 +18,7 @@ services/api/.pgdata/
 *.exe
 *.log
 *.test
+*.tsbuildinfo
 
 # OS & IDE
 .DS_Store
