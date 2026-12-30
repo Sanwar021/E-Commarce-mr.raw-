@@ -40,41 +40,43 @@ export default function LoginPage() {
   };
 
   return (
-    <div className="max-w-md mx-auto px-6 py-16 md:py-24">
+    <div className="max-w-md mx-auto px-4 sm:px-6 py-12 sm:py-16 md:py-24">
       <div className="text-center mb-8">
         <p className="text-[11px] uppercase tracking-[0.2em] text-muted">MR RAW420 Account</p>
         <h1 className="store-title mt-1">Sign In</h1>
       </div>
-      <form onSubmit={handleSubmit} className="bg-surface border border-border p-7 space-y-4">
+      <form onSubmit={handleSubmit} className="bg-surface border border-border p-5 sm:p-7 space-y-4">
         <div>
-          <label className="block text-xs text-muted mb-1">Email</label>
+          <label htmlFor="login-email" className="block text-xs text-muted mb-1">Email</label>
           <input
+            id="login-email"
             type="email"
             required
             value={email}
             onChange={(e) => setEmail(e.target.value)}
-            className="w-full border border-border px-3 py-2.5 text-sm outline-none focus:border-ink"
+            className="w-full min-h-[44px] border border-border px-3 py-2.5 text-sm outline-none focus:border-ink"
           />
         </div>
         <div>
-          <label className="block text-xs text-muted mb-1">Password</label>
+          <label htmlFor="login-password" className="block text-xs text-muted mb-1">Password</label>
           <input
+            id="login-password"
             type="password"
             required
             value={password}
             onChange={(e) => setPassword(e.target.value)}
-            className="w-full border border-border px-3 py-2.5 text-sm outline-none focus:border-ink"
+            className="w-full min-h-[44px] border border-border px-3 py-2.5 text-sm outline-none focus:border-ink"
           />
         </div>
         {error && <p className="text-xs text-sale">{error}</p>}
         <button
           type="submit"
           disabled={busy}
-          className="w-full bg-ink text-white py-3 text-xs uppercase tracking-[0.14em] font-semibold hover:opacity-90 disabled:bg-muted"
+          className="w-full min-h-[44px] bg-ink text-white py-3 text-xs uppercase tracking-[0.14em] font-semibold hover:opacity-90 disabled:bg-muted"
         >
           {busy ? "Signing in..." : "Sign In"}
         </button>
-        <div className="flex items-center justify-between text-xs pt-2">
+        <div className="flex flex-wrap items-center justify-between gap-2 text-xs pt-2">
           <Link href="/forgot-password" className="text-muted hover:text-ink underline">
             Forgot password?
           </Link>

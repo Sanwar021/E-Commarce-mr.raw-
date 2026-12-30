@@ -88,6 +88,28 @@ export function CatalogBrowser({
     router.push("?");
   };
 
+  useEffect(() => {
+    if (!mobileFilterOpen) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setMobileFilterOpen(false);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [mobileFilterOpen]);
+
+  const pageNumbers: (number | "ellipsis")[] = [];
+  if (data.totalPages <= 7) {
+    for (let i = 1; i <= data.totalPages; i++) pageNumbers.push(i);
+  } else {
+    pageNumbers.push(1);
+    if (page > 3) pageNumbers.push("ellipsis");
+    const start = Math.max(2, page - 1);
+    const end = Math.min(data.totalPages - 1, page + 1);
+    for (let i = start; i <= end; i++) pageNumbers.push(i);
+    if (page < data.totalPages - 2) pageNumbers.push("ellipsis");
+    pageNumbers.push(data.totalPages);
+  }
+
   const FilterPanel = (
     <div className="space-y-6 text-sm">
       {!fixedCategory && (
@@ -95,11 +117,11 @@ export function CatalogBrowser({
           <h3 className="text-[11px] uppercase tracking-[0.14em] font-semibold mb-3">
             Category
           </h3>
-          <div className="space-y-1.5 max-h-64 overflow-y-auto pr-1">
+          <div className="space-y-1 max-h-64 overflow-y-auto pr-1">
             <button
               type="button"
               onClick={() => updateParam("category", "")}
-              className={`block text-left text-xs py-1 ${!category ? "font-semibold text-ink" : "text-muted hover:text-ink"}`}
+              className={`block w-full text-left text-xs py-2 lg:py-1 ${!category ? "font-semibold text-ink" : "text-muted hover:text-ink"}`}
             >
               All Categories
             </button>
@@ -108,7 +130,7 @@ export function CatalogBrowser({
                 key={c.id}
                 type="button"
                 onClick={() => updateParam("category", c.slug)}
-                className={`block text-left text-xs py-1 ${category === c.slug ? "font-semibold text-ink" : "text-muted hover:text-ink"}`}
+                className={`block w-full text-left text-xs py-2 lg:py-1 ${category === c.slug ? "font-semibold text-ink" : "text-muted hover:text-ink"}`}
               >
                 {c.name} ({c.productCount || 0})
               </button>
@@ -125,7 +147,7 @@ export function CatalogBrowser({
               key={s}
               type="button"
               onClick={() => updateParam("size", size === s ? "" : s)}
-              className={`px-2.5 py-1 text-xs border transition-colors ${
+              className={`min-w-[40px] min-h-[38px] lg:min-w-[36px] lg:min-h-[32px] px-2.5 py-1 text-xs border transition-colors ${
                 size === s
                   ? "bg-ink text-white border-ink"
                   : "bg-surface text-ink border-border hover:border-ink"
@@ -184,19 +206,20 @@ export function CatalogBrowser({
           <h1 className="store-title mt-1">{group || title}</h1>
           {description && <p className="text-sm text-muted mt-1.5 max-w-xl">{description}</p>}
         </div>
-        <div className="flex items-center gap-3">
-          <span className="text-xs text-muted">{data.totalItems} products</span>
+        <div className="flex flex-wrap items-center gap-2.5 sm:gap-3">
+          <span className="text-xs text-muted whitespace-nowrap">{data.totalItems} products</span>
           <button
             type="button"
             onClick={() => setMobileFilterOpen(true)}
-            className="lg:hidden inline-flex items-center gap-1.5 border border-border px-3 py-2 text-xs bg-surface"
+            className="lg:hidden min-h-[44px] inline-flex items-center gap-1.5 border border-border px-3.5 py-2 text-xs bg-surface"
           >
             <SlidersHorizontal className="w-3.5 h-3.5" /> Filters
           </button>
           <select
+            aria-label="Sort products"
             value={sort}
             onChange={(e) => updateParam("sort", e.target.value)}
-            className="bg-surface border border-border px-3 py-2 text-xs outline-none focus:border-ink"
+            className="min-h-[44px] lg:min-h-[38px] bg-surface border border-border px-3 py-2 text-xs outline-none focus:border-ink"
           >
             <option value="newest">Newest</option>
             <option value="best_selling">Best Selling</option>
@@ -235,28 +258,51 @@ export function CatalogBrowser({
             </div>
           ) : (
             <>
-              <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-6">
+              <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4 md:gap-6">
                 {data.items.map((p) => (
                   <ProductCard key={p.id} product={p} />
                 ))}
               </div>
               {data.totalPages > 1 && (
-                <div className="flex items-center justify-center gap-2 mt-12">
-                  {Array.from({ length: data.totalPages }).map((_, i) => (
-                    <button
-                      key={i}
-                      type="button"
-                      onClick={() => updateParam("page", String(i + 1))}
-                      className={`w-9 h-9 text-xs border ${
-                        page === i + 1
-                          ? "bg-ink text-white border-ink"
-                          : "bg-surface text-ink border-border hover:border-ink"
-                      }`}
-                    >
-                      {i + 1}
-                    </button>
-                  ))}
-                </div>
+                <nav aria-label="Pagination" className="flex flex-wrap items-center justify-center gap-1.5 sm:gap-2 mt-10 sm:mt-12">
+                  <button
+                    type="button"
+                    disabled={page <= 1}
+                    onClick={() => updateParam("page", String(Math.max(1, page - 1)))}
+                    className="min-h-[40px] px-3 text-xs border border-border bg-surface hover:border-ink disabled:opacity-40 disabled:cursor-not-allowed"
+                  >
+                    Prev
+                  </button>
+                  {pageNumbers.map((item, idx) =>
+                    item === "ellipsis" ? (
+                      <span key={`el-${idx}`} className="px-1.5 text-xs text-muted" aria-hidden="true">
+                        &hellip;
+                      </span>
+                    ) : (
+                      <button
+                        key={item}
+                        type="button"
+                        aria-current={page === item ? "page" : undefined}
+                        onClick={() => updateParam("page", String(item))}
+                        className={`min-w-[40px] min-h-[40px] sm:min-w-[36px] sm:min-h-[36px] px-2 text-xs border tabular-nums ${
+                          page === item
+                            ? "bg-ink text-white border-ink"
+                            : "bg-surface text-ink border-border hover:border-ink"
+                        }`}
+                      >
+                        {item}
+                      </button>
+                    )
+                  )}
+                  <button
+                    type="button"
+                    disabled={page >= data.totalPages}
+                    onClick={() => updateParam("page", String(Math.min(data.totalPages, page + 1)))}
+                    className="min-h-[40px] px-3 text-xs border border-border bg-surface hover:border-ink disabled:opacity-40 disabled:cursor-not-allowed"
+                  >
+                    Next
+                  </button>
+                </nav>
               )}
             </>
           )}
@@ -265,12 +311,17 @@ export function CatalogBrowser({
 
       {/* Mobile Filter Drawer */}
       {mobileFilterOpen && (
-        <div className="fixed inset-0 z-50 lg:hidden flex">
+        <div className="fixed inset-0 z-50 lg:hidden flex" role="dialog" aria-modal="true" aria-label="Product filters">
           <div className="fixed inset-0 bg-black/40" onClick={() => setMobileFilterOpen(false)} />
-          <aside className="relative w-80 max-w-[85vw] bg-surface h-full p-6 overflow-y-auto">
-            <div className="flex items-center justify-between mb-6 pb-3 border-b border-border">
+          <aside className="relative w-80 max-w-[85vw] bg-surface h-full p-5 overflow-y-auto pb-safe">
+            <div className="flex items-center justify-between mb-5 pb-3 border-b border-border">
               <span className="text-xs uppercase tracking-[0.14em] font-semibold">Filters</span>
-              <button onClick={() => setMobileFilterOpen(false)}>
+              <button
+                type="button"
+                onClick={() => setMobileFilterOpen(false)}
+                aria-label="Close filters"
+                className="min-w-[44px] min-h-[44px] inline-flex items-center justify-center -mr-2"
+              >
                 <X className="w-5 h-5" />
               </button>
             </div>

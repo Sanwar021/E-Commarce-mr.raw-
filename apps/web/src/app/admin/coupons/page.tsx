@@ -59,7 +59,7 @@ export default function AdminCouponsPage() {
         <button type="submit" className="bg-ink text-white px-5 py-2 text-xs uppercase tracking-wider">Create Coupon</button>
       </form>
 
-      <div className="bg-surface border border-border overflow-x-auto">
+      <div className="bg-surface border border-border table-scroll">
         <table className="w-full text-xs text-left">
           <thead className="border-b border-border bg-canvas text-muted uppercase">
             <tr>
@@ -79,13 +79,15 @@ export default function AdminCouponsPage() {
                 <td className="p-3">{cp.usedCount}</td>
                 <td className="p-3 text-right">
                   <button
+                    type="button"
+                    aria-label={`Delete coupon ${cp.code}`}
                     onClick={async () => {
                       await apiFetch(`/admin/coupons/${cp.id}`, { method: "DELETE" });
                       load();
                     }}
-                    className="text-sale hover:opacity-75"
+                    className="min-w-[36px] min-h-[36px] inline-flex items-center justify-center text-sale hover:opacity-75"
                   >
-                    <Trash2 className="w-4 h-4 inline" />
+                    <Trash2 className="w-4 h-4" />
                   </button>
                 </td>
               </tr>

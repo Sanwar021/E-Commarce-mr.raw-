@@ -117,9 +117,9 @@ export default function AdminCampaignsPage() {
             <input type="checkbox" checked={isActive} onChange={(e) => setIsActive(e.target.checked)} />
             Active / visible on storefront
           </label>
-          <div className="md:col-span-3 flex gap-3">
-            <button type="submit" className="bg-ink text-white px-6 py-2.5 text-xs font-heading uppercase tracking-wider">Save Campaign</button>
-            <button type="button" onClick={() => setShowForm(false)} className="border border-border-strong px-6 py-2.5 text-xs font-heading uppercase tracking-wider">Cancel</button>
+          <div className="md:col-span-3 flex flex-wrap gap-3">
+            <button type="submit" className="min-h-[42px] bg-ink text-white px-6 py-2.5 text-xs font-heading uppercase tracking-wider">Save Campaign</button>
+            <button type="button" onClick={() => setShowForm(false)} className="min-h-[42px] border border-border-strong px-6 py-2.5 text-xs font-heading uppercase tracking-wider">Cancel</button>
           </div>
         </form>
       )}
@@ -164,7 +164,7 @@ export default function AdminCampaignsPage() {
                 <button
                   type="button"
                   onClick={() => handleDelete(cp.id)}
-                  className="text-sale hover:opacity-75"
+                  className="min-w-[36px] min-h-[36px] inline-flex items-center justify-center text-sale hover:opacity-75"
                   aria-label="Delete campaign"
                 >
                   <Trash2 className="w-4 h-4" />

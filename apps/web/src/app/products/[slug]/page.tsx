@@ -32,6 +32,15 @@ export default function ProductDetailPage() {
   const [revComment, setRevComment] = useState("");
 
   useEffect(() => {
+    if (!sizeGuideOpen) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setSizeGuideOpen(false);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [sizeGuideOpen]);
+
+  useEffect(() => {
     setLoading(true);
     apiFetch<{ product: Product; related: Product[]; reviews: Review[] }>(
       `/products/${params.slug}`
@@ -140,14 +149,14 @@ export default function ProductDetailPage() {
   return (
     <div className="max-w-[1440px] mx-auto px-4 md:px-10 py-8 md:py-12">
       {/* Breadcrumb */}
-      <nav className="text-xs text-muted mb-6 flex items-center gap-2">
+      <nav aria-label="Breadcrumb" className="text-xs text-muted mb-6 flex flex-wrap items-center gap-x-2 gap-y-1">
         <Link href="/" className="hover:text-ink">Home</Link>
-        <span>/</span>
+        <span aria-hidden="true">/</span>
         <Link href={`/categories/${product.categorySlug}`} className="hover:text-ink">
           {product.categoryName}
         </Link>
-        <span>/</span>
-        <span className="text-ink">{product.name}</span>
+        <span aria-hidden="true">/</span>
+        <span className="text-ink break-words min-w-0">{product.name}</span>
       </nav>
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14">
@@ -202,7 +211,7 @@ export default function ProductDetailPage() {
             {product.name}
           </h1>
 
-          <div className="flex items-center gap-3 mt-4">
+          <div className="flex flex-wrap items-center gap-2.5 sm:gap-3 mt-4">
             <span className={`text-2xl font-semibold ${hasDiscount ? "text-sale" : "text-ink"}`}>
               {formatBDT(unitPrice)}
             </span>
@@ -315,21 +324,21 @@ export default function ProductDetailPage() {
           </div>
 
           {/* Qty & Buttons */}
-          <div className="mt-7 flex items-center gap-3">
-            <div className="flex items-center border border-border bg-surface h-12">
+          <div className="mt-7 flex items-center gap-2 sm:gap-3">
+            <div className="flex items-center border border-border bg-surface h-12 shrink-0">
               <button
                 type="button"
                 onClick={() => setQty((q) => Math.max(1, q - 1))}
-                className="px-3 h-full hover:bg-stone"
+                className="min-w-[36px] sm:min-w-[40px] px-2 sm:px-2.5 h-full hover:bg-stone inline-flex items-center justify-center"
                 aria-label="Decrease quantity"
               >
                 <Minus className="w-3.5 h-3.5" />
               </button>
-              <span className="px-4 text-sm font-medium">{qty}</span>
+              <span className="px-2 sm:px-4 text-sm font-medium tabular-nums">{qty}</span>
               <button
                 type="button"
                 onClick={() => setQty((q) => Math.min(Math.max(1, stock), q + 1))}
-                className="px-3 h-full hover:bg-stone"
+                className="min-w-[36px] sm:min-w-[40px] px-2 sm:px-2.5 h-full hover:bg-stone inline-flex items-center justify-center"
                 aria-label="Increase quantity"
               >
                 <Plus className="w-3.5 h-3.5" />
@@ -339,15 +348,16 @@ export default function ProductDetailPage() {
               type="button"
               disabled={busy || stock < 1}
               onClick={() => handleAdd(false)}
-              className="flex-1 h-12 bg-ink text-white text-xs uppercase tracking-[0.14em] font-semibold hover:opacity-90 disabled:bg-muted transition-opacity"
+              className="flex-1 min-w-0 h-12 px-2 sm:px-4 bg-ink text-white text-[11px] sm:text-xs uppercase tracking-[0.1em] sm:tracking-[0.14em] font-semibold hover:opacity-90 disabled:bg-muted transition-opacity whitespace-nowrap"
             >
               {stock < 1 ? (comingSoon ? "Coming soon" : "Out of Stock") : busy ? "Adding..." : "Add to Bag"}
             </button>
             <button
               type="button"
               onClick={() => toggleWishlist(product.id)}
-              className="h-12 w-12 border border-border bg-surface flex items-center justify-center hover:border-ink"
-              aria-label="Wishlist"
+              className="h-12 w-12 shrink-0 border border-border bg-surface flex items-center justify-center hover:border-ink"
+              aria-label={inWishlist ? "Remove from wishlist" : "Add to wishlist"}
+              aria-pressed={inWishlist}
             >
               <Heart className={`w-4 h-4 ${inWishlist ? "fill-ink text-ink" : ""}`} />
             </button>
@@ -397,9 +407,16 @@ export default function ProductDetailPage() {
             {user ? (
               <form onSubmit={handleReviewSubmit} className="mt-6 space-y-3 bg-surface border border-border p-5">
                 <p className="text-xs uppercase tracking-[0.12em] font-semibold">Write a Review</p>
-                <div className="flex items-center gap-1">
+                <div className="flex items-center gap-1" role="radiogroup" aria-label="Rating">
                   {[1, 2, 3, 4, 5].map((n) => (
-                    <button key={n} type="button" onClick={() => setRating(n)}>
+                    <button
+                      key={n}
+                      type="button"
+                      onClick={() => setRating(n)}
+                      aria-label={`Rate ${n} out of 5 stars`}
+                      aria-pressed={n === rating}
+                      className="min-w-[36px] min-h-[36px] inline-flex items-center justify-center"
+                    >
                       <Star className={`w-4 h-4 ${n <= rating ? "fill-ink text-ink" : "text-border"}`} />
                     </button>
                   ))}
@@ -437,9 +454,9 @@ export default function ProductDetailPage() {
               <p className="text-sm text-muted">No reviews yet for this item.</p>
             ) : (
               reviews.map((rv) => (
-                <div key={rv.id} className="bg-surface border border-border p-5">
-                  <div className="flex items-center justify-between">
-                    <div className="flex items-center gap-2">
+                <div key={rv.id} className="bg-surface border border-border p-4 sm:p-5">
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <div className="flex flex-wrap items-center gap-2 min-w-0">
                       <span className="text-sm font-medium">{rv.userName || "Customer"}</span>
                       {rv.isVerifiedPurchase && (
                         <span className="text-[10px] bg-stone px-2 py-0.5 uppercase tracking-wider text-emerald-700">
@@ -464,9 +481,9 @@ export default function ProductDetailPage() {
 
       {/* Related Products */}
       {related.length > 0 && (
-        <section className="mt-20 pt-12 border-t border-border">
-          <h2 className="text-2xl font-semibold mb-8">You May Also Like</h2>
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
+        <section className="mt-16 sm:mt-20 pt-10 sm:pt-12 border-t border-border">
+          <h2 className="text-2xl font-semibold mb-6 sm:mb-8">You May Also Like</h2>
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 md:gap-6">
             {related.map((p) => (
               <ProductCard key={p.id} product={p} />
             ))}
@@ -476,31 +493,47 @@ export default function ProductDetailPage() {
 
       {/* Size Guide Modal */}
       {sizeGuideOpen && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/50">
-          <div className="bg-surface max-w-lg w-full p-6 border border-border">
+        <div
+          role="dialog"
+          aria-modal="true"
+          aria-label="Size guide"
+          className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-4 bg-black/50"
+          onClick={() => setSizeGuideOpen(false)}
+        >
+          <div
+            className="bg-surface max-w-lg w-full max-h-[90svh] overflow-y-auto p-5 sm:p-6 border border-border"
+            onClick={(e) => e.stopPropagation()}
+          >
             <div className="flex items-center justify-between pb-3 border-b border-border mb-4">
               <h3 className="text-sm uppercase tracking-[0.14em] font-semibold">Size Guide (Inches)</h3>
-              <button onClick={() => setSizeGuideOpen(false)}>
+              <button
+                type="button"
+                onClick={() => setSizeGuideOpen(false)}
+                aria-label="Close size guide"
+                className="min-w-[40px] min-h-[40px] inline-flex items-center justify-center -mr-2"
+              >
                 <X className="w-5 h-5" />
               </button>
             </div>
-            <table className="w-full text-xs text-left border-collapse">
-              <thead>
-                <tr className="border-b border-border text-muted uppercase">
-                  <th className="py-2">Size</th>
-                  <th className="py-2">Chest</th>
-                  <th className="py-2">Length</th>
-                  <th className="py-2">Shoulder</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-border">
-                <tr><td className="py-2 font-medium">S</td><td>38</td><td>27</td><td>17</td></tr>
-                <tr><td className="py-2 font-medium">M</td><td>40</td><td>28</td><td>18</td></tr>
-                <tr><td className="py-2 font-medium">L</td><td>42</td><td>29</td><td>19</td></tr>
-                <tr><td className="py-2 font-medium">XL</td><td>44</td><td>30</td><td>20</td></tr>
-                <tr><td className="py-2 font-medium">XXL</td><td>46</td><td>31</td><td>21</td></tr>
-              </tbody>
-            </table>
+            <div className="table-scroll">
+              <table className="w-full text-xs text-left border-collapse">
+                <thead>
+                  <tr className="border-b border-border text-muted uppercase">
+                    <th className="py-2 pr-3">Size</th>
+                    <th className="py-2 pr-3">Chest</th>
+                    <th className="py-2 pr-3">Length</th>
+                    <th className="py-2">Shoulder</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-border">
+                  <tr><td className="py-2 pr-3 font-medium">S</td><td className="pr-3">38</td><td className="pr-3">27</td><td>17</td></tr>
+                  <tr><td className="py-2 pr-3 font-medium">M</td><td className="pr-3">40</td><td className="pr-3">28</td><td>18</td></tr>
+                  <tr><td className="py-2 pr-3 font-medium">L</td><td className="pr-3">42</td><td className="pr-3">29</td><td>19</td></tr>
+                  <tr><td className="py-2 pr-3 font-medium">XL</td><td className="pr-3">44</td><td className="pr-3">30</td><td>20</td></tr>
+                  <tr><td className="py-2 pr-3 font-medium">XXL</td><td className="pr-3">46</td><td className="pr-3">31</td><td>21</td></tr>
+                </tbody>
+              </table>
+            </div>
             <p className="text-[11px] text-muted mt-4">
               Demo size chart. Measurements may vary slightly by silhouette.
             </p>

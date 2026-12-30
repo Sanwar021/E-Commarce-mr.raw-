@@ -37,14 +37,15 @@ export default function AdminReviewsPage() {
         ) : (
           reviews.map((rv) => (
             <div key={rv.id} className="p-4 flex flex-wrap items-start justify-between gap-4">
-              <div>
-                <p className="font-semibold">{rv.productName} · {rv.rating}/5</p>
+              <div className="min-w-0 flex-1">
+                <p className="font-semibold break-words">{rv.productName} · {rv.rating}/5</p>
                 <p className="text-muted">by {rv.userName} {rv.isVerifiedPurchase ? "(Verified Buyer)" : ""}</p>
-                <p className="mt-1.5 text-ink">{rv.comment}</p>
+                <p className="mt-1.5 text-ink break-words">{rv.comment}</p>
               </div>
               <button
+                type="button"
                 onClick={() => toggleApproval(rv.id, rv.isApproved)}
-                className={`px-3 py-1.5 border text-[11px] uppercase tracking-wider ${
+                className={`min-h-[40px] px-3 py-1.5 border text-[11px] uppercase tracking-wider shrink-0 ${
                   rv.isApproved ? "border-ink bg-ink text-white" : "border-border bg-surface text-ink"
                 }`}
               >

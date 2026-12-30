@@ -37,12 +37,12 @@ export default function RegisterPage() {
   };
 
   return (
-    <div className="max-w-md mx-auto px-6 py-16 md:py-24">
+    <div className="max-w-md mx-auto px-4 sm:px-6 py-12 sm:py-16 md:py-24">
       <div className="text-center mb-8">
         <p className="text-[11px] uppercase tracking-[0.2em] text-muted">Join MR RAW420</p>
         <h1 className="store-title mt-1">Create Account</h1>
       </div>
-      <form onSubmit={handleSubmit} className="bg-surface border border-border p-7 space-y-4">
+      <form onSubmit={handleSubmit} className="bg-surface border border-border p-5 sm:p-7 space-y-4">
         <div>
           <label className="block text-xs text-muted mb-1">Full Name *</label>
           <input required value={fullName} onChange={(e) => setFullName(e.target.value)} className="w-full border border-border px-3 py-2.5 text-sm outline-none focus:border-ink" />

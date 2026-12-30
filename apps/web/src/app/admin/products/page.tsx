@@ -110,14 +110,15 @@ export default function AdminProductsPage() {
 
   return (
     <div className="space-y-6">
-      <div className="flex items-center justify-between">
-        <div>
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <div className="min-w-0">
           <h1 className="text-2xl font-semibold">Products</h1>
           <p className="text-xs text-muted mt-0.5">{products.length} items in catalogue</p>
         </div>
         <button
+          type="button"
           onClick={() => setShowForm((v) => !v)}
-          className="inline-flex items-center gap-2 bg-ink text-white px-4 py-2.5 text-xs uppercase tracking-wider"
+          className="min-h-[42px] inline-flex items-center gap-2 bg-ink text-white px-4 py-2.5 text-xs uppercase tracking-wider shrink-0"
         >
           <Plus className="w-4 h-4" /> Add Product
         </button>
@@ -162,14 +163,14 @@ export default function AdminProductsPage() {
               className="w-full border border-border px-3 py-2 text-sm"
             />
           </div>
-          <div className="md:col-span-3 flex gap-3">
-            <button type="submit" className="bg-ink text-white px-6 py-2.5 text-xs uppercase tracking-wider">Save Product</button>
-            <button type="button" onClick={() => setShowForm(false)} className="border border-border px-6 py-2.5 text-xs uppercase tracking-wider">Cancel</button>
+          <div className="md:col-span-3 flex flex-wrap gap-3">
+            <button type="submit" className="min-h-[42px] bg-ink text-white px-6 py-2.5 text-xs uppercase tracking-wider">Save Product</button>
+            <button type="button" onClick={() => setShowForm(false)} className="min-h-[42px] border border-border px-6 py-2.5 text-xs uppercase tracking-wider">Cancel</button>
           </div>
         </form>
       )}
 
-      <div className="bg-surface border border-border overflow-x-auto">
+      <div className="bg-surface border border-border table-scroll">
         <table className="w-full text-xs text-left">
           <thead className="border-b border-border text-muted uppercase bg-canvas">
             <tr>
@@ -185,9 +186,13 @@ export default function AdminProductsPage() {
           <tbody className="divide-y divide-border">
             {products.map((p) => (
               <tr key={p.id}>
-                <td className="p-3 flex items-center gap-3">
-                  <img src={p.images?.[0]?.url} alt={p.name} className="w-9 h-11 object-cover bg-stone" />
-                  <span className="font-medium">{p.name}</span>
+                <td className="p-3 flex items-center gap-3 min-w-[200px]">
+                  {p.images?.[0]?.url ? (
+                    <img src={p.images[0].url} alt={p.name} className="w-9 h-11 object-cover bg-stone shrink-0" />
+                  ) : (
+                    <span className="w-9 h-11 bg-stone border border-border shrink-0 inline-flex items-center justify-center text-[9px] text-muted">N/A</span>
+                  )}
+                  <span className="font-medium break-words">{p.name}</span>
                 </td>
                 <td className="p-3 text-muted">{p.sku}</td>
                 <td className="p-3">{p.categoryName}</td>

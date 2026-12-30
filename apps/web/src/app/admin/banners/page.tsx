@@ -77,11 +77,13 @@ export default function AdminBannersPage() {
                 <p className="font-semibold mt-0.5">{b.title}</p>
               </div>
               <button
+                type="button"
+                aria-label={`Delete banner ${b.title}`}
                 onClick={async () => {
                   await apiFetch(`/admin/banners/${b.id}`, { method: "DELETE" });
                   load();
                 }}
-                className="text-sale hover:opacity-75"
+                className="min-w-[36px] min-h-[36px] inline-flex items-center justify-center text-sale hover:opacity-75 shrink-0"
               >
                 <Trash2 className="w-4 h-4" />
               </button>

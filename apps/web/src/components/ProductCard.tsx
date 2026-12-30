@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { Eye, Heart, ShoppingBag, X } from "lucide-react";
@@ -16,6 +16,15 @@ export function ProductCard({ product }: { product: Product }) {
   const [adding, setAdding] = useState(false);
   const [quickViewOpen, setQuickViewOpen] = useState(false);
   const [qvImgIdx, setQvImgIdx] = useState(0);
+
+  useEffect(() => {
+    if (!quickViewOpen) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setQuickViewOpen(false);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [quickViewOpen]);
 
   const primaryImg = product.images?.[0]?.url;
   const secondaryImg = product.images?.[1]?.url || primaryImg;
@@ -102,7 +111,7 @@ export function ProductCard({ product }: { product: Product }) {
           </div>
 
           {/* Wishlist & Quick View */}
-          <div className="absolute top-3 right-3 flex flex-col gap-2">
+          <div className="absolute top-2 right-2 sm:top-3 sm:right-3 flex flex-col gap-1.5 sm:gap-2">
             <button
               type="button"
               onClick={(e) => {
@@ -110,8 +119,9 @@ export function ProductCard({ product }: { product: Product }) {
                 e.stopPropagation();
                 toggleWishlist(product.id);
               }}
-              aria-label="Toggle wishlist"
-              className="w-10 h-10 bg-bg/95 hover:bg-bg border border-border flex items-center justify-center transition-colors focus-visible:outline-2 focus-visible:outline-brand"
+              aria-label={inWishlist ? `Remove ${product.name} from wishlist` : `Add ${product.name} to wishlist`}
+              aria-pressed={inWishlist}
+              className="w-9 h-9 sm:w-10 sm:h-10 bg-bg/95 hover:bg-bg border border-border flex items-center justify-center transition-colors focus-visible:outline-2 focus-visible:outline-brand"
             >
               <Heart
                 className={`w-4 h-4 ${inWishlist ? "fill-sale text-sale" : "text-ink"}`}
@@ -125,8 +135,8 @@ export function ProductCard({ product }: { product: Product }) {
                 e.stopPropagation();
                 setQuickViewOpen(true);
               }}
-              aria-label="Quick view"
-              className="w-10 h-10 bg-bg/95 hover:bg-bg border border-border flex items-center justify-center transition-all opacity-100 [@media(hover:hover)]:opacity-0 group-hover:opacity-100 focus-visible:opacity-100 focus-visible:outline-2 focus-visible:outline-brand"
+              aria-label={`Quick view ${product.name}`}
+              className="w-9 h-9 sm:w-10 sm:h-10 bg-bg/95 hover:bg-bg border border-border flex items-center justify-center transition-all opacity-100 [@media(hover:hover)]:opacity-0 group-hover:opacity-100 focus-visible:opacity-100 focus-visible:outline-2 focus-visible:outline-brand"
             >
               <Eye className="w-4 h-4 text-ink" strokeWidth={1.7} />
             </button>
@@ -192,7 +202,7 @@ export function ProductCard({ product }: { product: Product }) {
                   key={sz}
                   type="button"
                   onClick={() => setSelectedSize(sz)}
-                  className={`px-1.5 py-0.5 text-[10px] border transition-colors ${
+                  className={`min-w-[28px] min-h-[28px] sm:min-w-[26px] sm:min-h-[26px] px-1.5 py-0.5 text-[10px] border transition-colors inline-flex items-center justify-center ${
                     (selectedSize || sizes[0]) === sz
                       ? "bg-ink text-white border-ink"
                       : "bg-surface text-ink border-border hover:border-brand"
@@ -210,16 +220,16 @@ export function ProductCard({ product }: { product: Product }) {
               type="button"
               disabled={adding || !chosenVariant}
               onClick={(e) => handleAdd(false, e)}
-              className="min-h-[40px] sm:min-h-[36px] bg-ink hover:bg-brand-ink text-white py-2 text-[11px] sm:text-[10px] font-heading font-semibold uppercase tracking-[0.1em] transition-colors disabled:bg-border-neutral flex items-center justify-center gap-1"
+              className="min-h-[42px] sm:min-h-[38px] bg-ink hover:bg-brand-ink text-white px-2 py-2 text-[10px] sm:text-[11px] xl:text-[10px] font-heading font-semibold uppercase tracking-[0.08em] sm:tracking-[0.1em] transition-colors disabled:bg-border-neutral flex items-center justify-center gap-1 whitespace-nowrap"
             >
-              <ShoppingBag className="w-3.5 h-3.5" />
+              <ShoppingBag className="w-3.5 h-3.5 shrink-0" />
               {adding ? "..." : "Add to Bag"}
             </button>
             <button
               type="button"
               disabled={adding || !chosenVariant}
               onClick={(e) => handleAdd(true, e)}
-              className="min-h-[40px] sm:min-h-[36px] border border-accent text-accent-ink hover:bg-accent hover:text-white py-2 text-[11px] sm:text-[10px] font-heading font-semibold uppercase tracking-[0.1em] transition-colors disabled:opacity-40"
+              className="min-h-[42px] sm:min-h-[38px] border border-accent text-accent-ink hover:bg-accent hover:text-white px-2 py-2 text-[10px] sm:text-[11px] xl:text-[10px] font-heading font-semibold uppercase tracking-[0.08em] sm:tracking-[0.1em] transition-colors disabled:opacity-40 whitespace-nowrap"
             >
               Buy Now
             </button>
@@ -230,6 +240,9 @@ export function ProductCard({ product }: { product: Product }) {
       {/* Quick View Modal */}
       {quickViewOpen && (
         <div
+          role="dialog"
+          aria-modal="true"
+          aria-label={`Quick view: ${product.name}`}
           className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-4 bg-ink/60 overflow-y-auto"
           onClick={() => setQuickViewOpen(false)}
         >
@@ -237,7 +250,7 @@ export function ProductCard({ product }: { product: Product }) {
             className="bg-bg border border-border-strong max-w-2xl w-full max-h-[92svh] overflow-y-auto grid grid-cols-1 sm:grid-cols-2 animate-ig-page"
             onClick={(e) => e.stopPropagation()}
           >
-            <div className="flex flex-col bg-surface">
+            <div className="flex flex-col bg-surface min-w-0">
               <div className="aspect-[4/5] bg-surface overflow-hidden">
                 {primaryImg ? <ImageMagnifier
                   src={product.images?.[qvImgIdx]?.url || colorMatchedImg || primaryImg}
@@ -263,13 +276,18 @@ export function ProductCard({ product }: { product: Product }) {
                 </div>
               )}
             </div>
-            <div className="p-6 flex flex-col justify-between">
+            <div className="p-4 sm:p-6 flex flex-col justify-between min-w-0">
               <div>
                 <div className="flex items-start justify-between gap-2">
                   <p className="text-[11px] font-heading uppercase tracking-[0.12em] text-brand-ink font-semibold">
                     {product.categoryName}
                   </p>
-                  <button onClick={() => setQuickViewOpen(false)} aria-label="Close quick view">
+                  <button
+                    type="button"
+                    onClick={() => setQuickViewOpen(false)}
+                    aria-label="Close quick view"
+                    className="min-w-[40px] min-h-[40px] inline-flex items-center justify-center -mr-2 -mt-2 shrink-0"
+                  >
                     <X className="w-5 h-5" />
                   </button>
                 </div>
@@ -345,14 +363,14 @@ export function ProductCard({ product }: { product: Product }) {
                   type="button"
                   disabled={adding || !chosenVariant}
                   onClick={() => handleAdd(false)}
-                  className="w-full bg-brand hover:bg-brand-hover text-white py-3 text-xs font-heading font-semibold uppercase tracking-[0.12em] transition-colors"
+                  className="w-full min-h-[44px] bg-brand hover:bg-brand-hover text-white py-3 text-xs font-heading font-semibold uppercase tracking-[0.12em] transition-colors"
                 >
                   Add to Bag
                 </button>
                 <Link
                   href={`/products/${product.slug}`}
                   onClick={() => setQuickViewOpen(false)}
-                  className="block text-center border border-border-strong py-2.5 text-xs uppercase tracking-[0.1em] hover:border-ink transition-colors"
+                  className="min-h-[44px] inline-flex w-full items-center justify-center text-center border border-border-strong py-2.5 text-xs uppercase tracking-[0.1em] hover:border-ink transition-colors"
                 >
                   View Full Details
                 </Link>

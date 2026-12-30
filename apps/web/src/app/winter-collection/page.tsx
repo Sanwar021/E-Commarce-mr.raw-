@@ -80,14 +80,14 @@ export default function WinterCollectionPage() {
   return (
     <div className="w-full min-w-0 overflow-x-clip">
       {/* Campaign Hero */}
-      <section className="relative h-[clamp(360px,50svh,560px)] bg-ink overflow-hidden">
+      <section className="relative flex min-h-[clamp(400px,52svh,560px)] flex-col justify-end bg-ink overflow-hidden py-10 sm:py-14">
         <img
           src={campaign.imageUrl || "/images/winter-sale-campaign.jpg"}
           alt={campaign.title}
-          className="w-full h-full object-cover object-center opacity-75"
+          className="absolute inset-0 w-full h-full object-cover object-center opacity-75"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/40 to-black/20" />
-        <div className="absolute inset-0 container-fluid flex flex-col justify-end pb-10 sm:pb-14 text-white">
+        <div className="relative z-10 container-fluid flex flex-col justify-end text-white">
           <div className="max-w-3xl">
             <div className="flex flex-wrap items-center gap-2 mb-3">
               <span className="inline-flex items-center bg-brand/95 text-white text-[10px] sm:text-[11px] font-heading font-semibold uppercase tracking-[0.15em] px-3 py-1">
@@ -141,7 +141,7 @@ export default function WinterCollectionPage() {
             <button
               type="button"
               onClick={() => setActiveCat("")}
-              className={`min-h-[40px] px-4 py-2 text-[11px] font-heading font-semibold uppercase tracking-[0.12em] border transition-colors ${
+              className={`min-h-[44px] sm:min-h-[40px] px-4 py-2 text-[11px] font-heading font-semibold uppercase tracking-[0.12em] border transition-colors ${
                 activeCat === ""
                   ? "bg-ink text-white border-ink"
                   : "bg-bg text-ink border-border hover:border-brand"
@@ -162,7 +162,7 @@ export default function WinterCollectionPage() {
                 onClick={() =>
                   setActiveCat((cur) => (cur === cat.slug ? "" : cat.slug))
                 }
-                className={`min-h-[40px] px-4 py-2 text-[11px] font-heading font-semibold uppercase tracking-[0.12em] border transition-colors ${
+                className={`min-h-[44px] sm:min-h-[40px] px-4 py-2 text-[11px] font-heading font-semibold uppercase tracking-[0.12em] border transition-colors ${
                   activeCat === cat.slug
                     ? "bg-ink text-white border-ink"
                     : "bg-bg text-ink border-border hover:border-brand"

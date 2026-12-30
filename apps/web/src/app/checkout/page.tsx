@@ -84,15 +84,15 @@ export default function CheckoutPage() {
         </p>
 
         <div className="order-panel mt-8 space-y-3 p-4 text-left text-sm sm:p-7">
-          <div className="flex justify-between">
+          <div className="flex flex-wrap justify-between gap-2">
             <span className="text-muted">Order Status</span>
             <span className="uppercase font-medium text-xs bg-stone px-2 py-0.5">{confirmedOrder.orderStatus}</span>
           </div>
-          <div className="flex justify-between">
+          <div className="flex flex-wrap justify-between gap-2">
             <span className="text-muted">Payment Method</span>
             <span className="uppercase font-medium">{confirmedOrder.paymentMethod}</span>
           </div>
-          <div className="flex justify-between">
+          <div className="flex flex-wrap justify-between gap-2">
             <span className="text-muted">Payment Status</span>
             <span className="uppercase text-xs">{confirmedOrder.paymentStatus.replace("_", " ")}</span>
           </div>
@@ -239,12 +239,12 @@ export default function CheckoutPage() {
             <div className="divide-y divide-border max-h-80 overflow-y-auto">
               {cart.items.map((it) => (
                 <div key={it.id} className="flex items-center gap-3 py-3 text-sm">
-                  <img src={it.imageUrl} alt={it.productName} className="w-12 h-14 object-cover bg-stone" />
+                  <img src={it.imageUrl} alt={it.productName} className="w-12 h-14 object-cover bg-stone shrink-0" />
                   <div className="flex-1 min-w-0">
                     <p className="font-medium truncate">{it.productName}</p>
                     <p className="text-xs text-muted">{it.size} / {it.color} × {it.quantity}</p>
                   </div>
-                  <span className="font-medium">{formatBDT(it.lineTotal)}</span>
+                  <span className="font-medium shrink-0">{formatBDT(it.lineTotal)}</span>
                 </div>
               ))}
             </div>

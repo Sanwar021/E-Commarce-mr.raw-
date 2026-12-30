@@ -150,7 +150,7 @@ export default function HomePage() {
           <p className="font-heading text-[10px] font-semibold uppercase tracking-[0.26em] text-white/85 sm:text-xs">
             {activeHero.eyebrow}
           </p>
-          <h1 className="mt-3 max-w-[13ch] font-heading text-[clamp(2.5rem,5.3vw,5.75rem)] font-black uppercase leading-[0.95] tracking-[-0.045em]">
+          <h1 className="mt-3 max-w-[13ch] font-heading text-[clamp(2.15rem,5.3vw,5.75rem)] font-black uppercase leading-[0.95] tracking-[-0.045em]">
             {activeHero.title}
           </h1>
           <p className="mt-4 max-w-sm text-sm leading-relaxed text-white/90 sm:text-base">
@@ -224,7 +224,7 @@ export default function HomePage() {
 
       {/* SECTION 05 — FEATURED COLLECTIONS */}
       <section className="bg-bg container-fluid py-12 sm:py-16 md:py-20">
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 sm:gap-5">
           {(featuredBanners.length > 0
             ? featuredBanners.slice(0, 3)
             : [
@@ -266,11 +266,11 @@ export default function HomePage() {
                 loading="lazy"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/15 to-transparent" />
-              <div className="absolute bottom-5 left-5 right-5 sm:bottom-6 sm:left-6 sm:right-6 text-white">
-                <h3 className="font-heading text-2xl font-black uppercase leading-none tracking-tight sm:text-3xl">{fb.title}</h3>
+              <div className="absolute bottom-4 left-4 right-4 lg:bottom-6 lg:left-6 lg:right-6 text-white min-w-0">
+                <h3 className="font-heading text-2xl md:text-[1.15rem] lg:text-2xl xl:text-3xl font-black uppercase leading-none tracking-tight break-words">{fb.title}</h3>
                 <p className="text-xs text-white/80 mt-1.5 line-clamp-2">{fb.subtitle}</p>
-                <span className="mt-4 inline-flex min-h-10 items-center gap-2 border border-white px-3 text-[11px] font-heading font-bold uppercase tracking-wider text-white transition-colors group-hover:bg-white group-hover:text-ink">
-                  {fb.ctaLabel || "Explore"} <ArrowRight className="w-3.5 h-3.5" />
+                <span className="mt-3 lg:mt-4 inline-flex min-h-10 items-center gap-1.5 lg:gap-2 border border-white px-2.5 lg:px-3 text-[10px] lg:text-[11px] font-heading font-bold uppercase tracking-wider text-white transition-colors group-hover:bg-white group-hover:text-ink whitespace-nowrap">
+                  {fb.ctaLabel || "Explore"} <ArrowRight className="w-3.5 h-3.5 shrink-0" />
                 </span>
               </div>
             </Link>
@@ -364,8 +364,8 @@ export default function HomePage() {
                   <div className="absolute inset-0 bg-gradient-to-br from-[#232629] via-[#17191c] to-[#0b0c0e]" />
                 )}
                 <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/80 via-black/15 to-transparent transition-opacity duration-300 group-hover:from-black/85" />
-                <div className="relative flex h-full flex-col justify-end p-3 sm:p-3.5 text-white">
-                  <p className="font-heading text-[11px] sm:text-xs font-bold uppercase tracking-[0.12em] leading-tight drop-shadow-sm">
+                <div className="relative flex h-full flex-col justify-end p-2.5 sm:p-3 xl:p-3.5 text-white min-w-0">
+                  <p className="font-heading text-[11px] lg:text-[10px] xl:text-xs font-bold uppercase tracking-[0.09em] lg:tracking-[0.06em] xl:tracking-[0.12em] leading-tight drop-shadow-sm truncate">
                     {cat.name}
                   </p>
                   <span className="mt-1 inline-flex items-center gap-1 text-[10px] font-heading uppercase tracking-[0.12em] text-white/75 transition-all duration-300 group-hover:text-white group-hover:translate-x-0.5">
@@ -446,15 +446,15 @@ export default function HomePage() {
       </section>
 
       {/* SECTION 10 — CONFIGURABLE SEASONAL CAMPAIGN (default: Winter Collection) */}
-      <section className="relative h-[clamp(380px,54vw,540px)] bg-ink overflow-hidden">
+      <section className="relative flex min-h-[clamp(400px,54vw,560px)] items-center justify-center bg-ink overflow-hidden py-12 px-5 sm:px-6">
         <img
           src={winterCampaign?.imageUrl || "/images/winter-sale-campaign.jpg"}
           alt={winterCampaign?.title || "MR RAW420 — Winter Collection"}
-          className="w-full h-full object-cover object-center opacity-70"
+          className="absolute inset-0 w-full h-full object-cover object-center opacity-70"
           loading="lazy"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-black/25" />
-        <div className="absolute inset-0 flex flex-col items-center justify-center text-center text-white px-5 sm:px-6">
+        <div className="relative z-10 flex flex-col items-center justify-center text-center text-white max-w-4xl mx-auto">
           <p className="text-[11px] font-heading font-semibold uppercase tracking-[0.22em] text-brand-light mb-3">
             {winterCampaign?.title || "MR RAW420 — WINTER COLLECTION"}
             {winterCampaign?.discountPercent && winterCampaign.discountPercent > 0

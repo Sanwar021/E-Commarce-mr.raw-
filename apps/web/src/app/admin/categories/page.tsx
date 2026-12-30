@@ -59,7 +59,7 @@ export default function AdminCategoriesPage() {
         <button type="submit" className="bg-ink text-white px-5 py-2 text-xs uppercase tracking-wider">Add Category</button>
       </form>
 
-      <div className="bg-surface border border-border overflow-x-auto">
+      <div className="bg-surface border border-border table-scroll">
         <table className="w-full text-xs text-left">
           <thead className="border-b border-border bg-canvas text-muted uppercase">
             <tr>

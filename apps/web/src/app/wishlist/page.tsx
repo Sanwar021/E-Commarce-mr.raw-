@@ -62,34 +62,35 @@ export default function WishlistPage() {
           </Link>
         </div>
       ) : (
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-5">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-5">
           {items.map((it) => (
-            <div key={it.productId} className="bg-surface border border-border flex flex-col">
+            <div key={it.productId} className="bg-surface border border-border flex flex-col min-w-0">
               <Link href={`/products/${it.slug}`} className="aspect-[4/5] bg-stone overflow-hidden">
                 <img src={it.imageUrl} alt={it.name} className="w-full h-full object-cover" />
               </Link>
-              <div className="p-3.5 flex flex-col flex-1 justify-between gap-3">
-                <div>
-                  <p className="text-[11px] uppercase text-muted">{it.categoryName}</p>
-                  <Link href={`/products/${it.slug}`} className="text-sm font-medium hover:underline line-clamp-1">
+              <div className="p-2.5 sm:p-3.5 flex flex-col flex-1 justify-between gap-3">
+                <div className="min-w-0">
+                  <p className="text-[11px] uppercase text-muted truncate">{it.categoryName}</p>
+                  <Link href={`/products/${it.slug}`} className="text-xs sm:text-sm font-medium hover:underline line-clamp-2">
                     {it.name}
                   </Link>
                   <p className="text-sm font-semibold mt-1">{formatBDT(it.salePrice ?? it.regularPrice)}</p>
                 </div>
-                <div className="flex gap-2">
+                <div className="flex gap-1.5 sm:gap-2">
                   <Link
                     href={`/products/${it.slug}`}
-                    className="flex-1 text-center bg-ink text-white py-2 text-[11px] uppercase tracking-wider"
+                    className="flex-1 min-h-[40px] inline-flex items-center justify-center text-center bg-ink text-white px-2 py-2 text-[10px] sm:text-[11px] uppercase tracking-wider whitespace-nowrap"
                   >
                     Select Size
                   </Link>
                   <button
+                    type="button"
                     onClick={async () => {
                       await toggleWishlist(it.productId);
                       load();
                     }}
-                    className="px-2.5 border border-border hover:border-sale hover:text-sale"
-                    aria-label="Remove"
+                    className="min-w-[40px] min-h-[40px] inline-flex items-center justify-center border border-border hover:border-sale hover:text-sale shrink-0"
+                    aria-label={`Remove ${it.name} from wishlist`}
                   >
                     <Trash2 className="w-3.5 h-3.5" />
                   </button>

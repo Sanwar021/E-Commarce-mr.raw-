@@ -90,20 +90,20 @@ export default function AccountPage() {
   return (
     <div className="max-w-[1200px] mx-auto px-4 md:px-10 py-10 md:py-14">
       <div className="flex flex-wrap items-center justify-between gap-4 border-b border-border pb-6 mb-8">
-        <div>
+        <div className="min-w-0">
           <p className="text-[11px] uppercase tracking-[0.2em] text-muted">My Account</p>
-          <h1 className="store-title mt-1">{user.fullName}</h1>
-          <p className="text-xs text-muted mt-0.5">{user.email}</p>
+          <h1 className="store-title mt-1 break-words">{user.fullName}</h1>
+          <p className="text-xs text-muted mt-0.5 break-all">{user.email}</p>
         </div>
-        <div className="flex items-center gap-3">
+        <div className="flex flex-wrap items-center gap-3">
           {isAdminRole(user.roles) && (
-            <Link href="/admin" className="bg-ink text-white px-4 py-2 text-xs uppercase tracking-wider">
+            <Link href="/admin" className="min-h-[42px] inline-flex items-center bg-ink text-white px-4 py-2 text-xs uppercase tracking-wider">
               Admin Panel
             </Link>
           )}
           <button
             onClick={handleLogout}
-            className="inline-flex items-center gap-1.5 border border-border px-4 py-2 text-xs uppercase tracking-wider hover:border-ink"
+            className="min-h-[42px] inline-flex items-center gap-1.5 border border-border px-4 py-2 text-xs uppercase tracking-wider hover:border-ink"
           >
             <LogOut className="w-3.5 h-3.5" /> Sign Out
           </button>
@@ -154,11 +154,11 @@ export default function AccountPage() {
                         <span className="font-semibold text-sm">{formatBDT(o.totalAmount)}</span>
                       </div>
                     </div>
-                    <div className="text-xs text-muted space-y-1">
+                    <div className="text-xs text-muted space-y-1.5">
                       {o.items?.map((it) => (
-                        <div key={it.id} className="flex justify-between">
-                          <span>{it.productName} ({it.size}/{it.color}) × {it.quantity}</span>
-                          <span>{formatBDT(it.lineTotal)}</span>
+                        <div key={it.id} className="flex justify-between gap-3">
+                          <span className="min-w-0 break-words">{it.productName} ({it.size}/{it.color}) × {it.quantity}</span>
+                          <span className="shrink-0 font-medium text-ink">{formatBDT(it.lineTotal)}</span>
                         </div>
                       ))}
                     </div>

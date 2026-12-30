@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import { Minus, Plus, Trash2, X, ShoppingBag } from "lucide-react";
 import { formatBDT } from "@/lib/api";
@@ -11,6 +11,15 @@ export function CartDrawer() {
   const [couponInput, setCouponInput] = useState("");
   const [couponError, setCouponError] = useState("");
   const [busy, setBusy] = useState(false);
+
+  useEffect(() => {
+    if (!cartOpen) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setCartOpen(false);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [cartOpen, setCartOpen]);
 
   if (!cartOpen) return null;
 
@@ -29,19 +38,24 @@ export function CartDrawer() {
   };
 
   return (
-    <div className="fixed inset-0 z-50 flex justify-end">
+    <div className="fixed inset-0 z-50 flex justify-end" role="dialog" aria-modal="true" aria-label="Shopping bag">
       <div className="fixed inset-0 bg-black/40" onClick={() => setCartOpen(false)} />
       <aside className="relative w-full max-w-md bg-surface h-full flex flex-col shadow-2xl">
-        <div className="flex items-center justify-between px-6 h-16 border-b border-border">
+        <div className="flex items-center justify-between px-4 sm:px-6 h-16 border-b border-border shrink-0">
           <h2 className="text-xs uppercase tracking-[0.14em] font-semibold">
             Shopping Bag ({cart?.itemCount || 0})
           </h2>
-          <button onClick={() => setCartOpen(false)} aria-label="Close cart">
+          <button
+            type="button"
+            onClick={() => setCartOpen(false)}
+            aria-label="Close cart"
+            className="min-w-[44px] min-h-[44px] inline-flex items-center justify-center -mr-2"
+          >
             <X className="w-5 h-5" />
           </button>
         </div>
 
-        <div className="flex-1 overflow-y-auto px-6 py-5 space-y-5">
+        <div className="flex-1 overflow-y-auto px-4 sm:px-6 py-5 space-y-5">
           {!cart || cart.items.length === 0 ? (
             <div className="h-full flex flex-col items-center justify-center text-center py-16">
               <ShoppingBag className="w-10 h-10 text-muted mb-3" strokeWidth={1.3} />
@@ -80,9 +94,10 @@ export function CartDrawer() {
                         {item.productName}
                       </Link>
                       <button
+                        type="button"
                         onClick={() => removeCartItem(item.id)}
-                        className="text-muted hover:text-sale transition-colors"
-                        aria-label="Remove item"
+                        className="min-w-[36px] min-h-[36px] inline-flex items-center justify-center -mr-2 -mt-2 text-muted hover:text-sale transition-colors shrink-0"
+                        aria-label={`Remove ${item.productName}`}
                       >
                         <Trash2 className="w-3.5 h-3.5" />
                       </button>
@@ -91,25 +106,27 @@ export function CartDrawer() {
                       {item.size} / {item.color}
                     </p>
                   </div>
-                  <div className="flex items-center justify-between mt-3">
+                  <div className="flex flex-wrap items-center justify-between gap-2 mt-3">
                     <div className="flex items-center border border-border">
                       <button
+                        type="button"
                         onClick={() => updateCartQty(item.id, item.quantity - 1)}
-                        className="px-2 py-1 hover:bg-stone"
+                        className="min-w-[36px] min-h-[36px] inline-flex items-center justify-center hover:bg-stone"
                         aria-label="Decrease quantity"
                       >
                         <Minus className="w-3 h-3" />
                       </button>
-                      <span className="px-3 text-xs font-medium">{item.quantity}</span>
+                      <span className="px-2.5 text-xs font-medium tabular-nums">{item.quantity}</span>
                       <button
+                        type="button"
                         onClick={() => updateCartQty(item.id, Math.min(item.stock, item.quantity + 1))}
-                        className="px-2 py-1 hover:bg-stone"
+                        className="min-w-[36px] min-h-[36px] inline-flex items-center justify-center hover:bg-stone"
                         aria-label="Increase quantity"
                       >
                         <Plus className="w-3 h-3" />
                       </button>
                     </div>
-                    <span className="text-sm font-medium">{formatBDT(item.lineTotal)}</span>
+                    <span className="text-sm font-medium shrink-0">{formatBDT(item.lineTotal)}</span>
                   </div>
                 </div>
               </div>
@@ -118,19 +135,20 @@ export function CartDrawer() {
         </div>
 
         {cart && cart.items.length > 0 && (
-          <div className="border-t border-border p-6 space-y-4 bg-canvas">
+          <div className="border-t border-border p-4 sm:p-6 space-y-4 bg-canvas pb-safe shrink-0">
             <form onSubmit={handleCoupon} className="flex gap-2">
               <input
                 type="text"
                 value={couponInput}
                 onChange={(e) => setCouponInput(e.target.value)}
+                aria-label="Coupon code"
                 placeholder="Coupon code (e.g. RAW10)"
-                className="flex-1 bg-surface border border-border px-3 py-2 text-xs outline-none focus:border-ink"
+                className="flex-1 min-w-0 min-h-[42px] bg-surface border border-border px-3 py-2 text-xs outline-none focus:border-ink"
               />
               <button
                 type="submit"
                 disabled={busy}
-                className="px-4 py-2 border border-ink text-xs uppercase tracking-wider hover:bg-ink hover:text-white transition-colors"
+                className="min-h-[42px] px-4 border border-ink text-xs uppercase tracking-wider hover:bg-ink hover:text-white transition-colors shrink-0"
               >
                 Apply
               </button>
@@ -165,18 +183,18 @@ export function CartDrawer() {
               </div>
             </div>
 
-            <div className="grid grid-cols-2 gap-3 pt-1">
+            <div className="grid grid-cols-2 gap-2.5 pt-1">
               <Link
                 href="/cart"
                 onClick={() => setCartOpen(false)}
-                className="text-center border border-ink py-3 text-xs uppercase tracking-[0.12em] font-medium hover:bg-stone transition-colors"
+                className="min-h-[44px] inline-flex items-center justify-center text-center border border-ink py-3 text-xs uppercase tracking-[0.12em] font-medium hover:bg-stone transition-colors"
               >
                 View Bag
               </Link>
               <Link
                 href="/checkout"
                 onClick={() => setCartOpen(false)}
-                className="text-center bg-accent text-white py-3 text-xs font-heading uppercase tracking-[0.12em] font-semibold hover:bg-accent-hover transition-colors"
+                className="min-h-[44px] inline-flex items-center justify-center text-center bg-accent text-white py-3 text-xs font-heading uppercase tracking-[0.12em] font-semibold hover:bg-accent-hover transition-colors"
               >
                 Checkout
               </Link>

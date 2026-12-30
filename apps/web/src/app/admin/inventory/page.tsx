@@ -59,7 +59,7 @@ export default function AdminInventoryPage() {
     <div className="space-y-8">
       <h1 className="text-2xl font-semibold">Inventory &amp; Stock Movements</h1>
 
-      <div className="bg-surface border border-border overflow-x-auto">
+      <div className="bg-surface border border-border table-scroll">
         <table className="w-full text-xs text-left">
           <thead className="border-b border-border bg-canvas text-muted uppercase">
             <tr>
@@ -79,10 +79,12 @@ export default function AdminInventoryPage() {
                 <td className={`p-3 font-semibold ${it.stockQuantity <= it.threshold ? "text-sale" : ""}`}>
                   {it.stockQuantity}
                 </td>
-                <td className="p-3 text-right space-x-1.5">
-                  <button onClick={() => adjust(it.variantId, -1)} className="px-2.5 py-1 border border-border hover:border-ink">-1</button>
-                  <button onClick={() => adjust(it.variantId, 5)} className="px-2.5 py-1 border border-border hover:border-ink">+5</button>
-                  <button onClick={() => adjust(it.variantId, 10)} className="px-2.5 py-1 bg-ink text-white">+10</button>
+                <td className="p-3 text-right whitespace-nowrap">
+                  <div className="inline-flex items-center gap-1.5">
+                    <button type="button" onClick={() => adjust(it.variantId, -1)} className="min-w-[36px] min-h-[34px] px-2.5 py-1 border border-border hover:border-ink">-1</button>
+                    <button type="button" onClick={() => adjust(it.variantId, 5)} className="min-w-[36px] min-h-[34px] px-2.5 py-1 border border-border hover:border-ink">+5</button>
+                    <button type="button" onClick={() => adjust(it.variantId, 10)} className="min-w-[36px] min-h-[34px] px-2.5 py-1 bg-ink text-white">+10</button>
+                  </div>
                 </td>
               </tr>
             ))}
@@ -97,7 +99,7 @@ export default function AdminInventoryPage() {
         ) : (
           <div className="divide-y divide-border text-xs">
             {movements.map((m) => (
-              <div key={m.id} className="py-2 flex items-center justify-between">
+              <div key={m.id} className="py-2 flex flex-wrap items-center justify-between gap-2">
                 <span>
                   <strong>{m.productName}</strong> ({m.sku}) — {m.reason}
                 </span>

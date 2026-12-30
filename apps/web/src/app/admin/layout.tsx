@@ -74,6 +74,15 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
   const isLoginRoute = pathname === "/admin/login";
 
   useEffect(() => {
+    if (!sidebarOpen) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setSidebarOpen(false);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [sidebarOpen]);
+
+  useEffect(() => {
     if (isLoginRoute) return;
     if (!authLoading && (!user || !isAdminRole(user.roles))) {
       router.replace("/admin/login");
@@ -145,7 +154,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
         <button
           type="button"
           onClick={() => setSidebarOpen(false)}
-          className="lg:hidden p-1.5 text-white/70 hover:text-white"
+          className="lg:hidden min-w-[44px] min-h-[44px] inline-flex items-center justify-center -mr-2 text-white/70 hover:text-white"
           aria-label="Close sidebar"
         >
           <X className="w-5 h-5" />
@@ -221,7 +230,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
 
       {/* Mobile Drawer Sidebar */}
       {sidebarOpen && (
-        <div className="fixed inset-0 z-50 lg:hidden flex">
+        <div className="fixed inset-0 z-50 lg:hidden flex" role="dialog" aria-modal="true" aria-label="Admin navigation menu">
           <div
             className="fixed inset-0 bg-ink/60"
             onClick={() => setSidebarOpen(false)}
@@ -240,7 +249,8 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
             <button
               type="button"
               onClick={() => setSidebarOpen(true)}
-              className="lg:hidden min-w-[40px] min-h-[40px] inline-flex items-center justify-center border border-border hover:border-ink"
+              aria-expanded={sidebarOpen}
+              className="lg:hidden min-w-[44px] min-h-[44px] inline-flex items-center justify-center border border-border hover:border-ink shrink-0"
               aria-label="Open admin menu"
             >
               <Menu className="w-5 h-5" />
@@ -284,7 +294,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
               onClick={handleLogout}
               title="Sign Out"
               aria-label="Sign out of Admin Console"
-              className="min-h-[36px] px-2.5 inline-flex items-center gap-1.5 border border-border-strong hover:border-accent hover:text-accent-ink text-xs transition-colors"
+              className="min-h-[40px] min-w-[40px] px-2.5 inline-flex items-center justify-center gap-1.5 border border-border-strong hover:border-accent hover:text-accent-ink text-xs transition-colors"
             >
               <LogOut className="w-3.5 h-3.5" />
               <span className="hidden sm:inline text-[11px] font-heading font-semibold uppercase tracking-[0.08em]">

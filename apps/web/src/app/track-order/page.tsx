@@ -31,7 +31,7 @@ function TrackOrderInner() {
   };
 
   return (
-    <div className="max-w-2xl mx-auto px-6 py-14 md:py-20">
+    <div className="max-w-2xl mx-auto px-4 sm:px-6 py-10 sm:py-14 md:py-20">
       <div className="text-center mb-8">
         <p className="text-[11px] uppercase tracking-[0.2em] text-muted">Order Status</p>
         <h1 className="store-title mt-1">Track Your Order</h1>
@@ -80,18 +80,18 @@ function TrackOrderInner() {
             </span>
           </div>
 
-          <div className="grid grid-cols-2 sm:grid-cols-3 gap-4 text-xs">
-            <div>
+          <div className="grid grid-cols-1 min-[360px]:grid-cols-2 sm:grid-cols-3 gap-4 text-xs">
+            <div className="min-w-0">
               <p className="text-muted">Payment</p>
-              <p className="font-medium uppercase mt-0.5">{order.paymentMethod} ({order.paymentStatus.replace("_", " ")})</p>
+              <p className="font-medium uppercase mt-0.5 break-words">{order.paymentMethod} ({order.paymentStatus.replace("_", " ")})</p>
             </div>
-            <div>
+            <div className="min-w-0">
               <p className="text-muted">Total</p>
               <p className="font-semibold mt-0.5">{formatBDT(order.totalAmount)}</p>
             </div>
-            <div>
+            <div className="min-w-0">
               <p className="text-muted">Tracking #</p>
-              <p className="font-medium mt-0.5">{order.trackingNumber || "Pending dispatch"}</p>
+              <p className="font-medium mt-0.5 break-words">{order.trackingNumber || "Pending dispatch"}</p>
             </div>
           </div>
 

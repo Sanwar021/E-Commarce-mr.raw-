@@ -154,22 +154,22 @@ export default function AdminLoginPage() {
       </div>
 
       {/* Right Sign-In Form Panel */}
-      <div className="lg:col-span-6 xl:col-span-5 flex flex-col justify-between p-6 sm:p-10 md:p-14 bg-surface/60">
-        <div className="flex items-center justify-between">
+      <div className="lg:col-span-6 xl:col-span-5 flex flex-col justify-between p-4 sm:p-10 md:p-14 bg-surface/60">
+        <div className="flex flex-wrap items-center justify-between gap-3">
           <div className="flex items-center gap-2 lg:hidden">
             <span className="w-2 h-2 rounded-full bg-accent inline-block" />
             <span className="wordmark text-sm">MR RAW420</span>
           </div>
           <Link
             href="/"
-            className="inline-flex items-center gap-1.5 text-xs font-medium text-muted hover:text-ink transition-colors ml-auto"
+            className="inline-flex min-h-[40px] items-center gap-1.5 text-xs font-medium text-muted hover:text-ink transition-colors ml-auto"
           >
             <ArrowLeft className="w-3.5 h-3.5" /> Return to Storefront
           </Link>
         </div>
 
-        <div className="w-full max-w-md mx-auto my-10">
-          <div className="bg-bg border border-border-strong p-6 sm:p-9 shadow-sm">
+        <div className="w-full max-w-md mx-auto my-8 sm:my-10">
+          <div className="bg-bg border border-border-strong p-5 sm:p-9 shadow-sm">
             <div className="mb-7">
               <p className="text-[11px] font-heading font-semibold uppercase tracking-[0.18em] text-brand-ink">
                 Admin Console

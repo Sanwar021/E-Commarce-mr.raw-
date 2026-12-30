@@ -50,7 +50,7 @@ export default function AdminOrdersPage() {
       </div>
 
       <div className="grid grid-cols-1 xl:grid-cols-12 gap-6">
-        <div className="xl:col-span-7 bg-surface border border-border overflow-x-auto">
+        <div className="xl:col-span-7 min-w-0 bg-surface border border-border table-scroll">
           <table className="w-full text-xs text-left">
             <thead className="border-b border-border bg-canvas text-muted uppercase">
               <tr>
@@ -84,29 +84,29 @@ export default function AdminOrdersPage() {
           </table>
         </div>
 
-        <div className="xl:col-span-5">
+        <div className="xl:col-span-5 min-w-0">
           {!selected ? (
-            <div className="bg-surface border border-border p-10 text-center text-xs text-muted">
+            <div className="bg-surface border border-border p-8 sm:p-10 text-center text-xs text-muted">
               Select an order to manage status, verify payment, or print invoice.
             </div>
           ) : (
-            <div className="bg-surface border border-border p-6 space-y-5 text-xs">
-              <div className="flex items-start justify-between border-b border-border pb-4">
-                <div>
-                  <h2 className="text-lg font-semibold">{selected.orderNumber}</h2>
-                  <p className="text-muted">{selected.customerName} · {selected.customerPhone}</p>
-                  <p className="text-muted mt-0.5">{selected.deliveryAddress}, {selected.area}, {selected.district}</p>
+            <div className="bg-surface border border-border p-4 sm:p-6 space-y-5 text-xs">
+              <div className="flex flex-wrap items-start justify-between gap-3 border-b border-border pb-4">
+                <div className="min-w-0">
+                  <h2 className="text-lg font-semibold break-words">{selected.orderNumber}</h2>
+                  <p className="text-muted break-words">{selected.customerName} · {selected.customerPhone}</p>
+                  <p className="text-muted mt-0.5 break-words">{selected.deliveryAddress}, {selected.area}, {selected.district}</p>
                 </div>
                 <button
                   type="button"
                   onClick={() => window.print()}
-                  className="inline-flex items-center gap-1 border border-border px-3 py-1.5 hover:border-ink print:hidden"
+                  className="min-h-[40px] inline-flex items-center gap-1 border border-border px-3 py-1.5 hover:border-ink print:hidden shrink-0"
                 >
                   <Printer className="w-3.5 h-3.5" /> Print
                 </button>
               </div>
 
-              <div className="grid grid-cols-2 gap-3 print:hidden">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 print:hidden">
                 <div>
                   <label className="block text-muted mb-1">Order Status</label>
                   <select
@@ -141,9 +141,9 @@ export default function AdminOrdersPage() {
 
               <div className="space-y-2 border-t border-border pt-3">
                 {selected.items?.map((it) => (
-                  <div key={it.id} className="flex justify-between">
-                    <span>{it.productName} ({it.size}/{it.color}) × {it.quantity}</span>
-                    <span className="font-medium">{formatBDT(it.lineTotal)}</span>
+                  <div key={it.id} className="flex justify-between gap-3">
+                    <span className="min-w-0 break-words">{it.productName} ({it.size}/{it.color}) × {it.quantity}</span>
+                    <span className="font-medium shrink-0">{formatBDT(it.lineTotal)}</span>
                   </div>
                 ))}
                 <div className="flex justify-between text-muted pt-2 border-t border-border">

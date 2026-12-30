@@ -52,6 +52,18 @@ export function Navbar() {
   }, [searchOpen]);
 
   useEffect(() => {
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        setActiveMenu(null);
+        setSearchOpen(false);
+        setMobileOpen(false);
+      }
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, []);
+
+  useEffect(() => {
     const trimmed = query.trim();
     if (trimmed.length < 2) {
       setSuggestions([]);
@@ -86,8 +98,8 @@ export function Navbar() {
       {announcement?.enabled !== false && (
         <div className="bg-ink text-white text-[11px] font-heading font-bold tracking-[0.14em] uppercase py-2.5 px-4 text-center">
           <span className="inline-flex items-center gap-2">
-            <span className="w-1.5 h-1.5 rounded-full bg-accent inline-block" />
-            {announcement?.text || "New Season Collection Now Available — MR RAW420"}
+            <span className="w-1.5 h-1.5 rounded-full bg-accent inline-block shrink-0" />
+            <span className="break-words">{announcement?.text || "New Season Collection Now Available — MR RAW420"}</span>
           </span>
         </div>
       )}
@@ -130,6 +142,7 @@ export function Navbar() {
             <button
               type="button"
               onClick={() => setMobileOpen(true)}
+              aria-expanded={mobileOpen}
               className="xl:hidden min-w-[44px] min-h-[44px] inline-flex items-center justify-center -ml-2 text-ink hover:text-brand-ink transition-colors"
               aria-label="Open menu"
             >
@@ -160,6 +173,7 @@ export function Navbar() {
               >
                 <Link
                   href={`/shop?group=${encodeURIComponent(grp)}`}
+                  aria-expanded={activeMenu === grp}
                   className={`flex items-center gap-1 py-6 border-b-2 transition-colors duration-200 ${
                     activeMenu === grp
                       ? "text-brand-ink border-brand"
@@ -329,7 +343,7 @@ export function Navbar() {
                   type="button"
                   onClick={() => setSearchOpen(false)}
                   aria-label="Close search"
-                  className="p-1 hover:text-accent-ink"
+                  className="min-w-[44px] min-h-[44px] inline-flex items-center justify-center -mr-2 hover:text-accent-ink shrink-0"
                 >
                   <X className="w-4 h-4" />
                 </button>
@@ -346,7 +360,7 @@ export function Navbar() {
                         setSearchOpen(false);
                         router.push(`/search?q=${encodeURIComponent(term)}`);
                       }}
-                      className="text-xs bg-bg border border-border-strong px-3 py-1 hover:border-brand hover:text-brand-ink transition-colors"
+                      className="min-h-[38px] sm:min-h-[32px] text-xs bg-bg border border-border-strong px-3 py-1.5 hover:border-brand hover:text-brand-ink transition-colors"
                     >
                       {term}
                     </button>
@@ -355,24 +369,24 @@ export function Navbar() {
               )}
 
               {suggestions.length > 0 && (
-                <div className="mt-4 divide-y divide-border bg-bg border border-border">
+                <div className="mt-4 divide-y divide-border bg-bg border border-border max-h-[60svh] overflow-y-auto">
                   {suggestions.map((p) => (
                     <Link
                       key={p.id}
                       href={`/products/${p.slug}`}
                       onClick={() => setSearchOpen(false)}
-                      className="flex items-center gap-4 py-2.5 px-3 hover:bg-surface transition-colors"
+                      className="flex items-center gap-3 sm:gap-4 py-2.5 px-3 hover:bg-surface transition-colors"
                     >
                       {p.images?.[0]?.url && <img
                         src={p.images[0].url}
                         alt={p.name}
-                        className="w-12 h-14 object-cover bg-surface"
+                        className="w-12 h-14 object-cover bg-surface shrink-0"
                       />}
                       <div className="flex-1 min-w-0">
                         <p className="text-sm font-medium truncate">{p.name}</p>
-                        <p className="text-xs text-muted">{p.categoryName}</p>
+                        <p className="text-xs text-muted truncate">{p.categoryName}</p>
                       </div>
-                      <span className="text-sm font-semibold text-brand-ink">
+                      <span className="text-sm font-semibold text-brand-ink shrink-0">
                         {formatBDT(p.salePrice ?? p.regularPrice)}
                       </span>
                     </Link>
@@ -386,35 +400,40 @@ export function Navbar() {
 
       {/* Mobile Drawer */}
       {mobileOpen && (
-        <div className="fixed inset-0 z-50 xl:hidden flex">
+        <div className="fixed inset-0 z-50 xl:hidden flex" role="dialog" aria-modal="true" aria-label="Mobile navigation menu">
           <div className="fixed inset-0 bg-ink/50" onClick={() => setMobileOpen(false)} />
-          <aside className="relative w-80 max-w-[85vw] bg-bg h-full overflow-y-auto flex flex-col">
-            <div className="flex items-center justify-between px-5 h-16 bg-surface border-b border-border-strong">
+          <aside className="relative w-80 max-w-[85vw] bg-bg h-full overflow-y-auto flex flex-col pb-safe">
+            <div className="flex items-center justify-between px-4 h-16 bg-surface border-b border-border-strong shrink-0">
               <span className="wordmark text-sm">MR RAW420</span>
-              <button onClick={() => setMobileOpen(false)} aria-label="Close menu" className="p-1">
+              <button
+                type="button"
+                onClick={() => setMobileOpen(false)}
+                aria-label="Close menu"
+                className="min-w-[44px] min-h-[44px] inline-flex items-center justify-center -mr-2"
+              >
                 <X className="w-5 h-5" />
               </button>
             </div>
             <div className="p-5 space-y-6 text-sm flex-1">
-              <div className="space-y-3 font-heading font-semibold uppercase text-xs tracking-[0.1em]">
-                <Link href="/shop" onClick={() => setMobileOpen(false)} className="block hover:text-brand-ink">All Products</Link>
-                <Link href="/winter-collection" onClick={() => setMobileOpen(false)} className="block hover:text-brand-ink">Winter Collection</Link>
-                <Link href="/new-arrivals" onClick={() => setMobileOpen(false)} className="block hover:text-brand-ink">New Arrivals</Link>
-                <Link href="/best-sellers" onClick={() => setMobileOpen(false)} className="block hover:text-brand-ink">Best Sellers</Link>
-                <Link href="/sale" onClick={() => setMobileOpen(false)} className="block text-sale">Sale</Link>
+              <div className="space-y-0.5 font-heading font-semibold uppercase text-xs tracking-[0.1em]">
+                <Link href="/shop" onClick={() => setMobileOpen(false)} className="flex min-h-[40px] items-center hover:text-brand-ink">All Products</Link>
+                <Link href="/winter-collection" onClick={() => setMobileOpen(false)} className="flex min-h-[40px] items-center hover:text-brand-ink">Winter Collection</Link>
+                <Link href="/new-arrivals" onClick={() => setMobileOpen(false)} className="flex min-h-[40px] items-center hover:text-brand-ink">New Arrivals</Link>
+                <Link href="/best-sellers" onClick={() => setMobileOpen(false)} className="flex min-h-[40px] items-center hover:text-brand-ink">Best Sellers</Link>
+                <Link href="/sale" onClick={() => setMobileOpen(false)} className="flex min-h-[40px] items-center text-sale">Sale</Link>
               </div>
               {GROUP_ORDER.map((grp) => (
                 <div key={grp}>
                   <p className="text-[11px] font-heading font-semibold uppercase tracking-[0.14em] text-brand-ink mb-2">
                     {grp}
                   </p>
-                  <div className="space-y-2 pl-3 border-l-2 border-border-strong">
+                  <div className="space-y-0.5 pl-3 border-l-2 border-border-strong">
                     {(grouped[grp] || []).map((cat) => (
                       <Link
                         key={cat.id}
                         href={`/categories/${cat.slug}`}
                         onClick={() => setMobileOpen(false)}
-                        className="block text-ink hover:text-accent-ink"
+                        className="flex min-h-[40px] items-center text-ink hover:text-accent-ink"
                       >
                         {cat.name}
                       </Link>
@@ -422,12 +441,12 @@ export function Navbar() {
                   </div>
                 </div>
               ))}
-              <div className="pt-4 border-t border-border space-y-2.5 text-muted">
-                <Link href="/track-order" onClick={() => setMobileOpen(false)} className="block">Track Order</Link>
-                <Link href="/about" onClick={() => setMobileOpen(false)} className="block">About Us</Link>
-                <Link href="/contact" onClick={() => setMobileOpen(false)} className="block">Contact</Link>
+              <div className="pt-4 border-t border-border space-y-0.5 text-muted">
+                <Link href="/track-order" onClick={() => setMobileOpen(false)} className="flex min-h-[40px] items-center">Track Order</Link>
+                <Link href="/about" onClick={() => setMobileOpen(false)} className="flex min-h-[40px] items-center">About Us</Link>
+                <Link href="/contact" onClick={() => setMobileOpen(false)} className="flex min-h-[40px] items-center">Contact</Link>
                 {user && isAdminRole(user.roles) && (
-                  <Link href="/admin" onClick={() => setMobileOpen(false)} className="block text-brand-ink font-semibold">
+                  <Link href="/admin" onClick={() => setMobileOpen(false)} className="flex min-h-[40px] items-center text-brand-ink font-semibold">
                     Admin Dashboard
                   </Link>
                 )}
@@ -440,31 +459,31 @@ export function Navbar() {
       {/* Mobile Bottom Nav */}
       <nav
         aria-label="Mobile quick navigation"
-        className="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-bg border-t border-border-strong grid grid-cols-5 h-16 pb-safe text-[10px] font-medium"
+        className="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-bg border-t border-border-strong grid grid-cols-5 min-h-[64px] pb-safe text-[10px] font-medium"
       >
-        <Link href="/" className="flex flex-col items-center justify-center gap-0.5 text-ink hover:text-brand-ink">
-          <Home className="w-4 h-4" strokeWidth={1.7} />
-          Home
+        <Link href="/" className="min-h-[48px] flex flex-col items-center justify-center gap-0.5 px-1 text-ink hover:text-brand-ink">
+          <Home className="w-4 h-4 shrink-0" strokeWidth={1.7} />
+          <span className="leading-tight truncate max-w-full">Home</span>
         </Link>
-        <Link href="/shop" className="flex flex-col items-center justify-center gap-0.5 text-ink hover:text-brand-ink">
-          <Grid2x2 className="w-4 h-4" strokeWidth={1.7} />
-          Shop
+        <Link href="/shop" className="min-h-[48px] flex flex-col items-center justify-center gap-0.5 px-1 text-ink hover:text-brand-ink">
+          <Grid2x2 className="w-4 h-4 shrink-0" strokeWidth={1.7} />
+          <span className="leading-tight truncate max-w-full">Shop</span>
         </Link>
         <button
           type="button"
           onClick={() => setCartOpen(true)}
-          className="relative flex flex-col items-center justify-center gap-0.5 text-ink hover:text-accent-ink"
+          className="relative min-h-[48px] flex flex-col items-center justify-center gap-0.5 px-1 text-ink hover:text-accent-ink"
         >
-          <ShoppingBag className="w-4 h-4" strokeWidth={1.7} />
-          Bag{itemCount > 0 ? ` (${itemCount})` : ""}
+          <ShoppingBag className="w-4 h-4 shrink-0" strokeWidth={1.7} />
+          <span className="leading-tight truncate max-w-full">Bag{itemCount > 0 ? ` (${itemCount})` : ""}</span>
         </button>
-        <Link href="/wishlist" className="flex flex-col items-center justify-center gap-0.5 text-ink hover:text-brand-ink">
-          <Heart className="w-4 h-4" strokeWidth={1.7} />
-          Wishlist
+        <Link href="/wishlist" className="min-h-[48px] flex flex-col items-center justify-center gap-0.5 px-1 text-ink hover:text-brand-ink">
+          <Heart className="w-4 h-4 shrink-0" strokeWidth={1.7} />
+          <span className="leading-tight truncate max-w-full">Wishlist</span>
         </Link>
-        <Link href={user ? "/account" : "/login"} className="flex flex-col items-center justify-center gap-0.5 text-ink hover:text-brand-ink">
-          <User className="w-4 h-4" strokeWidth={1.7} />
-          Account
+        <Link href={user ? "/account" : "/login"} className="min-h-[48px] flex flex-col items-center justify-center gap-0.5 px-1 text-ink hover:text-brand-ink">
+          <User className="w-4 h-4 shrink-0" strokeWidth={1.7} />
+          <span className="leading-tight truncate max-w-full">Account</span>
         </Link>
       </nav>
     </>

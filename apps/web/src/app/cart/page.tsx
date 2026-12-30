@@ -43,42 +43,53 @@ export default function CartPage() {
       <h1 className="store-title mb-8">
         Shopping Bag ({cart.itemCount})
       </h1>
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
-        <div className="lg:col-span-8 divide-y divide-border border-t border-b border-border bg-surface">
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10">
+        <div className="lg:col-span-8 min-w-0 divide-y divide-border border-t border-b border-border bg-surface">
           {cart.items.map((item) => (
-            <div key={item.id} className="flex gap-5 p-5">
-              <Link href={`/products/${item.productSlug}`} className="w-24 h-28 bg-stone shrink-0 overflow-hidden">
+            <div key={item.id} className="flex gap-3 sm:gap-5 p-3.5 sm:p-5">
+              <Link href={`/products/${item.productSlug}`} className="w-20 h-24 sm:w-24 sm:h-28 bg-stone shrink-0 overflow-hidden">
                 <img src={item.imageUrl} alt={item.productName} className="w-full h-full object-cover" />
               </Link>
-              <div className="flex-1 flex flex-col justify-between">
-                <div className="flex justify-between gap-4">
-                  <div>
-                    <Link href={`/products/${item.productSlug}`} className="font-medium hover:underline">
+              <div className="flex-1 min-w-0 flex flex-col justify-between">
+                <div className="flex items-start justify-between gap-2 sm:gap-4">
+                  <div className="min-w-0">
+                    <Link href={`/products/${item.productSlug}`} className="text-sm sm:text-base font-medium hover:underline break-words">
                       {item.productName}
                     </Link>
-                    <p className="text-xs text-muted mt-1">
+                    <p className="text-xs text-muted mt-1 break-words">
                       Size: {item.size} · Color: {item.color} · SKU: {item.sku}
                     </p>
                   </div>
                   <button
+                    type="button"
                     onClick={() => removeCartItem(item.id)}
-                    className="text-muted hover:text-sale"
-                    aria-label="Remove"
+                    className="min-w-[36px] min-h-[36px] inline-flex items-center justify-center -mr-2 -mt-2 text-muted hover:text-sale shrink-0"
+                    aria-label={`Remove ${item.productName}`}
                   >
                     <Trash2 className="w-4 h-4" />
                   </button>
                 </div>
-                <div className="flex items-center justify-between mt-4">
+                <div className="flex flex-wrap items-center justify-between gap-3 mt-4">
                   <div className="flex items-center border border-border">
-                    <button onClick={() => updateCartQty(item.id, item.quantity - 1)} className="px-3 py-1.5 hover:bg-stone">
+                    <button
+                      type="button"
+                      onClick={() => updateCartQty(item.id, item.quantity - 1)}
+                      aria-label="Decrease quantity"
+                      className="min-w-[38px] min-h-[38px] inline-flex items-center justify-center hover:bg-stone"
+                    >
                       <Minus className="w-3.5 h-3.5" />
                     </button>
-                    <span className="px-4 text-xs font-medium">{item.quantity}</span>
-                    <button onClick={() => updateCartQty(item.id, Math.min(item.stock, item.quantity + 1))} className="px-3 py-1.5 hover:bg-stone">
+                    <span className="px-3 text-xs font-medium tabular-nums">{item.quantity}</span>
+                    <button
+                      type="button"
+                      onClick={() => updateCartQty(item.id, Math.min(item.stock, item.quantity + 1))}
+                      aria-label="Increase quantity"
+                      className="min-w-[38px] min-h-[38px] inline-flex items-center justify-center hover:bg-stone"
+                    >
                       <Plus className="w-3.5 h-3.5" />
                     </button>
                   </div>
-                  <div className="text-right">
+                  <div className="text-right shrink-0">
                     <p className="font-semibold text-sm">{formatBDT(item.lineTotal)}</p>
                     <p className="text-[11px] text-muted">{formatBDT(item.unitPrice)} each</p>
                   </div>
@@ -88,45 +99,46 @@ export default function CartPage() {
           ))}
         </div>
 
-        <div className="lg:col-span-4">
-          <div className="order-panel p-4 sm:p-6 space-y-5 sticky top-24">
+        <div className="lg:col-span-4 min-w-0">
+          <div className="order-panel p-4 sm:p-6 space-y-5 lg:sticky lg:top-24">
             <h2 className="text-xs uppercase tracking-[0.14em] font-semibold">Order Summary</h2>
-            <form onSubmit={handleCoupon} className="flex gap-2">
+            <form onSubmit={handleCoupon} className="flex flex-col min-[360px]:flex-row gap-2">
               <input
                 type="text"
+                aria-label="Coupon code"
                 value={code}
                 onChange={(e) => setCode(e.target.value)}
                 placeholder="Coupon code (RAW10)"
-                className="flex-1 border border-border px-3 py-2 text-xs outline-none focus:border-ink"
+                className="flex-1 min-w-0 min-h-[44px] border border-border px-3 py-2 text-xs outline-none focus:border-ink"
               />
-              <button type="submit" className="px-4 border border-ink text-xs uppercase tracking-wider hover:bg-ink hover:text-white transition-colors">
+              <button type="submit" className="min-h-[44px] px-4 border border-ink text-xs uppercase tracking-wider hover:bg-ink hover:text-white transition-colors shrink-0">
                 Apply
               </button>
             </form>
             {err && <p className="text-xs text-sale">{err}</p>}
             <div className="space-y-2 text-sm border-t border-border pt-4">
-              <div className="flex justify-between text-muted">
+              <div className="flex justify-between gap-2 text-muted">
                 <span>Subtotal</span>
-                <span>{formatBDT(cart.subtotal)}</span>
+                <span className="shrink-0">{formatBDT(cart.subtotal)}</span>
               </div>
               {cart.discountAmount > 0 && (
-                <div className="flex justify-between text-emerald-700">
+                <div className="flex justify-between gap-2 text-emerald-700">
                   <span>Discount ({cart.couponCode})</span>
-                  <span>-{formatBDT(cart.discountAmount)}</span>
+                  <span className="shrink-0">-{formatBDT(cart.discountAmount)}</span>
                 </div>
               )}
-              <div className="flex justify-between text-muted text-xs">
+              <div className="flex justify-between gap-2 text-muted text-xs">
                 <span>Delivery charge</span>
-                <span>Calculated at checkout</span>
+                <span className="shrink-0">Calculated at checkout</span>
               </div>
-              <div className="flex justify-between font-semibold text-base border-t border-border pt-3">
+              <div className="flex justify-between gap-2 font-semibold text-base border-t border-border pt-3">
                 <span>Total</span>
-                <span>{formatBDT(cart.total)}</span>
+                <span className="shrink-0">{formatBDT(cart.total)}</span>
               </div>
             </div>
             <Link
               href="/checkout"
-              className="block w-full text-center bg-ink text-white py-3.5 text-xs uppercase tracking-[0.14em] font-semibold hover:opacity-90"
+              className="min-h-[46px] inline-flex w-full items-center justify-center text-center bg-ink text-white py-3.5 text-xs uppercase tracking-[0.14em] font-semibold hover:opacity-90"
             >
               Proceed to Checkout
             </Link>

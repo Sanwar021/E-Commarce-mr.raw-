@@ -137,7 +137,7 @@ export default function AdminDashboardPage() {
             Live PostgreSQL store metrics, order pipeline, inventory status, and admin audit events.
           </p>
         </div>
-        <div className="flex items-center gap-2">
+        <div className="flex flex-wrap items-center gap-2">
           <button
             type="button"
             onClick={load}
@@ -157,11 +157,11 @@ export default function AdminDashboardPage() {
       </div>
 
       {/* KPI Grid */}
-      <div className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4">
+      <div className="grid grid-cols-1 min-[340px]:grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4">
         {kpis.map(({ label, value, icon: Icon, accent }) => (
           <div
             key={label}
-            className={`bg-bg border border-border-strong border-t-2 ${accent} p-4 sm:p-5`}
+            className={`min-w-0 bg-bg border border-border-strong border-t-2 ${accent} p-4 sm:p-5`}
           >
             <div className="flex items-center justify-between gap-2">
               <p className="text-[10px] font-heading font-semibold uppercase tracking-[0.12em] text-muted truncate">
@@ -178,7 +178,7 @@ export default function AdminDashboardPage() {
 
       {/* Sales Trend + Top Products */}
       <div className="grid grid-cols-1 xl:grid-cols-12 gap-5">
-        <div className="xl:col-span-8 bg-bg border border-border-strong p-5 sm:p-6">
+        <div className="xl:col-span-8 min-w-0 bg-bg border border-border-strong p-4 sm:p-6">
           <div className="flex items-center justify-between mb-4">
             <h2 className="text-xs font-heading font-semibold uppercase tracking-[0.14em]">
               Sales Trend (Last 14 Days)
@@ -207,7 +207,7 @@ export default function AdminDashboardPage() {
           </div>
         </div>
 
-        <div className="xl:col-span-4 bg-bg border border-border-strong p-5 sm:p-6">
+        <div className="xl:col-span-4 min-w-0 bg-bg border border-border-strong p-4 sm:p-6">
           <div className="flex items-center justify-between mb-4">
             <h2 className="text-xs font-heading font-semibold uppercase tracking-[0.14em]">
               Top Selling Products
@@ -245,7 +245,7 @@ export default function AdminDashboardPage() {
 
       {/* Recent Orders + Low Stock */}
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-5">
-        <div className="bg-bg border border-border-strong p-5 sm:p-6">
+        <div className="min-w-0 bg-bg border border-border-strong p-4 sm:p-6">
           <div className="flex justify-between items-center mb-4">
             <h2 className="text-xs font-heading font-semibold uppercase tracking-[0.14em]">
               Recent Orders
@@ -286,7 +286,7 @@ export default function AdminDashboardPage() {
           )}
         </div>
 
-        <div className="bg-bg border border-border-strong p-5 sm:p-6">
+        <div className="min-w-0 bg-bg border border-border-strong p-4 sm:p-6">
           <div className="flex justify-between items-center mb-4">
             <h2 className="text-xs font-heading font-semibold uppercase tracking-[0.14em]">
               Low Stock Alerts
@@ -318,9 +318,9 @@ export default function AdminDashboardPage() {
       </div>
 
       {/* Live Admin Activity Feed */}
-      <div className="bg-bg border border-border-strong p-5 sm:p-6">
+      <div className="min-w-0 bg-bg border border-border-strong p-4 sm:p-6">
         <div className="flex flex-wrap items-center justify-between gap-3 mb-4">
-          <div className="flex items-center gap-2">
+          <div className="flex flex-wrap items-center gap-2">
             <Activity className="w-4 h-4 text-accent" />
             <h2 className="text-xs font-heading font-semibold uppercase tracking-[0.14em]">
               Recent Admin Activity

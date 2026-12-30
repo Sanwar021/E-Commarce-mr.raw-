@@ -6,7 +6,7 @@ import { MessageCircle, Phone } from "lucide-react";
 
 export function FloatingActions() {
   return (
-    <div className="fixed bottom-[4.5rem] md:bottom-6 right-3 sm:right-4 md:right-6 z-30 flex flex-col gap-2.5 pointer-events-auto">
+    <div className="fixed bottom-[calc(4.75rem+env(safe-area-inset-bottom))] md:bottom-6 right-3 sm:right-4 md:right-6 z-30 flex flex-col gap-2.5 pointer-events-auto">
       <Link
         href="/contact"
         aria-label="Customer support chat"

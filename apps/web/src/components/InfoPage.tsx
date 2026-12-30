@@ -12,9 +12,9 @@ export function InfoPage({
   sections: { heading: string; body: string }[];
 }) {
   return (
-    <div className="max-w-3xl mx-auto px-6 py-16 md:py-20">
+    <div className="max-w-3xl mx-auto px-4 sm:px-6 py-10 sm:py-16 md:py-20">
       <p className="text-[11px] uppercase tracking-[0.2em] text-muted">{eyebrow}</p>
-      <h1 className="store-title mt-2 pb-6 border-b border-border">
+      <h1 className="store-title mt-2 pb-6 border-b border-border break-words">
         {title}
       </h1>
       {portrait && (
@@ -22,9 +22,9 @@ export function InfoPage({
       )}
       <div className="mt-8 space-y-8 text-sm leading-relaxed">
         {sections.map((s) => (
-          <section key={s.heading}>
-            <h2 className="text-base font-semibold mb-2">{s.heading}</h2>
-            <p className="text-muted">{s.body}</p>
+          <section key={s.heading} className="min-w-0">
+            <h2 className="text-base font-semibold mb-2 break-words">{s.heading}</h2>
+            <p className="text-muted break-words">{s.body}</p>
           </section>
         ))}
       </div>

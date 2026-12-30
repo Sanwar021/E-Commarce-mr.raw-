@@ -135,7 +135,7 @@ export default function AdminActivityPage() {
             Complete record of admin sign-ins, sign-outs, product edits, order updates, inventory adjustments, uploads, campaigns, and settings changes.
           </p>
         </div>
-        <div className="flex items-center gap-2">
+        <div className="flex flex-wrap items-center gap-2">
           <button
             type="button"
             onClick={load}
@@ -157,7 +157,7 @@ export default function AdminActivityPage() {
       </div>
 
       {/* Summary Metrics */}
-      <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+      <div className="grid grid-cols-1 min-[340px]:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
         <div className="bg-bg border border-border-strong border-t-2 border-t-brand p-4">
           <div className="flex items-center justify-between">
             <p className="text-[10px] font-heading font-semibold uppercase tracking-[0.12em] text-muted">

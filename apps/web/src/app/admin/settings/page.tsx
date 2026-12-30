@@ -49,14 +49,14 @@ export default function AdminSettingsPage() {
 
       <div className="bg-surface border border-border p-6 space-y-3">
         <h2 className="text-xs uppercase tracking-[0.14em] font-semibold">Delivery Charges (BDT)</h2>
-        <div className="grid grid-cols-2 gap-3">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
           <div>
             <label className="block text-xs text-muted mb-1">Inside Dhaka (৳)</label>
-            <input type="number" value={insideDhaka} onChange={(e) => setInsideDhaka(e.target.value)} className="w-full border border-border px-3 py-2 text-sm" />
+            <input type="number" value={insideDhaka} onChange={(e) => setInsideDhaka(e.target.value)} className="w-full min-h-[42px] border border-border px-3 py-2 text-sm" />
           </div>
           <div>
             <label className="block text-xs text-muted mb-1">Outside Dhaka (৳)</label>
-            <input type="number" value={outsideDhaka} onChange={(e) => setOutsideDhaka(e.target.value)} className="w-full border border-border px-3 py-2 text-sm" />
+            <input type="number" value={outsideDhaka} onChange={(e) => setOutsideDhaka(e.target.value)} className="w-full min-h-[42px] border border-border px-3 py-2 text-sm" />
           </div>
         </div>
         <button onClick={() => save("delivery", { insideDhakaCharge: Number(insideDhaka), outsideDhakaCharge: Number(outsideDhaka), freeDeliveryAbove: 0 })} className="bg-ink text-white px-5 py-2 text-xs uppercase tracking-wider">Save</button>
@@ -64,9 +64,9 @@ export default function AdminSettingsPage() {
 
       <div className="bg-surface border border-border p-6 space-y-3">
         <h2 className="text-xs uppercase tracking-[0.14em] font-semibold">Manual Mobile Payments</h2>
-        <div className="grid grid-cols-2 gap-3">
-          <input value={bkashNumber} onChange={(e) => setBkashNumber(e.target.value)} placeholder="bKash Merchant/Personal Number" className="border border-border px-3 py-2 text-sm" />
-          <input value={nagadNumber} onChange={(e) => setNagadNumber(e.target.value)} placeholder="Nagad Merchant/Personal Number" className="border border-border px-3 py-2 text-sm" />
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <input value={bkashNumber} onChange={(e) => setBkashNumber(e.target.value)} placeholder="bKash Merchant/Personal Number" className="min-h-[42px] border border-border px-3 py-2 text-sm" />
+          <input value={nagadNumber} onChange={(e) => setNagadNumber(e.target.value)} placeholder="Nagad Merchant/Personal Number" className="min-h-[42px] border border-border px-3 py-2 text-sm" />
         </div>
         <button onClick={() => save("payments", { codEnabled: true, bkashEnabled: true, bkashNumber, nagadEnabled: true, nagadNumber })} className="bg-ink text-white px-5 py-2 text-xs uppercase tracking-wider">Save</button>
       </div>

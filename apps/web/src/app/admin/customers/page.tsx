@@ -26,7 +26,7 @@ export default function AdminCustomersPage() {
   return (
     <div className="space-y-6">
       <h1 className="text-2xl font-semibold">Customers ({items.length})</h1>
-      <div className="bg-surface border border-border overflow-x-auto">
+      <div className="bg-surface border border-border table-scroll">
         <table className="w-full text-xs text-left">
           <thead className="border-b border-border bg-canvas text-muted uppercase">
             <tr>
